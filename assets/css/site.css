@@ -575,3 +575,6 @@ a.fig-media:hover img { transform: scale(1.04); }
 .modsim-video { overflow: hidden; }
 .modsim-tag, .modsim-sling { z-index: 2; }
 .figs-1 { grid-template-columns: minmax(0, 760px); justify-content: center; }
+.footer-icons a.foot-coffee { width: auto; padding: 0 14px; gap: 8px; display: inline-flex; align-items: center; background: var(--accent); border-color: var(--accent); color: #141414; font-weight: 700; font-size: 14px; }
+.footer-icons a.foot-coffee:hover { background: #ffb84d; color: #141414; }
+.footer-icons a.foot-coffee svg { width: 20px; height: 20px; }
