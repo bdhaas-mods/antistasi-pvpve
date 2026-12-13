@@ -5,7 +5,7 @@
   "use strict";
   var d = document, root = d.documentElement;
   var LANGS = ["en", "ru", "uk", "pl", "de", "nl", "fr", "es", "zh"], KEY = "au_lang";
-  var SURVEY = "https://basdehaas19981010-ops.github.io/antistasi-survey/";
+  var SURVEY = "https://bdhaas-mods.github.io/antistasi-survey/";
   var reduce = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
 
   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }

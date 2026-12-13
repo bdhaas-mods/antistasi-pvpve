@@ -62,11 +62,11 @@ So **every visible text is written twice as siblings**:
 
 ## Key links (use exactly)
 
-- Survey: `https://basdehaas19981010-ops.github.io/antistasi-survey/` (+ `data-survey`)
+- Survey: `https://bdhaas-mods.github.io/antistasi-survey/` (+ `data-survey`)
 - Discord: `https://discord.gg/U7F3rzHfPR`
 - YouTube: `https://www.youtube.com/@Bdhaas` · Medal: `https://medal.tv/u/bdhaas`
 - Steam Workshop: `https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181`
-- GitHub: `https://github.com/basdehaas19981010-ops/antistasi-pvpve`
+- GitHub: `https://github.com/bdhaas-mods/antistasi-pvpve`
 
 External `http` links get `target="_blank" rel="noopener"` automatically (JS).
 

@@ -6,8 +6,8 @@ Source of the community website for *Antistasi Ultimate – PvP & PvE*, an Arma 
 player rebel factions – green **Rebels 1** and red **Rebels 2** – fight the AI Occupants *and each other* on
 Chernarus 2020.
 
-🌐 **Site:** https://basdehaas19981010-ops.github.io/antistasi-pvpve/  
-📝 **Test event survey (12 Dec 2026):** https://basdehaas19981010-ops.github.io/antistasi-survey/ ([Русский](https://basdehaas19981010-ops.github.io/antistasi-survey/?lang=ru))  
+🌐 **Site:** https://bdhaas-mods.github.io/antistasi-pvpve/  
+📝 **Test event survey (12 Dec 2026):** https://bdhaas-mods.github.io/antistasi-survey/ ([Русский](https://bdhaas-mods.github.io/antistasi-survey/?lang=ru))  
 💬 **Discord:** https://discord.gg/U7F3rzHfPR  
 🛠️ **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181  
 ▶️ **YouTube:** https://www.youtube.com/@Bdhaas · 🎬 **Medal:** https://medal.tv/u/bdhaas
