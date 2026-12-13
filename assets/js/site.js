@@ -275,7 +275,13 @@
       if (sim.getAttribute("data-loc") === "factory") return ["t12_factory_m1", "t13_factory_m2", "t14_factory_m3"][+sim.getAttribute("data-n") - 1];
       return "s27_install";
     }
+    var still = d.getElementById("modsim-img");
     function play() {
+      var loc = sim.getAttribute("data-loc"), useStill = still && !sim.classList.contains("sling") && loc !== "factory";
+      if (still) {
+        still.hidden = !useStill; video.style.visibility = useStill ? "hidden" : "";
+        if (useStill) { still.src = "assets/media/guide/mod_" + loc + ".jpg"; still.classList.remove("zoom"); void still.offsetWidth; still.classList.add("zoom"); video.pause(); return; }
+      }
       var c = clip(), src = base + c + ".mp4";
       if (video.getAttribute("data-clip") !== c) {
         video.setAttribute("data-clip", c); video.poster = base + c + ".jpg";

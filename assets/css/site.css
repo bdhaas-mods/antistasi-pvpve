@@ -560,3 +560,17 @@ body.lb-lock { overflow: hidden; }
 .socials a { height: 50px; padding: 0 16px; gap: 10px; font-size: 16px; }
 .socials svg { width: 24px; height: 24px; }
 @media (max-width: 1800px) { .socials a:not(.bmc) { font-size: 0; gap: 0; padding: 0 13px; } }
+
+/* ---------- figure rows (gameplay explainers) ---------- */
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.fig { margin: 0; background: var(--panel); border: 1px solid var(--line); display: flex; flex-direction: column; }
+.fig-media { position: relative; display: block; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+.fig-media img, .fig-media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+a.fig-media:hover img { transform: scale(1.04); }
+.fig-media .cap { display: none; }
+.fig figcaption { padding: 11px 14px 13px; font-size: 15px; line-height: 1.45; color: var(--text-2); border-top: 2px solid var(--accent); }
+.modsim-still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+.modsim-still.zoom { animation: modzoom 9s ease-out forwards; }
+@keyframes modzoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+.modsim-video { overflow: hidden; }
+.modsim-tag, .modsim-sling { z-index: 2; }

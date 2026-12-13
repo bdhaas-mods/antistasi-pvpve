@@ -31,6 +31,10 @@
   "en": "Community",
   "ru": "Сообщество"
  },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "ru": "Вопросы"
+ },
  "7bc9ac88bd0c": {
   "en": "Survey ▸",
   "ru": "Опрос ▸"
@@ -86,10 +90,6 @@
  "39610946dc66": {
   "en": "Test event survey",
   "ru": "Опрос после ивента"
- },
- "6db681ac636b": {
-  "en": "Site source on GitHub",
-  "ru": "Исходники сайта на GitHub"
  },
  "8e01f271f587": {
   "en": "Fan-made. Not affiliated with or endorsed by Bohemia Interactive or the Antistasi / Antistasi Ultimate teams. Arma 3 is a trademark of Bohemia Interactive a.s.",
@@ -395,121 +395,9 @@
   "en": "Share ideas in <b>#ideas</b>. Want a Workshop mod added? Suggest it in <b>#mod-recommendations</b> with the link, why you want it and its size.",
   "ru": "Делитесь идеями в <b>#ideas</b>. Хотите добавить мод из Workshop? Предложите его в <b>#mod-recommendations</b>: ссылка, зачем он нужен и его размер."
  },
- "03688ba6aa34": {
-  "en": "FAQ",
-  "ru": "Вопросы и ответы"
- },
- "34bb96a401a0": {
-  "en": "The short answers",
-  "ru": "Коротко о главном"
- },
- "db223caa1338": {
-  "en": "What is Antistasi Ultimate – PvP &amp; PvE?",
-  "ru": "Что такое Antistasi Ultimate – PvP &amp; PvE?"
- },
- "712e8e877876": {
-  "en": "An Arma 3 mod by bdhaas, based on Antistasi Ultimate. It puts a second player rebel faction on the same map: green Rebels 1 and red Rebels 2 each have their own HQ and Petros, money, manpower, arsenal, garage, commander and victory – and both fight the AI Occupants <i>and</i> each other. <a class=\"link-arrow\" href=\"gameplay.html\">How it plays</a>",
-  "ru": "Мод для Arma 3 от bdhaas на основе Antistasi Ultimate. Он добавляет на ту же карту вторую фракцию повстанцев-игроков: у зелёных Rebels 1 и красных Rebels 2 свой штаб и Петрос, деньги, живая сила, арсенал, гараж, командир и своя победа – и обе воюют с ИИ-оккупантами <i>и</i> друг с другом. <a class=\"link-arrow\" href=\"gameplay.html\">Как это играется</a>"
- },
- "48d61bdd8b4d": {
-  "en": "Is it free?",
-  "ru": "Это бесплатно?"
- },
- "27fd90c8f60a": {
-  "en": "The mod is on the Steam Workshop – subscribing is free. You need your own copy of <b>Arma 3</b> on PC.",
-  "ru": "Мод лежит в Steam Workshop – подписка бесплатная. Нужна своя копия <b>Arma 3</b> на ПК."
- },
- "a0a20f4f6edf": {
-  "en": "Do I need DLC?",
-  "ru": "Нужны ли DLC?"
- },
- "68eb59b57576": {
-  "en": "No DLC is listed as required. The map is <b>Chernarus 2020</b> from the free CUP Terrains mods. For events you also load the community modlist from <b>#modlist</b> (49 Workshop mods for the 12 December test event).",
-  "ru": "DLC в требованиях не указаны. Карта – <b>Chernarus 2020</b> из бесплатных модов CUP Terrains. Для ивентов вы также загружаете модлист сообщества из <b>#modlist</b> (49 модов из Workshop на тестовом ивенте 12 декабря)."
- },
- "b74126ed92b3": {
-  "en": "How big are the teams?",
-  "ru": "Насколько большие команды?"
- },
- "fd505cb41b34": {
-  "en": "At the 12 December test event it was <b>max 12 per side</b>, each team with its own commander. Keep it balanced: check the team list before you pick a slot.",
-  "ru": "На тестовом ивенте 12 декабря – <b>максимум 12 на сторону</b>, у каждой команды свой командир. Держите баланс: смотрите список команд, прежде чем занять слот."
- },
- "48673bdba126": {
-  "en": "Which side am I – and can I switch?",
-  "ru": "За какую я сторону – и можно ли сменить?"
- },
- "d4e90532a998": {
-  "en": "Green (Independent) slot = <b>Rebels 1</b>, red (OPFOR) slot = <b>Rebels 2</b>. Your faction locks the first time you join; switching only with staff permission, at most once per campaign.",
-  "ru": "Зелёный слот (Independent) = <b>Rebels 1</b>, красный слот (OPFOR) = <b>Rebels 2</b>. Фракция закрепляется при первом входе; сменить можно только с разрешения стаффа и не чаще одного раза за кампанию."
- },
- "5535897ee661": {
-  "en": "Is a campaign planned?",
-  "ru": "Планируется ли кампания?"
- },
- "d37a2ad8cbfb": {
-  "en": "Yes, that's the goal. After the test event the announcement was: \"We'll definitely do another event, and then see if we can turn it into a real campaign!\" The plan: the next event on 16 January 2027 (not confirmed yet), then the full release and the start of the campaign in February 2027. Grab the 🎮 Game Night role in #pick-roles to get pinged. <a class=\"link-arrow\" href=\"roadmap.html\">Roadmap</a>",
-  "ru": "Да, это цель. После тестового ивента объявили: «Мы обязательно проведём ещё один ивент, а потом посмотрим, сможем ли превратить его в настоящую кампанию!» План: следующий ивент 16 января 2027 (ещё не подтверждено), затем полный релиз и старт кампании в феврале 2027. Возьмите роль 🎮 Game Night в #pick-roles, чтобы получить уведомление. <a class=\"link-arrow\" href=\"roadmap.html\">Roadmap</a>"
- },
- "6574513bc4bb": {
-  "en": "Are Russian speakers welcome?",
-  "ru": "Рады ли русскоязычным игрокам?"
- },
- "9b8ec5b4f27c": {
-  "en": "Absolutely. A large part of the community plays from UTC+3 time zones, which is why the test event ran at 20:00 Moscow time. This site and the feedback survey are fully available in Russian.",
-  "ru": "Конечно! Большая часть сообщества играет из часового пояса UTC+3 – поэтому тестовый ивент начался в 20:00 по Москве. Этот сайт и опрос полностью доступны на русском."
- },
- "525b739640f9": {
-  "en": "Is the mod finished?",
-  "ru": "Мод уже готов?"
- },
- "f99edf44320b": {
-  "en": "No – it is in the test stage. Bugs are expected; please report them in #bug-reports.",
-  "ru": "Нет – он на стадии тестов. Баги ожидаемы; пожалуйста, сообщайте о них в #bug-reports."
- },
- "b879c15d4dd8": {
-  "en": "Can I load it together with normal Antistasi Ultimate?",
-  "ru": "Можно ли запускать вместе с обычным Antistasi Ultimate?"
- },
- "ae91de4a3cf9": {
-  "en": "No. Turn the original Antistasi Ultimate mod off – they share the same files and conflict. The mod warns you if both are loaded.",
-  "ru": "Нет. Отключите оригинальный мод Antistasi Ultimate – у них общие файлы, и они конфликтуют. Мод предупредит вас, если загружены оба."
- },
- "33b0f463114b": {
-  "en": "Can I record and stream?",
-  "ru": "Можно ли записывать и стримить?"
- },
- "e60d7102d790": {
-  "en": "Yes, recording and sharing videos is welcome – post your clips in #screenshots-and-clips. Two things: no ghosting (don't give away the other faction's info, rule 4) and don't re-upload the mod files.",
-  "ru": "Да, запись и публикация видео приветствуются – выкладывайте клипы в #screenshots-and-clips. Два условия: без гостинга (не выдавайте информацию о другой фракции, правило 4) и не перезаливайте файлы мода."
- },
- "89043ea0fcaa": {
-  "en": "I can't get in – where do I get help?",
-  "ru": "Не получается зайти – где помогут?"
- },
- "a2a99854023a": {
-  "en": "Ask in <b>#help-joining</b> or hop into the <b>Support Comms</b> voice channel on the Discord. The step-by-step guide is on the <a href=\"join.html\">Join</a> page.",
-  "ru": "Спросите в <b>#help-joining</b> или зайдите в голосовой канал <b>Support Comms</b> в Discord. Пошаговая инструкция – на странице <a href=\"join.html\">Как играть</a>."
- },
- "6cc3364a242c": {
-  "en": "Open source",
-  "ru": "Открытый код"
- },
- "f513155135c5": {
-  "en": "This site lives on GitHub",
-  "ru": "Этот сайт живёт на GitHub"
- },
- "f489cb993701": {
-  "en": "The source of this website is public on GitHub – plain HTML, CSS and JavaScript, in English and Russian.",
-  "ru": "Исходный код этого сайта открыт на GitHub – чистые HTML, CSS и JavaScript, на английском и русском."
- },
- "f4b46b10802f": {
-  "en": "Spotted a mistake or a clumsy translation? Open an issue or a pull request on GitHub, or tell us on the Discord. Bug reports for the <b>mod itself</b> go to #bug-reports on Discord.",
-  "ru": "Заметили ошибку или неудачный перевод? Создайте issue или pull request на GitHub или напишите нам в Discord. Баги <b>самого мода</b> – в #bug-reports в Discord."
- },
- "e9dbf1fa2194": {
-  "en": "Suggest an improvement",
-  "ru": "Предложить улучшение"
+ "04e8d261312f": {
+  "en": "<b>Questions?</b> All answers – about the mod, the events, joining and fixing problems – are now on the <a href=\"faq.html\">FAQ</a> page.",
+  "ru": "<b>Есть вопросы?</b> Все ответы – о моде, ивентах, подключении и решении проблем – теперь на странице <a href=\"faq.html\">Вопросы</a>."
  },
  "bfac50d6424b": {
   "en": "Credits",
@@ -963,6 +851,230 @@
   "en": "Events – Antistasi Ultimate PvP &amp; PvE",
   "ru": ""
  },
+ "a434609dbf33": {
+  "en": "Questions &amp; answers",
+  "ru": "Вопросы и ответы"
+ },
+ "dd1e82cf0678": {
+  "en": "What players ask most: the mod and the events, joining and the modlist, and what to do when something breaks. Not answered here? Ask on the Discord.",
+  "ru": "Самые частые вопросы игроков: о моде и ивентах, подключении и списке модов, и что делать, если что-то сломалось. Не нашли ответ? Спросите в Discord."
+ },
+ "34bb96a401a0": {
+  "en": "The short answers",
+  "ru": "Коротко о главном"
+ },
+ "db223caa1338": {
+  "en": "What is Antistasi Ultimate – PvP &amp; PvE?",
+  "ru": "Что такое Antistasi Ultimate – PvP &amp; PvE?"
+ },
+ "712e8e877876": {
+  "en": "An Arma 3 mod by bdhaas, based on Antistasi Ultimate. It puts a second player rebel faction on the same map: green Rebels 1 and red Rebels 2 each have their own HQ and Petros, money, manpower, arsenal, garage, commander and victory – and both fight the AI Occupants <i>and</i> each other. <a class=\"link-arrow\" href=\"gameplay.html\">How it plays</a>",
+  "ru": "Мод для Arma 3 от bdhaas на основе Antistasi Ultimate. Он добавляет на ту же карту вторую фракцию повстанцев-игроков: у зелёных Rebels 1 и красных Rebels 2 свой штаб и Петрос, деньги, живая сила, арсенал, гараж, командир и своя победа – и обе воюют с ИИ-оккупантами <i>и</i> друг с другом. <a class=\"link-arrow\" href=\"gameplay.html\">Как это играется</a>"
+ },
+ "48d61bdd8b4d": {
+  "en": "Is it free?",
+  "ru": "Это бесплатно?"
+ },
+ "27fd90c8f60a": {
+  "en": "The mod is on the Steam Workshop – subscribing is free. You need your own copy of <b>Arma 3</b> on PC.",
+  "ru": "Мод лежит в Steam Workshop – подписка бесплатная. Нужна своя копия <b>Arma 3</b> на ПК."
+ },
+ "a0a20f4f6edf": {
+  "en": "Do I need DLC?",
+  "ru": "Нужны ли DLC?"
+ },
+ "68eb59b57576": {
+  "en": "No DLC is listed as required. The map is <b>Chernarus 2020</b> from the free CUP Terrains mods. For events you also load the community modlist from <b>#modlist</b> (49 Workshop mods for the 12 December test event).",
+  "ru": "DLC в требованиях не указаны. Карта – <b>Chernarus 2020</b> из бесплатных модов CUP Terrains. Для ивентов вы также загружаете модлист сообщества из <b>#modlist</b> (49 модов из Workshop на тестовом ивенте 12 декабря)."
+ },
+ "b74126ed92b3": {
+  "en": "How big are the teams?",
+  "ru": "Насколько большие команды?"
+ },
+ "fd505cb41b34": {
+  "en": "At the 12 December test event it was <b>max 12 per side</b>, each team with its own commander. Keep it balanced: check the team list before you pick a slot.",
+  "ru": "На тестовом ивенте 12 декабря – <b>максимум 12 на сторону</b>, у каждой команды свой командир. Держите баланс: смотрите список команд, прежде чем занять слот."
+ },
+ "48673bdba126": {
+  "en": "Which side am I – and can I switch?",
+  "ru": "За какую я сторону – и можно ли сменить?"
+ },
+ "d4e90532a998": {
+  "en": "Green (Independent) slot = <b>Rebels 1</b>, red (OPFOR) slot = <b>Rebels 2</b>. Your faction locks the first time you join; switching only with staff permission, at most once per campaign.",
+  "ru": "Зелёный слот (Independent) = <b>Rebels 1</b>, красный слот (OPFOR) = <b>Rebels 2</b>. Фракция закрепляется при первом входе; сменить можно только с разрешения стаффа и не чаще одного раза за кампанию."
+ },
+ "5535897ee661": {
+  "en": "Is a campaign planned?",
+  "ru": "Планируется ли кампания?"
+ },
+ "d37a2ad8cbfb": {
+  "en": "Yes, that's the goal. After the test event the announcement was: \"We'll definitely do another event, and then see if we can turn it into a real campaign!\" The plan: the next event on 16 January 2027 (not confirmed yet), then the full release and the start of the campaign in February 2027. Grab the 🎮 Game Night role in #pick-roles to get pinged. <a class=\"link-arrow\" href=\"roadmap.html\">Roadmap</a>",
+  "ru": "Да, это цель. После тестового ивента объявили: «Мы обязательно проведём ещё один ивент, а потом посмотрим, сможем ли превратить его в настоящую кампанию!» План: следующий ивент 16 января 2027 (ещё не подтверждено), затем полный релиз и старт кампании в феврале 2027. Возьмите роль 🎮 Game Night в #pick-roles, чтобы получить уведомление. <a class=\"link-arrow\" href=\"roadmap.html\">Roadmap</a>"
+ },
+ "6574513bc4bb": {
+  "en": "Are Russian speakers welcome?",
+  "ru": "Рады ли русскоязычным игрокам?"
+ },
+ "9b8ec5b4f27c": {
+  "en": "Absolutely. A large part of the community plays from UTC+3 time zones, which is why the test event ran at 20:00 Moscow time. This site and the feedback survey are fully available in Russian.",
+  "ru": "Конечно! Большая часть сообщества играет из часового пояса UTC+3 – поэтому тестовый ивент начался в 20:00 по Москве. Этот сайт и опрос полностью доступны на русском."
+ },
+ "525b739640f9": {
+  "en": "Is the mod finished?",
+  "ru": "Мод уже готов?"
+ },
+ "f99edf44320b": {
+  "en": "No – it is in the test stage. Bugs are expected; please report them in #bug-reports.",
+  "ru": "Нет – он на стадии тестов. Баги ожидаемы; пожалуйста, сообщайте о них в #bug-reports."
+ },
+ "b879c15d4dd8": {
+  "en": "Can I load it together with normal Antistasi Ultimate?",
+  "ru": "Можно ли запускать вместе с обычным Antistasi Ultimate?"
+ },
+ "ae91de4a3cf9": {
+  "en": "No. Turn the original Antistasi Ultimate mod off – they share the same files and conflict. The mod warns you if both are loaded.",
+  "ru": "Нет. Отключите оригинальный мод Antistasi Ultimate – у них общие файлы, и они конфликтуют. Мод предупредит вас, если загружены оба."
+ },
+ "33b0f463114b": {
+  "en": "Can I record and stream?",
+  "ru": "Можно ли записывать и стримить?"
+ },
+ "e60d7102d790": {
+  "en": "Yes, recording and sharing videos is welcome – post your clips in #screenshots-and-clips. Two things: no ghosting (don't give away the other faction's info, rule 4) and don't re-upload the mod files.",
+  "ru": "Да, запись и публикация видео приветствуются – выкладывайте клипы в #screenshots-and-clips. Два условия: без гостинга (не выдавайте информацию о другой фракции, правило 4) и не перезаливайте файлы мода."
+ },
+ "89043ea0fcaa": {
+  "en": "I can't get in – where do I get help?",
+  "ru": "Не получается зайти – где помогут?"
+ },
+ "a2a99854023a": {
+  "en": "Ask in <b>#help-joining</b> or hop into the <b>Support Comms</b> voice channel on the Discord. The step-by-step guide is on the <a href=\"join.html\">Join</a> page.",
+  "ru": "Спросите в <b>#help-joining</b> или зайдите в голосовой канал <b>Support Comms</b> в Discord. Пошаговая инструкция – на странице <a href=\"join.html\">Как играть</a>."
+ },
+ "b858957f321f": {
+  "en": "Troubleshooting &amp; FAQ",
+  "ru": "Проблемы и FAQ"
+ },
+ "455ac12a028d": {
+  "en": "Lines marked \"Tip\" are general Arma 3 advice",
+  "ru": "Пункты с пометкой «Совет» – общие советы по Arma 3"
+ },
+ "8126a44f933b": {
+  "en": "\"Missing mods\" or mod mismatch when joining",
+  "ru": "«Missing mods» или несовпадение модов при входе"
+ },
+ "c7ac97858f6b": {
+  "en": "The server expects exactly the event preset. Import the latest preset from <b>#modlist</b>, click <b>Subscribe to missing mods</b>, wait until Steam has finished downloading, then load the preset again. Make sure the normal Antistasi Ultimate mod and the normal PvP &amp; PvE mod are switched off – only <b>AtiPVPVETEST</b> should be loaded.",
+  "ru": "Сервер ожидает ровно пресет ивента. Импортируйте свежий пресет из <b>#modlist</b>, нажмите <b>Subscribe to missing mods</b>, дождитесь окончания загрузки в Steam и снова загрузите пресет. Убедитесь, что обычный мод Antistasi Ultimate и обычный мод PvP &amp; PvE отключены – загружен должен быть только <b>AtiPVPVETEST</b>."
+ },
+ "15f60a5126b5": {
+  "en": "<b>Tip:</b> if a mod still won't match, let Steam finish all pending Workshop updates and restart the launcher before joining.",
+  "ru": "<b>Совет:</b> если мод всё ещё не совпадает, дождитесь, пока Steam установит все обновления Workshop, и перезапустите лаунчер перед входом."
+ },
+ "f51279b3b6b7": {
+  "en": "Black screen or stuck while loading",
+  "ru": "Чёрный экран или зависание при загрузке"
+ },
+ "4ebfa1494a23": {
+  "en": "<b>Tip:</b> a big modset on a map like Chernarus 2020 can take a while to load – give it time first. If it stays black, check that your mods are up to date with the current preset and that the normal Antistasi Ultimate mod is off, then rejoin.",
+  "ru": "<b>Совет:</b> большой набор модов на карте вроде Chernarus 2020 грузится не сразу – сначала подождите. Если экран остаётся чёрным, проверьте, что моды соответствуют текущему пресету и что обычный мод Antistasi Ultimate отключён, затем перезайдите."
+ },
+ "8121e1d6b5cd": {
+  "en": "Still stuck? Ask in <b>#help-joining</b> and, if you can, attach your RPT log (see \"How do I report a bug?\").",
+  "ru": "Не помогло? Спросите в <b>#help-joining</b> и по возможности приложите RPT-лог (см. «Как сообщить о баге?»)."
+ },
+ "8f5417ae71d6": {
+  "en": "TFAR doesn't move me / no radio",
+  "ru": "TFAR не перемещает меня / рация не работает"
+ },
+ "5c2f4aa671ab": {
+  "en": "Use <b>TeamSpeak 3</b>, not TeamSpeak 5.",
+  "ru": "Используйте <b>TeamSpeak 3</b>, а не TeamSpeak 5."
+ },
+ "fa2417b42aa6": {
+  "en": "Install the plugin from the TFAR mod folder (<code>teamspeak\\<wbr>task_force_<wbr>radio.ts3_plugin</code>) and restart TeamSpeak.",
+  "ru": "Установите плагин из папки мода TFAR (<code>teamspeak\\<wbr>task_force_<wbr>radio.ts3_plugin</code>) и перезапустите TeamSpeak."
+ },
+ "1575b10db04c": {
+  "en": "Be connected to the TeamSpeak server from <b>#teamspeak</b> with the <b>same nickname as in Arma</b>.",
+  "ru": "Будьте подключены к серверу TeamSpeak из <b>#teamspeak</b> с <b>тем же ником, что и в Arma</b>."
+ },
+ "cffb86e27206": {
+  "en": "<b>Tip:</b> check that the Task Force Radio plugin is enabled in TeamSpeak's plugin settings, and that TeamSpeak is running before you join the game.",
+  "ru": "<b>Совет:</b> проверьте, что плагин Task Force Radio включён в настройках плагинов TeamSpeak и что TeamSpeak запущен до входа в игру."
+ },
+ "7eb591f54b8a": {
+  "en": "Low FPS – performance tips",
+  "ru": "Низкий FPS – советы по производительности"
+ },
+ "59de8f098b46": {
+  "en": "The preset already includes <b>Arma 3 Performance Overhaul</b> by bdhaas.",
+  "ru": "В пресет уже входит <b>Arma 3 Performance Overhaul</b> от bdhaas."
+ },
+ "3b0ba2cbbaab": {
+  "en": "<b>Tip:</b> lower the overall and object view distance in the video options – the biggest FPS lever in Arma 3.",
+  "ru": "<b>Совет:</b> уменьшите общую дальность прорисовки и дальность прорисовки объектов в настройках видео – это главный рычаг FPS в Arma 3."
+ },
+ "828d1c6e007d": {
+  "en": "<b>Tip:</b> lower shadows and terrain quality, and close heavy programs running in the background.",
+  "ru": "<b>Совет:</b> снизьте качество теней и ландшафта и закройте тяжёлые фоновые программы."
+ },
+ "cc5d9d3ddce2": {
+  "en": "<b>Tip:</b> towns and big fights are the heaviest places – FPS there is usually lower than in open fields.",
+  "ru": "<b>Совет:</b> города и крупные бои – самые тяжёлые места, FPS там обычно ниже, чем в поле."
+ },
+ "388d7e73f3f6": {
+  "en": "Can I switch teams?",
+  "ru": "Можно ли сменить команду?"
+ },
+ "c8773b9f273c": {
+  "en": "No. Your faction locks the first time you join; taking a slot of the other faction later sends you back to the lobby. Switching is only possible with staff permission, at most once per campaign (rule 6).",
+  "ru": "Нет. Фракция закрепляется при первом входе; если позже занять слот другой фракции, вас вернёт в лобби. Сменить сторону можно только с разрешения staff и не чаще раза за кампанию (правило 6)."
+ },
+ "f91713ee9965": {
+  "en": "Which slot is which side?",
+  "ru": "Какой слот за какую сторону?"
+ },
+ "52dbc2fa7dfb": {
+  "en": "Independent slot = green <b>Rebels 1</b> (south-west). OPFOR slot = red <b>Rebels 2</b> (north-east). The AI <b>Occupants</b> (blue) hunt both.",
+  "ru": "Слот Independent = зелёные <b>Rebels 1</b> (юго-запад). Слот OPFOR = красные <b>Rebels 2</b> (северо-восток). ИИ-<b>оккупанты</b> (синие) охотятся на обе стороны."
+ },
+ "7b56b96d8e7d": {
+  "en": "More about the factions",
+  "ru": "Подробнее о фракциях"
+ },
+ "6a80db8b2a91": {
+  "en": "Which map?",
+  "ru": "Какая карта?"
+ },
+ "3d2e00fc018c": {
+  "en": "Only <b>Chernarus 2020</b> for now (CUP Terrains – Maps 2.0). Other maps don't have a PvP mission yet.",
+  "ru": "Пока только <b>Chernarus 2020</b> (CUP Terrains – Maps 2.0). Для других карт PvP-миссии ещё нет."
+ },
+ "051abad45fbf": {
+  "en": "Where is the help in game?",
+  "ru": "Где помощь в игре?"
+ },
+ "0da61bd876f7": {
+  "en": "Open the map and click the <b>\"PvP &amp; PvE Guide\"</b> button at the top right: topics with screenshots on global events, loot, modules, the spy, insurance, the radio truck, state aid and comeback missions.",
+  "ru": "Откройте карту и нажмите кнопку <b>«PvP &amp; PvE Guide»</b> справа вверху: разделы со скриншотами о глобальных событиях, добыче, модулях, шпионе, страховке, радиогрузовике, госпомощи и миссиях-реваншах."
+ },
+ "3b96bc2cf6db": {
+  "en": "How do I report a bug?",
+  "ru": "Как сообщить о баге?"
+ },
+ "ea45e1dc1e6c": {
+  "en": "Post it in Discord <b>#bug-reports</b>: what happened and where, plus a screenshot or your RPT log if you have one. Abusing bugs is against the rules (rule 2) – report them instead.",
+  "ru": "Напишите в Discord в <b>#bug-reports</b>: что случилось и где, плюс скриншот или RPT-лог, если есть. Использовать баги запрещено (правило 2) – вместо этого сообщайте о них."
+ },
+ "730d5a6b9de6": {
+  "en": "<b>Tip:</b> Arma 3 writes its RPT logs to <code>%LOCALAPPDATA%\\Arma 3</code> on Windows – attach the newest one.",
+  "ru": "<b>Совет:</b> Arma 3 сохраняет RPT-логи в <code>%LOCALAPPDATA%\\Arma 3</code> в Windows – приложите самый свежий."
+ },
+ "791bf5411cb4": {
+  "en": "FAQ – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
  "78851832d4b2": {
   "en": "Gameplay &amp; features",
   "ru": "Геймплей и возможности"
@@ -1199,6 +1311,14 @@
   "en": "Each faction elects its own commander, only among its own players. The commander places and moves the HQ, calls the spy and manages the faction. In the test event both commanders picked their HQ on the map after the start.",
   "ru": "Каждая фракция выбирает своего командира – только среди своих игроков. Командир ставит и переносит штаб, вызывает шпиона и управляет фракцией. На тестовом ивенте оба командира выбрали место штаба на карте после старта."
  },
+ "23d192bab372": {
+  "en": "Fortify your HQ: sandbags, an HMG and a mortar around the flag.",
+  "ru": "Укрепите штаб: мешки с песком, пулемёт и миномёт вокруг флага."
+ },
+ "4878398a1fc9": {
+  "en": "…and hold it when the attack comes.",
+  "ru": "…и удержите его, когда начнётся атака."
+ },
  "60b82ecfb3e5": {
   "en": "Global events: the hourly deal",
   "ru": "Глобальные события: ежечасная сделка"
@@ -1258,6 +1378,18 @@
  "abfd0ac543b2": {
   "en": "The backup",
   "ru": "Подкрепление"
+ },
+ "38265aa309a0": {
+  "en": "The deal: smugglers trade with the Occupants in the neutral band. Both factions race for it.",
+  "ru": "Сделка: контрабандисты торгуют с оккупантами в нейтральной полосе. Обе фракции спешат туда."
+ },
+ "f07470746b62": {
+  "en": "What you can take: suitcases of money, weapon crates, supplies and parked vehicles.",
+  "ru": "Что можно забрать: чемоданы с деньгами, ящики с оружием, припасы и стоящую технику."
+ },
+ "30d01335c51b": {
+  "en": "The backup: wipe out the deal and armed smugglers in civilian cars chase the module.",
+  "ru": "Подкрепление: уничтожьте сделку – и вооружённые контрабандисты на гражданских машинах погонятся за модулем."
  },
  "143900cef4a9": {
   "en": "Upgrade modules",
@@ -1323,9 +1455,9 @@
   "en": "Factory – module",
   "ru": "Завод – модуль"
  },
- "b5979c3ffe85": {
-  "en": "Install at a drop point (filmed at the HQ) – works the same at every location",
-  "ru": "Установка на точке (снято у штаба) – так же на любой локации"
+ "64553c3be458": {
+  "en": "Modules installed next to the drop point",
+  "ru": "Модули, установленные рядом с точкой"
  },
  "f9660dffba85": {
   "en": "▶ How it gets there",
@@ -1499,6 +1631,10 @@
   "en": "Killing players of the other faction is not punished. Teamkilling inside your own faction is.",
   "ru": "Убийство игроков другой фракции не наказывается. Тимкилл внутри своей фракции – наказывается."
  },
+ "c79b2ddeb194": {
+  "en": "Take their flag: the timer runs, the flag comes down – and the location is yours.",
+  "ru": "Захватите их флаг: таймер идёт, флаг опускается – и точка ваша."
+ },
  "636067cb6a07": {
   "en": "Rebel Intel – the spy",
   "ru": "Разведка повстанцев – шпион"
@@ -1579,6 +1715,14 @@
   "en": "More towers unlock stronger options and better odds.",
   "ru": "Больше вышек – сильнее опции и выше шансы."
  },
+ "5d46329b81e8": {
+  "en": "The spy drives up in a Lada, walks to your commander and offers his services.",
+  "ru": "Шпион приезжает на «Ладе», подходит к командиру и предлагает свои услуги."
+ },
+ "2b2c35dfd2ff": {
+  "en": "The spy menu: towns, track an enemy rebel, enemy missions, car bomb.",
+  "ru": "Меню шпиона: города, слежка за вражеским повстанцем, вражеские задания, заминированная машина."
+ },
  "94d6cda8d11b": {
   "en": "Spot alerts &amp; informants",
   "ru": "Тревоги и информаторы"
@@ -1643,6 +1787,14 @@
   "en": "Not enough money? Your commander gets a Yes/No box and can pay.",
   "ru": "Не хватает денег? Командир получает окно «Да/Нет» и может заплатить."
  },
+ "3b5d630ea1bf": {
+  "en": "Lost in the field? An insured vehicle comes back…",
+  "ru": "Потеряли технику? Застрахованная машина вернётся…"
+ },
+ "98f13264c46e": {
+  "en": "…to your garage after a repair. Each resource you hold makes insuring cheaper, each factory makes the repair shorter.",
+  "ru": "…в ваш гараж после ремонта. Каждый ваш ресурс удешевляет страховку, каждый завод сокращает ремонт."
+ },
  "b6999c0694ba": {
   "en": "Radio truck",
   "ru": "Радиомашина"
@@ -1662,6 +1814,10 @@
  "207a682b1876": {
   "en": "Can't be insured. A new one is available 15 minutes after the old one was destroyed.",
   "ru": "Не страхуется. Новую можно взять через 15 минут после уничтожения старой."
+ },
+ "9cceb271d67e": {
+  "en": "The radio truck (GAZ-66 R-142N): park it and choose “Activate respawn point” – the dish on the roof starts turning.",
+  "ru": "Радиогрузовик (GAZ-66 R-142N): поставьте его и выберите «Activate respawn point» – антенна на крыше начнёт вращаться."
  },
  "37d86b0edb0a": {
   "en": "Economy &amp; arsenal",
@@ -1734,6 +1890,10 @@
  "7b907d7413da": {
   "en": "Purple \"High value mission\" tasks from the Occupants: a high value target, take a location, an arms deal (3 trucks), sabotage, bring in an informant, a crash site (race for the flight recorder), a drop zone. The other faction is warned and sees the targets.",
   "ru": "Фиолетовые задания «High value mission» от оккупантов: важная цель, захват точки, сделка с оружием (3 грузовика), диверсия, доставка информатора, место крушения (гонка за бортовым самописцем), зона выброски. Другая фракция получает предупреждение и видит цели."
+ },
+ "9324c6fe9d55": {
+  "en": "State aid: a faction that is far behind gets vehicles and weapons of the Occupants straight into its garage and arsenal.",
+  "ru": "Госпомощь: сильно отстающая фракция получает технику и оружие оккупантов прямо в гараж и арсенал."
  },
  "7f0c45f94437": {
   "en": "Test event setup",
@@ -1839,6 +1999,10 @@
   "en": "Keeps the server smooth – fewer attacks when the server FPS drops.",
   "ru": "Держит сервер плавным – меньше атак, когда падает FPS сервера."
  },
+ "9667f8fc77a8": {
+  "en": "Every system is explained in game too: open the map and click the PvP & PvE Guide button.",
+  "ru": "Каждая система объяснена и в игре: откройте карту и нажмите кнопку PvP & PvE Guide."
+ },
  "6cfef97c070f": {
   "en": "New rebels welcome",
   "ru": "Новым повстанцам рады"
@@ -1855,8 +2019,8 @@
   "en": "12 December, Rebels 1 vs Rebels 2. Anonymous, English or Russian. Your answers shape these features.",
   "ru": "12 декабря, Rebels 1 против Rebels 2. Анонимно, на английском или русском. Ваши ответы влияют на эти механики."
  },
- "a4d5934a0dc9": {
-  "en": "Aerial view of a Chernarus coast town and bay",
+ "b0879e49b47c": {
+  "en": "The map split: Area 1 (south-west) for Rebels 1, the neutral band in the middle and Area 2 (north-east) for Rebels 2.",
   "ru": ""
  },
  "3a10a41d6133": {
@@ -1887,8 +2051,8 @@
   "en": "Smuggler pickup on a forest road",
   "ru": ""
  },
- "544ca6fd8f87": {
-  "en": "A T-90 tank firing, dust cloud from the muzzle",
+ "75cdbbd6d3d9": {
+  "en": "A comeback mission: a well-paid High value mission for the faction that is far behind.",
   "ru": ""
  },
  "b0dd332f963f": {
@@ -2439,134 +2603,6 @@
   "en": "main mod",
   "ru": "основной мод"
  },
- "b858957f321f": {
-  "en": "Troubleshooting &amp; FAQ",
-  "ru": "Проблемы и FAQ"
- },
- "455ac12a028d": {
-  "en": "Lines marked \"Tip\" are general Arma 3 advice",
-  "ru": "Пункты с пометкой «Совет» – общие советы по Arma 3"
- },
- "8126a44f933b": {
-  "en": "\"Missing mods\" or mod mismatch when joining",
-  "ru": "«Missing mods» или несовпадение модов при входе"
- },
- "c7ac97858f6b": {
-  "en": "The server expects exactly the event preset. Import the latest preset from <b>#modlist</b>, click <b>Subscribe to missing mods</b>, wait until Steam has finished downloading, then load the preset again. Make sure the normal Antistasi Ultimate mod and the normal PvP &amp; PvE mod are switched off – only <b>AtiPVPVETEST</b> should be loaded.",
-  "ru": "Сервер ожидает ровно пресет ивента. Импортируйте свежий пресет из <b>#modlist</b>, нажмите <b>Subscribe to missing mods</b>, дождитесь окончания загрузки в Steam и снова загрузите пресет. Убедитесь, что обычный мод Antistasi Ultimate и обычный мод PvP &amp; PvE отключены – загружен должен быть только <b>AtiPVPVETEST</b>."
- },
- "15f60a5126b5": {
-  "en": "<b>Tip:</b> if a mod still won't match, let Steam finish all pending Workshop updates and restart the launcher before joining.",
-  "ru": "<b>Совет:</b> если мод всё ещё не совпадает, дождитесь, пока Steam установит все обновления Workshop, и перезапустите лаунчер перед входом."
- },
- "f51279b3b6b7": {
-  "en": "Black screen or stuck while loading",
-  "ru": "Чёрный экран или зависание при загрузке"
- },
- "4ebfa1494a23": {
-  "en": "<b>Tip:</b> a big modset on a map like Chernarus 2020 can take a while to load – give it time first. If it stays black, check that your mods are up to date with the current preset and that the normal Antistasi Ultimate mod is off, then rejoin.",
-  "ru": "<b>Совет:</b> большой набор модов на карте вроде Chernarus 2020 грузится не сразу – сначала подождите. Если экран остаётся чёрным, проверьте, что моды соответствуют текущему пресету и что обычный мод Antistasi Ultimate отключён, затем перезайдите."
- },
- "8121e1d6b5cd": {
-  "en": "Still stuck? Ask in <b>#help-joining</b> and, if you can, attach your RPT log (see \"How do I report a bug?\").",
-  "ru": "Не помогло? Спросите в <b>#help-joining</b> и по возможности приложите RPT-лог (см. «Как сообщить о баге?»)."
- },
- "8f5417ae71d6": {
-  "en": "TFAR doesn't move me / no radio",
-  "ru": "TFAR не перемещает меня / рация не работает"
- },
- "5c2f4aa671ab": {
-  "en": "Use <b>TeamSpeak 3</b>, not TeamSpeak 5.",
-  "ru": "Используйте <b>TeamSpeak 3</b>, а не TeamSpeak 5."
- },
- "fa2417b42aa6": {
-  "en": "Install the plugin from the TFAR mod folder (<code>teamspeak\\<wbr>task_force_<wbr>radio.ts3_plugin</code>) and restart TeamSpeak.",
-  "ru": "Установите плагин из папки мода TFAR (<code>teamspeak\\<wbr>task_force_<wbr>radio.ts3_plugin</code>) и перезапустите TeamSpeak."
- },
- "1575b10db04c": {
-  "en": "Be connected to the TeamSpeak server from <b>#teamspeak</b> with the <b>same nickname as in Arma</b>.",
-  "ru": "Будьте подключены к серверу TeamSpeak из <b>#teamspeak</b> с <b>тем же ником, что и в Arma</b>."
- },
- "cffb86e27206": {
-  "en": "<b>Tip:</b> check that the Task Force Radio plugin is enabled in TeamSpeak's plugin settings, and that TeamSpeak is running before you join the game.",
-  "ru": "<b>Совет:</b> проверьте, что плагин Task Force Radio включён в настройках плагинов TeamSpeak и что TeamSpeak запущен до входа в игру."
- },
- "7eb591f54b8a": {
-  "en": "Low FPS – performance tips",
-  "ru": "Низкий FPS – советы по производительности"
- },
- "59de8f098b46": {
-  "en": "The preset already includes <b>Arma 3 Performance Overhaul</b> by bdhaas.",
-  "ru": "В пресет уже входит <b>Arma 3 Performance Overhaul</b> от bdhaas."
- },
- "3b0ba2cbbaab": {
-  "en": "<b>Tip:</b> lower the overall and object view distance in the video options – the biggest FPS lever in Arma 3.",
-  "ru": "<b>Совет:</b> уменьшите общую дальность прорисовки и дальность прорисовки объектов в настройках видео – это главный рычаг FPS в Arma 3."
- },
- "828d1c6e007d": {
-  "en": "<b>Tip:</b> lower shadows and terrain quality, and close heavy programs running in the background.",
-  "ru": "<b>Совет:</b> снизьте качество теней и ландшафта и закройте тяжёлые фоновые программы."
- },
- "cc5d9d3ddce2": {
-  "en": "<b>Tip:</b> towns and big fights are the heaviest places – FPS there is usually lower than in open fields.",
-  "ru": "<b>Совет:</b> города и крупные бои – самые тяжёлые места, FPS там обычно ниже, чем в поле."
- },
- "388d7e73f3f6": {
-  "en": "Can I switch teams?",
-  "ru": "Можно ли сменить команду?"
- },
- "c8773b9f273c": {
-  "en": "No. Your faction locks the first time you join; taking a slot of the other faction later sends you back to the lobby. Switching is only possible with staff permission, at most once per campaign (rule 6).",
-  "ru": "Нет. Фракция закрепляется при первом входе; если позже занять слот другой фракции, вас вернёт в лобби. Сменить сторону можно только с разрешения staff и не чаще раза за кампанию (правило 6)."
- },
- "f91713ee9965": {
-  "en": "Which slot is which side?",
-  "ru": "Какой слот за какую сторону?"
- },
- "52dbc2fa7dfb": {
-  "en": "Independent slot = green <b>Rebels 1</b> (south-west). OPFOR slot = red <b>Rebels 2</b> (north-east). The AI <b>Occupants</b> (blue) hunt both.",
-  "ru": "Слот Independent = зелёные <b>Rebels 1</b> (юго-запад). Слот OPFOR = красные <b>Rebels 2</b> (северо-восток). ИИ-<b>оккупанты</b> (синие) охотятся на обе стороны."
- },
- "7b56b96d8e7d": {
-  "en": "More about the factions",
-  "ru": "Подробнее о фракциях"
- },
- "6a80db8b2a91": {
-  "en": "Which map?",
-  "ru": "Какая карта?"
- },
- "3d2e00fc018c": {
-  "en": "Only <b>Chernarus 2020</b> for now (CUP Terrains – Maps 2.0). Other maps don't have a PvP mission yet.",
-  "ru": "Пока только <b>Chernarus 2020</b> (CUP Terrains – Maps 2.0). Для других карт PvP-миссии ещё нет."
- },
- "051abad45fbf": {
-  "en": "Where is the help in game?",
-  "ru": "Где помощь в игре?"
- },
- "0da61bd876f7": {
-  "en": "Open the map and click the <b>\"PvP &amp; PvE Guide\"</b> button at the top right: topics with screenshots on global events, loot, modules, the spy, insurance, the radio truck, state aid and comeback missions.",
-  "ru": "Откройте карту и нажмите кнопку <b>«PvP &amp; PvE Guide»</b> справа вверху: разделы со скриншотами о глобальных событиях, добыче, модулях, шпионе, страховке, радиогрузовике, госпомощи и миссиях-реваншах."
- },
- "3b96bc2cf6db": {
-  "en": "How do I report a bug?",
-  "ru": "Как сообщить о баге?"
- },
- "ea45e1dc1e6c": {
-  "en": "Post it in Discord <b>#bug-reports</b>: what happened and where, plus a screenshot or your RPT log if you have one. Abusing bugs is against the rules (rule 2) – report them instead.",
-  "ru": "Напишите в Discord в <b>#bug-reports</b>: что случилось и где, плюс скриншот или RPT-лог, если есть. Использовать баги запрещено (правило 2) – вместо этого сообщайте о них."
- },
- "730d5a6b9de6": {
-  "en": "<b>Tip:</b> Arma 3 writes its RPT logs to <code>%LOCALAPPDATA%\\Arma 3</code> on Windows – attach the newest one.",
-  "ru": "<b>Совет:</b> Arma 3 сохраняет RPT-логи в <code>%LOCALAPPDATA%\\Arma 3</code> в Windows – приложите самый свежий."
- },
- "09f539658f74": {
-  "en": "Can I record or stream?",
-  "ru": "Можно ли записывать или стримить?"
- },
- "6cdd94e5e069": {
-  "en": "Yes – recording and sharing videos is welcome (share them in #screenshots-and-clips). Don't re-upload the mod files, and don't use streams to pass info to the other team (rule 4, no ghosting).",
-  "ru": "Да – запись и публикация видео приветствуются (делитесь в #screenshots-and-clips). Не перезаливайте файлы мода и не используйте стримы, чтобы передавать информацию другой команде (правило 4, без «гостинга»)."
- },
  "cf63755410f7": {
   "en": "Ready, rebel?",
   "ru": "Готов, повстанец?"
@@ -2825,6 +2861,10 @@
  },
  "bf2f64f16735": {
   "en": "T-90 driving through an industrial town street",
+  "ru": ""
+ },
+ "a4d5934a0dc9": {
+  "en": "Aerial view of a Chernarus coast town and bay",
   "ru": ""
  },
  "97cf14b88039": {
