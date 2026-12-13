@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" translate="no" class="notranslate"
+      data-title-en="How to Join &amp; Play – Antistasi Ultimate PvP &amp; PvE"
+      data-title-ru="Как играть – Antistasi Ultimate PvP &amp; PvE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>How to Join &amp; Play – Antistasi Ultimate PvP &amp; PvE</title>
+<meta name="description" content="How to join Antistasi Ultimate PvP &amp; PvE: requirements, step-by-step setup, the full 49-mod event modlist, TeamSpeak + Task Force Radio and troubleshooting.">
+<meta name="theme-color" content="#0b0c0a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Antistasi Ultimate – PvP &amp; PvE">
+<meta property="og:title" content="How to Join &amp; Play – Antistasi Ultimate PvP &amp; PvE">
+<meta property="og:description" content="How to join Antistasi Ultimate PvP &amp; PvE: requirements, step-by-step setup, the full 49-mod event modlist, TeamSpeak + Task Force Radio and troubleshooting.">
+<meta property="og:image" content="https://basdehaas19981010-ops.github.io/antistasi-pvpve/assets/media/og.jpg">
+<meta property="og:url" content="https://basdehaas19981010-ops.github.io/antistasi-pvpve/join.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/media/favicon.png">
+<link rel="apple-touch-icon" href="assets/media/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Roboto+Condensed:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var h=document.documentElement,l="en",q=null,s=null;try{q=new URLSearchParams(location.search).get("lang");s=localStorage.getItem("au_lang");}catch(e){}if(q==="en"||q==="ru")l=q;else if(s==="en"||s==="ru")l=s;else if((navigator.language||"").toLowerCase().indexOf("ru")===0)l="ru";h.setAttribute("data-lang",l);h.lang=l;h.className+=" js";})();</script>
+</head>
+<body data-page="join">
+<a class="skip-link" href="#main"><span lang="en">Skip to content</span><span lang="ru">К содержанию</span></a>
+<video id="bg" muted loop playsinline preload="auto" poster="assets/media/bg_poster.jpg" aria-hidden="true"><source src="assets/media/bg.mp4" type="video/mp4"></video>
+<div id="shade"></div><div id="grain"></div>
+
+<header class="site-header">
+  <a class="logo-link" href="index.html" aria-label="Antistasi Ultimate PvP &amp; PvE – home">
+    <img src="assets/media/logo.png" alt="" width="42" height="42">
+    <span class="brand"><b>Antistasi Ultimate</b><span>PVP &amp; PVE</span></span>
+  </a>
+  <nav class="main-nav" id="main-nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html"><span lang="en">Home</span><span lang="ru">Главная</span></a></li>
+      <li><a href="gameplay.html"><span lang="en">Gameplay</span><span lang="ru">Геймплей</span></a></li>
+      <li><a href="join.html"><span lang="en">Join</span><span lang="ru">Как играть</span></a></li>
+      <li><a href="events.html"><span lang="en">Events</span><span lang="ru">Ивенты</span></a></li>
+      <li><a href="media.html"><span lang="en">Media</span><span lang="ru">Медиа</span></a></li>
+      <li><a href="community.html"><span lang="en">Community</span><span lang="ru">Сообщество</span></a></li>
+      <li class="nav-survey"><a href="https://basdehaas19981010-ops.github.io/antistasi-survey/" data-survey><span lang="en">Survey ▸</span><span lang="ru">Опрос ▸</span></a></li>
+    </ul>
+  </nav>
+  <div class="header-actions">
+    <a class="btn-survey btn-survey-head" href="https://basdehaas19981010-ops.github.io/antistasi-survey/" data-survey><span class="dot"></span><span lang="en">Survey</span><span lang="ru">Опрос</span></a>
+    <div class="lang" role="group" aria-label="Language / Язык">
+      <button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ru">RU</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menu"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="kicker"><span lang="en">How to join &amp; play</span><span lang="ru">Как присоединиться и играть</span></span>
+      <h1><span lang="en">From zero to the lobby</span><span lang="ru">От нуля до лобби</span></h1>
+      <p><span lang="en">Everything you need to get into a match: what to install, the full event modlist, TeamSpeak with Task Force Radio, and fixes for the usual problems. Server address and passwords are never on this site – they are posted in Discord.</span><span lang="ru">Всё, что нужно, чтобы попасть в бой: что установить, полный модлист ивента, TeamSpeak с Task Force Radio и решения типичных проблем. Адреса серверов и пароли на этом сайте не публикуются – они есть в Discord.</span></p>
+      <div class="row mt-2">
+        <a class="btn discord" href="https://discord.gg/U7F3rzHfPR"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 -.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.8-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg><span lang="en">Join on Discord</span><span lang="ru">Вступить в Discord</span></a>
+        <a class="btn primary" href="#steps"><span lang="en">Step-by-step guide</span><span lang="ru">Пошаговая инструкция</span> ▸</a>
+        <a class="btn ghost" href="#modlist"><span lang="en">Modlist</span><span lang="ru">Модлист</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REQUIREMENTS ============ -->
+  <section class="section" id="requirements">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">What you need</span><span lang="ru">Что понадобится</span></h2>
+        <small><span lang="en">Check this before event day</span><span lang="ru">Проверьте до дня ивента</span></small>
+      </div></div>
+      <div class="split">
+        <div class="panel reveal">
+          <ul class="list">
+            <li lang="en"><b>Arma 3</b> on PC (Steam).</li>
+            <li lang="ru"><b>Arma 3</b> на ПК (Steam).</li>
+            <li lang="en">A <b>Discord</b> account – sign-ups, the modlist preset, server details and TeamSpeak info are all there.</li>
+            <li lang="ru">Аккаунт <b>Discord</b> – запись, пресет модлиста, данные сервера и TeamSpeak находятся там.</li>
+            <li lang="en"><b>The event modlist</b> (49 mods, launcher preset "Antistasi PVPVE TST 26") – a big download, so get it in advance.</li>
+            <li lang="ru"><b>Модлист ивента</b> (49 модов, пресет лаунчера «Antistasi PVPVE TST 26») – загрузка большая, скачайте заранее.</li>
+            <li lang="en"><b>TeamSpeak 3</b> (not TeamSpeak 5) with the <b>Task Force Radio</b> plugin for in-game radio.</li>
+            <li lang="ru"><b>TeamSpeak 3</b> (не TeamSpeak 5) с плагином <b>Task Force Radio</b> для игровой рации.</li>
+            <li lang="en">Map: <b>Chernarus 2020</b> (CUP Terrains – Maps 2.0, part of the modlist).</li>
+            <li lang="ru">Карта: <b>Chernarus 2020</b> (CUP Terrains – Maps 2.0, входит в модлист).</li>
+          </ul>
+          <div class="callout warn mt-2">
+            <p lang="en"><b>Don't load the normal Antistasi Ultimate mod</b> (or the normal PvP &amp; PvE mod) together with the event build <b>AtiPVPVETEST</b>. Same files, conflicts – the mod warns you if you do. Switch it off in the launcher.</p>
+            <p lang="ru"><b>Не загружайте обычный мод Antistasi Ultimate</b> (и обычный мод PvP &amp; PvE) вместе с ивентовой сборкой <b>AtiPVPVETEST</b>. Одни и те же файлы, конфликты – мод предупредит вас. Отключите его в лаунчере.</p>
+          </div>
+        </div>
+        <div class="stack reveal d1">
+          <div class="framed">
+            <img src="assets/media/shot_10.jpg" width="1280" height="720" loading="lazy" data-i18n
+                 alt="A rebel squad at their flagpole HQ" data-en-alt="A rebel squad at their flagpole HQ" data-ru-alt="Отряд повстанцев у флагштока своего штаба">
+          </div>
+          <div class="badges">
+            <span class="badge green"><i>◆</i>Rebels 1</span>
+            <span class="badge red"><i>◆</i>Rebels 2</span>
+            <span class="badge blue"><i>◆</i><span lang="en">Occupants (AI)</span><span lang="ru">Оккупанты (ИИ)</span></span>
+            <span class="badge"><i>◆</i>Chernarus 2020</span>
+          </div>
+          <p class="small muted" lang="en">The mod is in alpha / test stage – bugs are expected. Report them on Discord.</p>
+          <p class="small muted" lang="ru">Мод в стадии альфы / теста – баги ожидаемы. Сообщайте о них в Discord.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STEPS ============ -->
+  <section class="section" id="steps">
+    <div class="wrap narrow">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Step by step</span><span lang="ru">Шаг за шагом</span></h2>
+        <small><span lang="en">As communicated on Discord, December 2026</span><span lang="ru">Как описано в Discord, декабрь 2026</span></small>
+      </div></div>
+      <ol class="steps">
+        <li class="reveal">
+          <h3><span lang="en">Join the Discord</span><span lang="ru">Зайдите в Discord</span></h3>
+          <p lang="en">Join the server, read <b>#rules</b> and click <b>✅ Accept</b> to unlock the rest of the channels. Optional: in <b>#pick-roles</b> turn on the <b>Game Night</b> ping (operation planned) and the <b>Mod Updates</b> ping (new Workshop version).</p>
+          <p lang="ru">Зайдите на сервер, прочитайте <b>#rules</b> и нажмите <b>✅ Accept</b>, чтобы открыть остальные каналы. По желанию: в <b>#pick-roles</b> включите уведомления <b>Game Night</b> (запланирована операция) и <b>Mod Updates</b> (новая версия в Workshop).</p>
+          <a class="link-arrow" href="https://discord.gg/U7F3rzHfPR"><span lang="en">Open the Discord invite</span><span lang="ru">Открыть приглашение в Discord</span></a>
+        </li>
+        <li class="reveal">
+          <h3><span lang="en">Sign up for the event</span><span lang="ru">Запишитесь на ивент</span></h3>
+          <p lang="en">Click <b>Interested</b> on the Discord scheduled event – your name goes on the sign-up list automatically. For the test event it was first come, first served, max 12 per side.</p>
+          <p lang="ru">Нажмите <b>Interested</b> в запланированном событии Discord – ваше имя автоматически попадёт в список. На тестовом ивенте действовал принцип «кто первый, тот и в игре», максимум 12 на сторону.</p>
+          <a class="link-arrow" href="events.html"><span lang="en">Events &amp; next dates</span><span lang="ru">Ивенты и ближайшие даты</span></a>
+        </li>
+        <li class="reveal">
+          <h3><span lang="en">Subscribe to the mods</span><span lang="ru">Подпишитесь на моды</span></h3>
+          <p lang="en">Download the launcher preset file from <b>#modlist</b>. In the <b>Arma 3 Launcher → Mods → Preset → Import</b>, pick the file, then click <b>Subscribe to missing mods</b> and let Steam download everything.</p>
+          <p lang="ru">Скачайте файл пресета лаунчера из <b>#modlist</b>. В <b>Arma 3 Launcher → Mods → Preset → Import</b> выберите файл, затем нажмите <b>Subscribe to missing mods</b> и дождитесь, пока Steam всё скачает.</p>
+          <a class="link-arrow" href="#modlist"><span lang="en">See the full modlist below</span><span lang="ru">Полный модлист ниже</span></a>
+        </li>
+        <li class="reveal">
+          <h3><span lang="en">Load the modset</span><span lang="ru">Загрузите набор модов</span></h3>
+          <p lang="en">Load the preset <b>"Antistasi PVPVE TST 26"</b> in the launcher so exactly those mods are active – and make sure the normal Antistasi Ultimate mod is switched off.</p>
+          <p lang="ru">Загрузите пресет <b>«Antistasi PVPVE TST 26»</b> в лаунчере, чтобы были включены именно эти моды, – и убедитесь, что обычный мод Antistasi Ultimate отключён.</p>
+        </li>
+        <li class="reveal">
+          <h3><span lang="en">Set up TeamSpeak + Task Force Radio</span><span lang="ru">Настройте TeamSpeak + Task Force Radio</span></h3>
+          <p lang="en">Install TeamSpeak 3 and the TFAR plugin, then connect to the TeamSpeak server with the same nickname as in Arma. Details in the section below.</p>
+          <p lang="ru">Установите TeamSpeak 3 и плагин TFAR, затем подключитесь к серверу TeamSpeak с тем же ником, что и в Arma. Подробности в разделе ниже.</p>
+          <a class="link-arrow" href="#teamspeak"><span lang="en">TeamSpeak guide</span><span lang="ru">Инструкция по TeamSpeak</span></a>
+        </li>
+        <li class="reveal">
+          <h3><span lang="en">Connect to the server</span><span lang="ru">Подключитесь к серверу</span></h3>
+          <p lang="en">Arma 3 Launcher → <b>Server Browser</b> → <b>Direct Connect</b>. The connection details (address and password) are posted in Discord <b>#join-server</b> – they are never published on this site.</p>
+          <p lang="ru">Arma 3 Launcher → <b>Server Browser</b> → <b>Direct Connect</b>. Данные для подключения (адрес и пароль) опубликованы в Discord в канале <b>#join-server</b> – на этом сайте их нет и не будет.</p>
+        </li>
+        <li class="reveal">
+          <h3><span lang="en">Pick your side in the lobby</span><span lang="ru">Выберите сторону в лобби</span></h3>
+          <p lang="en"><span class="dot-green"></span> Green slot = <b>Rebels 1</b> (Independent, south-west). <span class="dot-red"></span> Red slot = <b>Rebels 2</b> (OPFOR, north-east). Check the team list first and keep the teams balanced. <b>Once you have picked a team you can not switch</b> – your faction locks the first time you join.</p>
+          <p lang="ru"><span class="dot-green"></span> Зелёный слот = <b>Rebels 1</b> (Independent, юго-запад). <span class="dot-red"></span> Красный слот = <b>Rebels 2</b> (OPFOR, северо-восток). Сначала посмотрите список команд и держите баланс. <b>Выбрав команду, сменить её уже нельзя</b> – фракция закрепляется за вами при первом входе.</p>
+        </li>
+        <li class="reveal">
+          <h3><span lang="en">Optional: link your account</span><span lang="ru">По желанию: привяжите аккаунт</span></h3>
+          <p lang="en">In <b>#link-account</b> type <code>!link &lt;in-game name&gt;</code>. When you take a slot, the bot gives you your team role and colour and access to your team's secret HQ channel.</p>
+          <p lang="ru">В канале <b>#link-account</b> напишите <code>!link &lt;игровой ник&gt;</code>. Когда вы займёте слот, бот выдаст вам роль и цвет команды и доступ к секретному каналу штаба вашей команды.</p>
+        </li>
+      </ol>
+      <div class="callout mt-2 reveal">
+        <p lang="en">Problems? Ask in <b>#help-joining</b> or hop into the <b>Support Comms</b> voice channel on Discord.</p>
+        <p lang="ru">Проблемы? Спросите в <b>#help-joining</b> или зайдите в голосовой канал <b>Support Comms</b> в Discord.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEAMSPEAK ============ -->
+  <section class="section" id="teamspeak">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">TeamSpeak &amp; Task Force Radio</span><span lang="ru">TeamSpeak и Task Force Radio</span></h2>
+        <small><span lang="en">Radio that works like a real radio</span><span lang="ru">Рация, которая работает как настоящая</span></small>
+      </div></div>
+      <div class="grid grid-2">
+        <div class="panel reveal">
+          <ol class="steps">
+            <li>
+              <h4><span lang="en">Install TeamSpeak 3</span><span lang="ru">Установите TeamSpeak 3</span></h4>
+              <p lang="en">The TeamSpeak <b>3</b> client – not TeamSpeak 5.</p>
+              <p lang="ru">Клиент TeamSpeak <b>3</b> – не TeamSpeak 5.</p>
+              <a class="link-arrow" href="https://teamspeak.com/en/downloads/"><span lang="en">TeamSpeak downloads</span><span lang="ru">Загрузка TeamSpeak</span></a>
+            </li>
+            <li>
+              <h4><span lang="en">Install the TFAR plugin</span><span lang="ru">Установите плагин TFAR</span></h4>
+              <p lang="en">In the Task Force Radio mod folder, double-click <code>teamspeak\<wbr>task_force_<wbr>radio.ts3_plugin</code> → Install → restart TeamSpeak.</p>
+              <p lang="ru">В папке мода Task Force Radio дважды щёлкните <code>teamspeak\<wbr>task_force_<wbr>radio.ts3_plugin</code> → Install → перезапустите TeamSpeak.</p>
+            </li>
+            <li>
+              <h4><span lang="en">Connect to the TeamSpeak server</span><span lang="ru">Подключитесь к серверу TeamSpeak</span></h4>
+              <p lang="en">Address and password are posted in Discord <b>#teamspeak</b>. Use the <b>same nickname as in Arma</b>.</p>
+              <p lang="ru">Адрес и пароль – в Discord в канале <b>#teamspeak</b>. Используйте <b>тот же ник, что и в Arma</b>.</p>
+            </li>
+            <li>
+              <h4><span lang="en">Join the game</span><span lang="ru">Заходите в игру</span></h4>
+              <p lang="en">In game, TFAR moves you to the TaskForceRadio channel automatically.</p>
+              <p lang="ru">В игре TFAR автоматически переместит вас в канал TaskForceRadio.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="panel reveal d1">
+          <p class="lead" lang="en">Video guides (posted in #teamspeak)</p>
+          <p class="lead" lang="ru">Видеоинструкции (из канала #teamspeak)</p>
+          <ul class="list">
+            <li><a href="https://www.youtube.com/watch?v=2hK5D1lHr8Q"><span lang="en">Full TeamSpeak 3 + TFAR beta setup</span><span lang="ru">Полная настройка TeamSpeak 3 + TFAR beta</span></a></li>
+            <li><a href="https://www.youtube.com/watch?v=_WLFv9B9LSw"><span lang="en">Quick version (66-second short)</span><span lang="ru">Коротко (66 секунд)</span></a></li>
+            <li><a href="https://www.youtube.com/watch?v=8FEZljkv204"><span lang="en">TFAR for beginners</span><span lang="ru">TFAR для начинающих</span></a></li>
+          </ul>
+          <p class="small muted" lang="en">These are third-party YouTube videos (opens YouTube).</p>
+          <p class="small muted" lang="ru">Это сторонние видео на YouTube (открываются на YouTube).</p>
+          <div class="callout mt-2">
+            <p lang="en">In the test event each side got its own long-range radio encryption – the other team can't listen in on your LR channel.</p>
+            <p lang="ru">На тестовом ивенте у каждой стороны было своё шифрование дальних раций – другая команда не слышит ваш LR-канал.</p>
+          </div>
+          <p class="small muted mt-2" lang="en">Rule 7 (Comms): use the right voice channel; no soundboards, shouting or music over the radio.</p>
+          <p class="small muted mt-2" lang="ru">Правило 7 (связь): используйте нужный голосовой канал; никаких саундбордов, криков и музыки в эфире.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MODLIST ============ -->
+  <section class="section" id="modlist">
+    <div class="wrap">
+      <div class="caption-row">
+        <div class="caption reveal"><div class="bar"></div><div>
+          <h2><span lang="en">Full modlist</span><span lang="ru">Полный модлист</span></h2>
+          <small><span lang="en">49 mods · preset "Antistasi PVPVE TST 26" · posted 11 Dec 2026</span><span lang="ru">49 модов · пресет «Antistasi PVPVE TST 26» · опубликован 11 дек 2026</span></small>
+        </div></div>
+        <a class="btn ghost small reveal" href="https://discord.gg/U7F3rzHfPR"><span lang="en">Get the preset in #modlist</span><span lang="ru">Пресет в #modlist</span> ▸</a>
+      </div>
+      <div class="panel reveal mb-0">
+        <p lang="en">The server runs the <b>whole preset</b>, so load all 49 mods. The fastest way is the preset file from Discord <b>#modlist</b> (Import → Subscribe to missing mods). <b>Core</b> = mods the event build itself depends on; <b>Event preset</b> = the rest of the server modset. The list can change between events – #modlist always has the current version.</p>
+        <p lang="ru">На сервере запущен <b>весь пресет</b>, поэтому загружайте все 49 модов. Быстрее всего – файл пресета из Discord <b>#modlist</b> (Import → Subscribe to missing mods). <b>Основа</b> – моды, от которых зависит сама ивентовая сборка; <b>Пресет ивента</b> – остальной набор модов сервера. Список может меняться между ивентами – актуальная версия всегда в #modlist.</p>
+      </div>
+      <div class="table-wrap mt-2 reveal">
+        <table class="table">
+          <thead><tr><th>#</th><th><span lang="en">Mod</span><span lang="ru">Мод</span></th><th><span lang="en">Status</span><span lang="ru">Статус</span></th><th>Workshop</th></tr></thead>
+          <tbody>
+            <tr><td class="num">1</td><td>CBA_A3</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=450814997">Workshop ▸</a></td></tr>
+            <tr><td class="num">2</td><td>RKSL Studios - Attachments v3.02</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1661066023">Workshop ▸</a></td></tr>
+            <tr><td class="num">3</td><td>RHSUSAF</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=843577117">Workshop ▸</a></td></tr>
+            <tr><td class="num">4</td><td>RHSAFRF</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=843425103">Workshop ▸</a></td></tr>
+            <tr><td class="num">5</td><td>3CB BAF Equipment</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=893328083">Workshop ▸</a></td></tr>
+            <tr><td class="num">6</td><td>3CB BAF Weapons</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=893339590">Workshop ▸</a></td></tr>
+            <tr><td class="num">7</td><td>3CB BAF Vehicles</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=893349825">Workshop ▸</a></td></tr>
+            <tr><td class="num">8</td><td>CUP Terrains - Core</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=583496184">Workshop ▸</a></td></tr>
+            <tr><td class="num">9</td><td>ace</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=463939057">Workshop ▸</a></td></tr>
+            <tr><td class="num">10</td><td>3CB BAF Units</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=893346105">Workshop ▸</a></td></tr>
+            <tr><td class="num">11</td><td>RHSSAF</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=843632231">Workshop ▸</a></td></tr>
+            <tr><td class="num">12</td><td>RHSGREF</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=843593391">Workshop ▸</a></td></tr>
+            <tr><td class="num">13</td><td>Enhanced Movement</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=333310405">Workshop ▸</a></td></tr>
+            <tr><td class="num">14</td><td>CUP Terrains - Maps</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=583544987">Workshop ▸</a></td></tr>
+            <tr><td class="num">15</td><td>CUP Terrains - Maps 2.0</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1981964169">Workshop ▸</a></td></tr>
+            <tr><td class="num">16</td><td>KLPQ Music Radio</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1241545493">Workshop ▸</a></td></tr>
+            <tr><td class="num">17</td><td>Zeus Enhanced</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1779063631">Workshop ▸</a></td></tr>
+            <tr><td class="num">18</td><td>Advanced Towing</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=639837898">Workshop ▸</a></td></tr>
+            <tr><td class="num">19</td><td>ACE3 Arsenal Extended - Core</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2522638637">Workshop ▸</a></td></tr>
+            <tr><td class="num">20</td><td>FPV Drone Crocus</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3045129955">Workshop ▸</a></td></tr>
+            <tr><td class="num">21</td><td>Advanced Sling Loading</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=615007497">Workshop ▸</a></td></tr>
+            <tr><td class="num">22</td><td>Orion UAV</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3093850989">Workshop ▸</a></td></tr>
+            <tr><td class="num">23</td><td>Kamikaze Drone (FPV drones)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2957974874">Workshop ▸</a></td></tr>
+            <tr><td class="num">24</td><td>TV Guided missile (SPIKE NLOS)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2964986025">Workshop ▸</a></td></tr>
+            <tr><td class="num">25</td><td>CUP Terrains - CWA</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=853743366">Workshop ▸</a></td></tr>
+            <tr><td class="num">26</td><td>3CB Factions</td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1673456286">Workshop ▸</a></td></tr>
+            <tr><td class="num">27</td><td>3CB BAF Vehicles (Servicing extension)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1135543967">Workshop ▸</a></td></tr>
+            <tr><td class="num">28</td><td>3CB BAF Units (RHS compatibility)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1135541175">Workshop ▸</a></td></tr>
+            <tr><td class="num">29</td><td>3CB BAF Units (ACE compatibility)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1135539579">Workshop ▸</a></td></tr>
+            <tr><td class="num">30</td><td>3CB BAF Vehicles (RHS reskins)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1515851169">Workshop ▸</a></td></tr>
+            <tr><td class="num">31</td><td>3CB BAF Weapons (RHS ammo compatibility)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1515845502">Workshop ▸</a></td></tr>
+            <tr><td class="num">32</td><td>Simple Civilian Behaviour</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3529745801">Workshop ▸</a></td></tr>
+            <tr><td class="num">33</td><td>No More Aircraft Bouncing</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1770265310">Workshop ▸</a></td></tr>
+            <tr><td class="num">34</td><td>Zeus Ex Machina - Multiplayer Mission creation (v1.0 Import Export)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3612647089">Workshop ▸</a></td></tr>
+            <tr><td class="num">35</td><td>JSRS SOUNDMOD</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=861133494">Workshop ▸</a></td></tr>
+            <tr><td class="num">36</td><td>Turret Tweaks</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3475038178">Workshop ▸</a></td></tr>
+            <tr><td class="num">37</td><td>STALKER VOICES FOR AI</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1310092312">Workshop ▸</a></td></tr>
+            <tr><td class="num">38</td><td>ANZINS Sun</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1932972983">Workshop ▸</a></td></tr>
+            <tr><td class="num">39</td><td>DUI - Squad Radar</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1638341685">Workshop ▸</a></td></tr>
+            <tr><td class="num">40</td><td>Enhanced Movement Rework</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2034363662">Workshop ▸</a></td></tr>
+            <tr><td class="num">41</td><td>Gruppe Adler Trenches</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1224892496">Workshop ▸</a></td></tr>
+            <tr><td class="num">42</td><td>Smart Combat AI - Realistic Reactions &amp; Tactics V2</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3800356547">Workshop ▸</a></td></tr>
+            <tr><td class="num">43</td><td>Swim Faster</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=1808723766">Workshop ▸</a></td></tr>
+            <tr><td class="num">44</td><td>[GAD] KLPQ Music Radio Pack 1970 - 2000</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2416977679">Workshop ▸</a></td></tr>
+            <tr><td class="num">45</td><td>Task Force Arrowhead Radio (BETA!!!)</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=894678801">Workshop ▸</a></td></tr>
+            <tr><td class="num">46</td><td>Project SFX: Remastered</td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2129532219">Workshop ▸</a></td></tr>
+            <tr><td class="num">47</td><td>Btest V0.343 <span class="small muted">(BDH Tank Mod)</span><span class="own"><span lang="en">by bdhaas</span><span lang="ru">от bdhaas</span></span></td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854073067">Workshop ▸</a></td></tr>
+            <tr><td class="num">48</td><td>@AtiPVPVETEST <span class="small muted">(<span lang="en">the PvP &amp; PvE event build</span><span lang="ru">ивентовая сборка PvP &amp; PvE</span>)</span><span class="own"><span lang="en">main mod</span><span lang="ru">основной мод</span></span></td><td><span class="badge accent"><span lang="en">Core</span><span lang="ru">Основа</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181">Workshop ▸</a></td></tr>
+            <tr><td class="num">49</td><td>Arma 3 Performance Overhaul<span class="own"><span lang="en">by bdhaas</span><span lang="ru">от bdhaas</span></span></td><td><span class="badge"><span lang="en">Event preset</span><span lang="ru">Пресет ивента</span></span></td><td><a class="btn ghost small" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3853816514">Workshop ▸</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq">
+    <div class="wrap narrow">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Troubleshooting &amp; FAQ</span><span lang="ru">Проблемы и FAQ</span></h2>
+        <small><span lang="en">Lines marked "Tip" are general Arma 3 advice</span><span lang="ru">Пункты с пометкой «Совет» – общие советы по Arma 3</span></small>
+      </div></div>
+      <div class="accordion" data-single>
+        <details class="acc" id="faq-mods">
+          <summary><span lang="en">"Missing mods" or mod mismatch when joining</span><span lang="ru">«Missing mods» или несовпадение модов при входе</span></summary>
+          <div class="acc-body">
+            <p lang="en">The server expects exactly the event preset. Import the latest preset from <b>#modlist</b>, click <b>Subscribe to missing mods</b>, wait until Steam has finished downloading, then load the preset again. Make sure the normal Antistasi Ultimate mod and the normal PvP &amp; PvE mod are switched off – only <b>AtiPVPVETEST</b> should be loaded.</p>
+            <p lang="ru">Сервер ожидает ровно пресет ивента. Импортируйте свежий пресет из <b>#modlist</b>, нажмите <b>Subscribe to missing mods</b>, дождитесь окончания загрузки в Steam и снова загрузите пресет. Убедитесь, что обычный мод Antistasi Ultimate и обычный мод PvP &amp; PvE отключены – загружен должен быть только <b>AtiPVPVETEST</b>.</p>
+            <p lang="en"><b>Tip:</b> if a mod still won't match, let Steam finish all pending Workshop updates and restart the launcher before joining.</p>
+            <p lang="ru"><b>Совет:</b> если мод всё ещё не совпадает, дождитесь, пока Steam установит все обновления Workshop, и перезапустите лаунчер перед входом.</p>
+          </div>
+        </details>
+        <details class="acc" id="faq-black-screen">
+          <summary><span lang="en">Black screen or stuck while loading</span><span lang="ru">Чёрный экран или зависание при загрузке</span></summary>
+          <div class="acc-body">
+            <p lang="en"><b>Tip:</b> a big modset on a map like Chernarus 2020 can take a while to load – give it time first. If it stays black, check that your mods are up to date with the current preset and that the normal Antistasi Ultimate mod is off, then rejoin.</p>
+            <p lang="ru"><b>Совет:</b> большой набор модов на карте вроде Chernarus 2020 грузится не сразу – сначала подождите. Если экран остаётся чёрным, проверьте, что моды соответствуют текущему пресету и что обычный мод Antistasi Ultimate отключён, затем перезайдите.</p>
+            <p lang="en">Still stuck? Ask in <b>#help-joining</b> and, if you can, attach your RPT log (see "How do I report a bug?").</p>
+            <p lang="ru">Не помогло? Спросите в <b>#help-joining</b> и по возможности приложите RPT-лог (см. «Как сообщить о баге?»).</p>
+          </div>
+        </details>
+        <details class="acc" id="faq-tfar">
+          <summary><span lang="en">TFAR doesn't move me / no radio</span><span lang="ru">TFAR не перемещает меня / рация не работает</span></summary>
+          <div class="acc-body">
+            <ul class="list">
+              <li lang="en">Use <b>TeamSpeak 3</b>, not TeamSpeak 5.</li>
+              <li lang="ru">Используйте <b>TeamSpeak 3</b>, а не TeamSpeak 5.</li>
+              <li lang="en">Install the plugin from the TFAR mod folder (<code>teamspeak\<wbr>task_force_<wbr>radio.ts3_plugin</code>) and restart TeamSpeak.</li>
+              <li lang="ru">Установите плагин из папки мода TFAR (<code>teamspeak\<wbr>task_force_<wbr>radio.ts3_plugin</code>) и перезапустите TeamSpeak.</li>
+              <li lang="en">Be connected to the TeamSpeak server from <b>#teamspeak</b> with the <b>same nickname as in Arma</b>.</li>
+              <li lang="ru">Будьте подключены к серверу TeamSpeak из <b>#teamspeak</b> с <b>тем же ником, что и в Arma</b>.</li>
+              <li lang="en"><b>Tip:</b> check that the Task Force Radio plugin is enabled in TeamSpeak's plugin settings, and that TeamSpeak is running before you join the game.</li>
+              <li lang="ru"><b>Совет:</b> проверьте, что плагин Task Force Radio включён в настройках плагинов TeamSpeak и что TeamSpeak запущен до входа в игру.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="acc" id="faq-performance">
+          <summary><span lang="en">Low FPS – performance tips</span><span lang="ru">Низкий FPS – советы по производительности</span></summary>
+          <div class="acc-body">
+            <p lang="en">The preset already includes <b>Arma 3 Performance Overhaul</b> by bdhaas.</p>
+            <p lang="ru">В пресет уже входит <b>Arma 3 Performance Overhaul</b> от bdhaas.</p>
+            <ul class="list">
+              <li lang="en"><b>Tip:</b> lower the overall and object view distance in the video options – the biggest FPS lever in Arma 3.</li>
+              <li lang="ru"><b>Совет:</b> уменьшите общую дальность прорисовки и дальность прорисовки объектов в настройках видео – это главный рычаг FPS в Arma 3.</li>
+              <li lang="en"><b>Tip:</b> lower shadows and terrain quality, and close heavy programs running in the background.</li>
+              <li lang="ru"><b>Совет:</b> снизьте качество теней и ландшафта и закройте тяжёлые фоновые программы.</li>
+              <li lang="en"><b>Tip:</b> towns and big fights are the heaviest places – FPS there is usually lower than in open fields.</li>
+              <li lang="ru"><b>Совет:</b> города и крупные бои – самые тяжёлые места, FPS там обычно ниже, чем в поле.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="acc" id="faq-switch">
+          <summary><span lang="en">Can I switch teams?</span><span lang="ru">Можно ли сменить команду?</span></summary>
+          <div class="acc-body">
+            <p lang="en">No. Your faction locks the first time you join; taking a slot of the other faction later sends you back to the lobby. Switching is only possible with staff permission, at most once per campaign (rule 6).</p>
+            <p lang="ru">Нет. Фракция закрепляется при первом входе; если позже занять слот другой фракции, вас вернёт в лобби. Сменить сторону можно только с разрешения staff и не чаще раза за кампанию (правило 6).</p>
+          </div>
+        </details>
+        <details class="acc" id="faq-side">
+          <summary><span lang="en">Which slot is which side?</span><span lang="ru">Какой слот за какую сторону?</span></summary>
+          <div class="acc-body">
+            <p lang="en">Independent slot = green <b>Rebels 1</b> (south-west). OPFOR slot = red <b>Rebels 2</b> (north-east). The AI <b>Occupants</b> (blue) hunt both.</p>
+            <p lang="ru">Слот Independent = зелёные <b>Rebels 1</b> (юго-запад). Слот OPFOR = красные <b>Rebels 2</b> (северо-восток). ИИ-<b>оккупанты</b> (синие) охотятся на обе стороны.</p>
+            <a class="link-arrow" href="gameplay.html#factions"><span lang="en">More about the factions</span><span lang="ru">Подробнее о фракциях</span></a>
+          </div>
+        </details>
+        <details class="acc" id="faq-map">
+          <summary><span lang="en">Which map?</span><span lang="ru">Какая карта?</span></summary>
+          <div class="acc-body">
+            <p lang="en">Only <b>Chernarus 2020</b> for now (CUP Terrains – Maps 2.0). Other maps don't have a PvP mission yet.</p>
+            <p lang="ru">Пока только <b>Chernarus 2020</b> (CUP Terrains – Maps 2.0). Для других карт PvP-миссии ещё нет.</p>
+          </div>
+        </details>
+        <details class="acc" id="faq-guide">
+          <summary><span lang="en">Where is the help in game?</span><span lang="ru">Где помощь в игре?</span></summary>
+          <div class="acc-body">
+            <p lang="en">Open the map and click the <b>"PvP &amp; PvE Guide"</b> button at the top right: topics with screenshots on global events, loot, modules, the spy, insurance, the radio truck, state aid and comeback missions.</p>
+            <p lang="ru">Откройте карту и нажмите кнопку <b>«PvP &amp; PvE Guide»</b> справа вверху: разделы со скриншотами о глобальных событиях, добыче, модулях, шпионе, страховке, радиогрузовике, госпомощи и миссиях-реваншах.</p>
+          </div>
+        </details>
+        <details class="acc" id="faq-bugs">
+          <summary><span lang="en">How do I report a bug?</span><span lang="ru">Как сообщить о баге?</span></summary>
+          <div class="acc-body">
+            <p lang="en">Post it in Discord <b>#bug-reports</b>: what happened and where, plus a screenshot or your RPT log if you have one. Abusing bugs is against the rules (rule 2) – report them instead.</p>
+            <p lang="ru">Напишите в Discord в <b>#bug-reports</b>: что случилось и где, плюс скриншот или RPT-лог, если есть. Использовать баги запрещено (правило 2) – вместо этого сообщайте о них.</p>
+            <p lang="en"><b>Tip:</b> Arma 3 writes its RPT logs to <code>%LOCALAPPDATA%\Arma 3</code> on Windows – attach the newest one.</p>
+            <p lang="ru"><b>Совет:</b> Arma 3 сохраняет RPT-логи в <code>%LOCALAPPDATA%\Arma 3</code> в Windows – приложите самый свежий.</p>
+          </div>
+        </details>
+        <details class="acc" id="faq-record">
+          <summary><span lang="en">Can I record or stream?</span><span lang="ru">Можно ли записывать или стримить?</span></summary>
+          <div class="acc-body">
+            <p lang="en">Yes – recording and sharing videos is welcome (share them in #screenshots-and-clips). Don't re-upload the mod files, and don't use streams to pass info to the other team (rule 4, no ghosting).</p>
+            <p lang="ru">Да – запись и публикация видео приветствуются (делитесь в #screenshots-and-clips). Не перезаливайте файлы мода и не используйте стримы, чтобы передавать информацию другой команде (правило 4, без «гостинга»).</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <span class="tag"><span lang="en">Next event: TBA</span><span lang="ru">Следующий ивент: скоро</span></span>
+        <h2 class="mt-2"><span lang="en">Ready, rebel?</span><span lang="ru">Готов, повстанец?</span></h2>
+        <p lang="en">Watch #announcements and turn on the Game Night role so you don't miss the next sign-up. Played the test event? Tell us what worked in the survey.</p>
+        <p lang="ru">Следите за #announcements и включите роль Game Night, чтобы не пропустить следующую запись. Играли на тестовом ивенте? Расскажите в опросе, что понравилось.</p>
+        <div class="row center">
+          <a class="btn discord" href="https://discord.gg/U7F3rzHfPR"><span lang="en">Join on Discord</span><span lang="ru">Вступить в Discord</span></a>
+          <a class="btn primary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181"><span lang="en">Steam Workshop</span><span lang="ru">Steam Workshop</span></a>
+          <a class="btn ghost" href="https://basdehaas19981010-ops.github.io/antistasi-survey/" data-survey><span lang="en">Take the survey</span><span lang="ru">Пройти опрос</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/media/logo.png" alt="" width="48" height="48">
+          <span class="brand"><b>Antistasi Ultimate</b><span>PVP &amp; PVE</span></span>
+        </div>
+        <p lang="en">Two rebel factions. One occupied Chernarus. A fan-made Arma 3 mod by bdhaas.</p>
+        <p lang="ru">Две повстанческие фракции. Одна оккупированная Чернарусь. Фанатский мод для Arma 3 от bdhaas.</p>
+        <div class="footer-icons">
+          <a href="https://discord.gg/U7F3rzHfPR" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 -.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.8-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg></a>
+          <a href="https://www.youtube.com/@Bdhaas" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+          <a href="https://medal.tv/u/bdhaas" aria-label="Medal" title="Medal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9l-6.1 3.5 1.5-6.8L2.2 9l6.9-.7z"/></svg></a>
+          <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181" aria-label="Steam Workshop" title="Steam Workshop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1C6.2 1 1.5 5.4 1 11l5.9 2.4c.5-.4 1.2-.6 1.9-.6h.2l2.6-3.8V9a4.1 4.1 0 1 1 4.1 4.1h-.1l-3.8 2.7v.1a3.1 3.1 0 0 1-6.1.8L1.5 15A11 11 0 1 0 12 1zM7.9 18.7l-1.3-.6a2.3 2.3 0 1 0 1.2-3.2l1.4.6a1.7 1.7 0 1 1-1.3 3.2zM15.8 11.8a2.7 2.7 0 1 0 0-5.5 2.7 2.7 0 0 0 0 5.5zm0-4.6a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8z"/></svg></a>
+          <a href="https://github.com/basdehaas19981010-ops/antistasi-pvpve" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.1 4.6 18 5 18 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4><span lang="en">Site</span><span lang="ru">Сайт</span></h4>
+        <ul>
+          <li><a href="gameplay.html"><span lang="en">Gameplay</span><span lang="ru">Геймплей</span></a></li>
+          <li><a href="join.html"><span lang="en">How to join</span><span lang="ru">Как присоединиться</span></a></li>
+          <li><a href="events.html"><span lang="en">Events</span><span lang="ru">Ивенты</span></a></li>
+          <li><a href="media.html"><span lang="en">Media</span><span lang="ru">Медиа</span></a></li>
+          <li><a href="community.html"><span lang="en">Community</span><span lang="ru">Сообщество</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span lang="en">Play</span><span lang="ru">Играть</span></h4>
+        <ul>
+          <li><a href="https://discord.gg/U7F3rzHfPR"><span lang="en">Discord server</span><span lang="ru">Discord-сервер</span></a></li>
+          <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181"><span lang="en">Steam Workshop</span><span lang="ru">Steam Workshop</span></a></li>
+          <li><a href="https://basdehaas19981010-ops.github.io/antistasi-survey/" data-survey><span lang="en">Test event survey</span><span lang="ru">Опрос после ивента</span></a></li>
+          <li><a href="https://github.com/basdehaas19981010-ops/antistasi-pvpve"><span lang="en">Site source on GitHub</span><span lang="ru">Исходники сайта на GitHub</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p lang="en">Fan-made. Not affiliated with or endorsed by Bohemia Interactive or the Antistasi / Antistasi Ultimate teams. Arma 3 is a trademark of Bohemia Interactive a.s.</p>
+      <p lang="ru">Фанатский проект. Не связан с Bohemia Interactive и командами Antistasi / Antistasi Ultimate и не одобрен ими. Arma 3 — товарный знак Bohemia Interactive a.s.</p>
+      <p lang="en">Based on Antistasi Ultimate by the Antistasi Ultimate Team &amp; the Official Antistasi Community · PvP &amp; PvE by bdhaas · <span data-year>2026</span></p>
+      <p lang="ru">Основано на Antistasi Ultimate от Antistasi Ultimate Team и Official Antistasi Community · PvP &amp; PvE от bdhaas · <span data-year>2026</span></p>
+    </div>
+  </div>
+</footer>
+
+<nav class="socials" aria-label="bdhaas channels">
+  <a class="dc" href="https://discord.gg/U7F3rzHfPR"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 -.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.8-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Discord</a>
+  <a class="yt" href="https://www.youtube.com/@Bdhaas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>YouTube</a>
+  <a class="md" href="https://medal.tv/u/bdhaas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9l-6.1 3.5 1.5-6.8L2.2 9l6.9-.7z"/></svg>Medal</a>
+  <a class="gh" href="https://github.com/basdehaas19981010-ops/antistasi-pvpve"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
+</nav>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

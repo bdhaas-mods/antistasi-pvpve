@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" translate="no" class="notranslate"
+      data-title-en="Gameplay &amp; Features – Antistasi Ultimate PvP &amp; PvE"
+      data-title-ru="Геймплей и возможности – Antistasi Ultimate PvP &amp; PvE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Gameplay &amp; Features – Antistasi Ultimate PvP &amp; PvE</title>
+<meta name="description" content="How Antistasi Ultimate PvP &amp; PvE plays: two rebel factions vs each other and the AI Occupants – gameplay loop, hourly global events, upgrade modules, spy, insurance, radio truck and more.">
+<meta name="theme-color" content="#0b0c0a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Antistasi Ultimate – PvP &amp; PvE">
+<meta property="og:title" content="Gameplay &amp; Features – Antistasi Ultimate PvP &amp; PvE">
+<meta property="og:description" content="How Antistasi Ultimate PvP &amp; PvE plays: two rebel factions vs each other and the AI Occupants – gameplay loop, hourly global events, upgrade modules, spy, insurance, radio truck and more.">
+<meta property="og:image" content="https://basdehaas19981010-ops.github.io/antistasi-pvpve/assets/media/og.jpg">
+<meta property="og:url" content="https://basdehaas19981010-ops.github.io/antistasi-pvpve/gameplay.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/media/favicon.png">
+<link rel="apple-touch-icon" href="assets/media/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Roboto+Condensed:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var h=document.documentElement,l="en",q=null,s=null;try{q=new URLSearchParams(location.search).get("lang");s=localStorage.getItem("au_lang");}catch(e){}if(q==="en"||q==="ru")l=q;else if(s==="en"||s==="ru")l=s;else if((navigator.language||"").toLowerCase().indexOf("ru")===0)l="ru";h.setAttribute("data-lang",l);h.lang=l;h.className+=" js";})();</script>
+</head>
+<body data-page="gameplay">
+<a class="skip-link" href="#main"><span lang="en">Skip to content</span><span lang="ru">К содержанию</span></a>
+<video id="bg" muted loop playsinline preload="auto" poster="assets/media/bg_poster.jpg" aria-hidden="true"><source src="assets/media/bg.mp4" type="video/mp4"></video>
+<div id="shade"></div><div id="grain"></div>
+
+<header class="site-header">
+  <a class="logo-link" href="index.html" aria-label="Antistasi Ultimate PvP &amp; PvE – home">
+    <img src="assets/media/logo.png" alt="" width="42" height="42">
+    <span class="brand"><b>Antistasi Ultimate</b><span>PVP &amp; PVE</span></span>
+  </a>
+  <nav class="main-nav" id="main-nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html"><span lang="en">Home</span><span lang="ru">Главная</span></a></li>
+      <li><a href="gameplay.html"><span lang="en">Gameplay</span><span lang="ru">Геймплей</span></a></li>
+      <li><a href="join.html"><span lang="en">Join</span><span lang="ru">Как играть</span></a></li>
+      <li><a href="events.html"><span lang="en">Events</span><span lang="ru">Ивенты</span></a></li>
+      <li><a href="media.html"><span lang="en">Media</span><span lang="ru">Медиа</span></a></li>
+      <li><a href="community.html"><span lang="en">Community</span><span lang="ru">Сообщество</span></a></li>
+      <li class="nav-survey"><a href="https://basdehaas19981010-ops.github.io/antistasi-survey/" data-survey><span lang="en">Survey ▸</span><span lang="ru">Опрос ▸</span></a></li>
+    </ul>
+  </nav>
+  <div class="header-actions">
+    <a class="btn-survey btn-survey-head" href="https://basdehaas19981010-ops.github.io/antistasi-survey/" data-survey><span class="dot"></span><span lang="en">Survey</span><span lang="ru">Опрос</span></a>
+    <div class="lang" role="group" aria-label="Language / Язык">
+      <button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ru">RU</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menu"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="kicker"><span lang="en">Gameplay &amp; features</span><span lang="ru">Геймплей и возможности</span></span>
+      <h1><span lang="en">How the war plays out</span><span lang="ru">Как идёт война</span></h1>
+      <p><span lang="en">Two player rebel factions, one AI occupier army, one map. Here is the whole loop – from hiding your HQ to the hourly smuggler deal – and every system built for rebel-vs-rebel.</span><span lang="ru">Две фракции повстанцев-игроков, одна ИИ-армия оккупантов, одна карта. Здесь весь игровой цикл – от укрытия штаба до ежечасной сделки контрабандистов – и все системы, созданные для боёв повстанцев против повстанцев.</span></p>
+      <div class="badges mt-2">
+        <span class="badge green"><span class="dot-green"></span>Rebels 1</span>
+        <span class="badge red"><span class="dot-red"></span>Rebels 2</span>
+        <span class="badge blue"><span class="dot-blue"></span><span lang="en">Occupants · AI</span><span lang="ru">Оккупанты · ИИ</span></span>
+        <span class="badge">Chernarus 2020</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FACTIONS ============ -->
+  <section class="section" id="factions">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Three armies, one map</span><span lang="ru">Три армии, одна карта</span></h2>
+        <small><span lang="en">Two rebel factions played by humans – and the AI hunting both</span><span lang="ru">Две фракции повстанцев за игроков – и ИИ, охотящийся на обе</span></small>
+      </div></div>
+      <div class="grid grid-3">
+        <div class="card faction green reveal"><div class="card-body">
+          <h3>Rebels 1</h3>
+          <span class="side"><span lang="en">Independent slots · green · south-west</span><span lang="ru">Слоты Independent · зелёные · юго-запад</span></span>
+          <p lang="en">Player faction with its own HQ and Petros, money, manpower (HR), arsenal, garage, commander, missions – and its own victory or defeat. Home is Area 1, the south-west half of the map.</p>
+          <p lang="ru">Фракция игроков со своим штабом и Петросом, деньгами, живой силой (HR), арсеналом, гаражом, командиром, заданиями – и своей победой или поражением. Дом – Зона 1, юго-западная половина карты.</p>
+        </div></div>
+        <div class="card faction red reveal d1"><div class="card-body">
+          <h3>Rebels 2</h3>
+          <span class="side"><span lang="en">OPFOR slots · red · north-east</span><span lang="ru">Слоты OPFOR · красные · северо-восток</span></span>
+          <p lang="en">Exactly the same toolkit as Rebels 1 – separate HQ, Petros, economy, arsenal and commander. Home is Area 2, the north-east half of the map.</p>
+          <p lang="ru">Точно такой же набор, как у Rebels 1 – отдельный штаб, Петрос, экономика, арсенал и командир. Дом – Зона 2, северо-восточная половина карты.</p>
+        </div></div>
+        <div class="card faction blue reveal d2"><div class="card-body">
+          <h3><span lang="en">Occupants</span><span lang="ru">Оккупанты</span></h3>
+          <span class="side"><span lang="en">AI · blue · hunts both</span><span lang="ru">ИИ · синие · охотятся на обе</span></span>
+          <p lang="en">The AI army with tanks, gunships and artillery. They attack both rebel factions, counterattack lost zones and send quick reaction forces. In PvP mode there are no Invaders and no Rivals.</p>
+          <p lang="ru">ИИ-армия с танками, вертолётами и артиллерией. Атакует обе фракции повстанцев, контратакует потерянные зоны и высылает силы быстрого реагирования. В режиме PvP нет Invaders и Rivals.</p>
+        </div></div>
+      </div>
+      <div class="split mt-3">
+        <div class="panel reveal">
+          <p class="lead" lang="en">Chernarus 2020 is cut along the north-west / south-east diagonal.</p>
+          <p class="lead" lang="ru">Chernarus 2020 разделена по диагонали северо-запад / юго-восток.</p>
+          <ul class="list">
+            <li lang="en"><b>Area 1 (south-west)</b> – home of Rebels 1. <b>Area 2 (north-east)</b> – home of Rebels 2.</li>
+            <li lang="ru"><b>Зона 1 (юго-запад)</b> – дом Rebels 1. <b>Зона 2 (северо-восток)</b> – дом Rebels 2.</li>
+            <li lang="en">A <b>neutral middle band</b> in between – where the hourly smuggler deals happen.</li>
+            <li lang="ru"><b>Нейтральная полоса</b> посередине – там проходят ежечасные сделки контрабандистов.</li>
+            <li lang="en">Your HQ must stay in your own area – also when you move it.</li>
+            <li lang="ru">Ваш штаб должен оставаться в своей зоне – и при переносе тоже.</li>
+            <li lang="en">Each faction only sees its own HQ, money, commander and markers.</li>
+            <li lang="ru">Каждая фракция видит только свой штаб, деньги, командира и метки.</li>
+          </ul>
+          <div class="callout warn">
+            <p lang="en"><b>Your faction is locked.</b> The faction you join first is yours. Taking a slot of the other faction later sends you back to the lobby – only an admin can reset it.</p>
+            <p lang="ru"><b>Фракция закрепляется.</b> Фракция, за которую вы зашли впервые, остаётся вашей. Если позже занять слот другой фракции, вас вернёт в лобби – сбросить это может только админ.</p>
+          </div>
+        </div>
+        <div class="framed reveal d1">
+          <img src="assets/media/shot_04.jpg" width="1280" height="720" loading="lazy" data-i18n
+               alt="Aerial view of a Chernarus coast town and bay" data-en-alt="Aerial view of a Chernarus coast town and bay" data-ru-alt="Вид с воздуха на прибрежный город Чернаруси и залив">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOOP ============ -->
+  <section class="section" id="loop">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">The gameplay loop</span><span lang="ru">Игровой цикл</span></h2>
+        <small><span lang="en">From a flag and an old man to the last faction standing</span><span lang="ru">От флага и старика – до последней выстоявшей фракции</span></small>
+      </div></div>
+      <div class="split">
+        <div class="panel reveal">
+          <ol class="timeline">
+            <li class="done">
+              <span class="time"><span lang="en">Step 1</span><span lang="ru">Шаг 1</span></span>
+              <h4><span lang="en">Set up your HQ</span><span lang="ru">Разверните штаб</span></h4>
+              <p lang="en">Petros, the arsenal box, the flag, the map and the vehicle box. Petros may stand away from the flag (up to 150 m; 300 m in the test event), so you can hide him.</p>
+              <p lang="ru">Петрос, ящик арсенала, флаг, карта и ящик техники. Петрос может стоять в стороне от флага (до 150 м; на тестовом ивенте – 300 м), так что его можно спрятать.</p>
+            </li>
+            <li class="done">
+              <span class="time"><span lang="en">Step 2</span><span lang="ru">Шаг 2</span></span>
+              <h4><span lang="en">Capture zones</span><span lang="ru">Захватывайте зоны</span></h4>
+              <p lang="en">Towns, outposts, resources, factories, seaports, radio towers and airbases – from the Occupants and from the other rebels.</p>
+              <p lang="ru">Города, аванпосты, ресурсы, заводы, порты, радиовышки и аэродромы – у оккупантов и у других повстанцев.</p>
+            </li>
+            <li class="done">
+              <span class="time"><span lang="en">Step 3</span><span lang="ru">Шаг 3</span></span>
+              <h4><span lang="en">Earn money &amp; HR</span><span lang="ru">Зарабатывайте деньги и HR</span></h4>
+              <p lang="en">Zones pay out every 10 minutes. Spend it on vehicles, AI recruits, building, the spy and insurance.</p>
+              <p lang="ru">Зоны приносят доход каждые 10 минут. Тратьте его на технику, бойцов ИИ, строительство, шпиона и страховку.</p>
+            </li>
+            <li class="done">
+              <span class="time"><span lang="en">Step 4</span><span lang="ru">Шаг 4</span></span>
+              <h4><span lang="en">Gear up</span><span lang="ru">Снаряжайтесь</span></h4>
+              <p lang="en">Loot crates, enemy bodies and global events. Bring in enough of an item and your faction's arsenal unlocks it.</p>
+              <p lang="ru">Ящики с добычей, тела врагов и глобальные события. Принесите достаточно предметов – и арсенал вашей фракции откроет их.</p>
+            </li>
+            <li class="done">
+              <span class="time"><span lang="en">Step 5</span><span lang="ru">Шаг 5</span></span>
+              <h4><span lang="en">Fight the AI</span><span lang="ru">Воюйте с ИИ</span></h4>
+              <p lang="en">The Occupants attack, counterattack and send QRFs. Petros' missions – convoys, rescues and more – reward the faction that took them.</p>
+              <p lang="ru">Оккупанты атакуют, контратакуют и высылают QRF. Задания Петроса – конвои, спасения и другое – вознаграждают фракцию, которая их взяла.</p>
+            </li>
+            <li class="done">
+              <span class="time"><span lang="en">Step 6</span><span lang="ru">Шаг 6</span></span>
+              <h4><span lang="en">Fight the other team</span><span lang="ru">Воюйте с другой командой</span></h4>
+              <p lang="en">Take their flags, ambush their convoys, steal their global-event loot, hunt their HQ.</p>
+              <p lang="ru">Забирайте их флаги, устраивайте засады на конвои, отбирайте добычу глобальных событий, ищите их штаб.</p>
+            </li>
+            <li class="highlight">
+              <span class="time"><span lang="en">Step 7</span><span lang="ru">Шаг 7</span></span>
+              <h4><span lang="en">Win or lose – per faction</span><span lang="ru">Победа или поражение – у каждой фракции свои</span></h4>
+              <p lang="en">When one faction loses, the campaign ends: they get the defeat screen, the other faction gets the win. In the test event Petros had 3 lives – his third death was game over.</p>
+              <p lang="ru">Когда одна фракция проигрывает, кампания заканчивается: ей – экран поражения, другой – победа. На тестовом ивенте у Петроса было 3 жизни – третья смерть означала конец игры.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="stack reveal d1">
+          <div class="framed">
+            <img src="assets/media/shot_05.jpg" width="1280" height="720" loading="lazy" data-i18n
+                 alt="A rebel squad at their flagpole HQ" data-en-alt="A rebel squad at their flagpole HQ" data-ru-alt="Отряд повстанцев у флагштока своего штаба">
+          </div>
+          <div class="framed">
+            <img src="assets/media/shot_03.jpg" width="1280" height="720" loading="lazy" data-i18n
+                 alt="A T-90 tank driving through an industrial town" data-en-alt="A T-90 tank driving through an industrial town" data-ru-alt="Т-90 едет по улице промышленного города">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OCCUPANTS ============ -->
+  <section class="section" id="occupants">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">The Occupants</span><span lang="ru">Оккупанты</span></h2>
+        <small><span lang="en">PvE never stops – while you fight each other</span><span lang="ru">PvE не прекращается – пока вы воюете друг с другом</span></small>
+      </div></div>
+      <div class="feature reveal">
+        <div class="feature-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_t90.jpg"><source src="assets/media/clip_t90.mp4" type="video/mp4"></video></div>
+        <div class="feature-body">
+          <span class="badge blue"><span class="dot-blue"></span><span lang="en">AI army</span><span lang="ru">ИИ-армия</span></span>
+          <h3 class="mt-1"><span lang="en">They hunt you both</span><span lang="ru">Они охотятся на вас обоих</span></h3>
+          <p lang="en">The full Antistasi Ultimate campaign keeps running underneath the rebel war. Every shot you fire at the other team is a shot not fired at the tanks, gunships and artillery coming for you.</p>
+          <p lang="ru">Под войной повстанцев продолжает идти полная кампания Antistasi Ultimate. Каждый выстрел по другой команде – это выстрел, не сделанный по танкам, вертолётам и артиллерии, которые идут за вами.</p>
+          <ul>
+            <li lang="en">Attacks on both factions, counterattacks on captured zones, quick reaction forces.</li>
+            <li lang="ru">Атаки на обе фракции, контратаки на захваченные зоны, силы быстрого реагирования.</li>
+            <li lang="en">In the hourly deal they guard the smugglers from a fortified outpost.</li>
+            <li lang="ru">В ежечасной сделке они охраняют контрабандистов из укреплённого аванпоста.</li>
+            <li lang="en">Occupant towns still pay you half income once captured; the middle band stays theirs in the test event.</li>
+            <li lang="ru">Захваченные города оккупантов дают половину дохода; на тестовом ивенте нейтральная полоса остаётся за ними.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="gallery mt-3 reveal">
+        <a class="gallery-item is-video" href="assets/media/clip_grad.mp4" data-poster="assets/media/clip_grad.jpg" data-lightbox="occ">
+          <img src="assets/media/clip_grad.jpg" width="640" height="360" loading="lazy" data-i18n alt="Grad rocket battery in a field" data-en-alt="Grad rocket battery in a field" data-ru-alt="Батарея «Градов» в поле">
+          <span class="cap"><span lang="en">Artillery</span><span lang="ru">Артиллерия</span></span>
+        </a>
+        <a class="gallery-item is-video" href="assets/media/clip_tank_town.mp4" data-poster="assets/media/clip_tank_town.jpg" data-lightbox="occ">
+          <img src="assets/media/clip_tank_town.jpg" width="640" height="360" loading="lazy" data-i18n alt="T-90 driving through a town" data-en-alt="T-90 driving through a town" data-ru-alt="Т-90 едет через город">
+          <span class="cap"><span lang="en">Armour in the streets</span><span lang="ru">Броня на улицах</span></span>
+        </a>
+        <a class="gallery-item is-video" href="assets/media/clip_heli.mp4" data-poster="assets/media/clip_heli.jpg" data-lightbox="occ">
+          <img src="assets/media/clip_heli.jpg" width="640" height="360" loading="lazy" data-i18n alt="Mi-24 gunship taking off" data-en-alt="Mi-24 gunship taking off" data-ru-alt="Взлёт Ми-24">
+          <span class="cap"><span lang="en">Gunships</span><span lang="ru">Вертолёты</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HQ, PETROS, COMMANDERS ============ -->
+  <section class="section" id="hq">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">HQ, Petros &amp; commanders</span><span lang="ru">Штаб, Петрос и командиры</span></h2>
+        <small><span lang="en">Find theirs before they find yours</span><span lang="ru">Найдите их штаб раньше, чем они найдут ваш</span></small>
+      </div></div>
+      <div class="grid grid-3" id="commanders">
+        <div class="card icon-card reveal"><div class="card-body">
+          <div class="ic">◆</div>
+          <h3><span lang="en">Hide the HQ</span><span lang="ru">Спрячьте штаб</span></h3>
+          <p lang="en">Your HQ holds Petros, the arsenal, flag, map and vehicle box. It must stay in your own area, but where exactly is up to you – and the commander can move it.</p>
+          <p lang="ru">В штабе – Петрос, арсенал, флаг, карта и ящик техники. Он должен оставаться в вашей зоне, но где именно – решаете вы, а командир может его перенести.</p>
+        </div></div>
+        <div class="card icon-card reveal d1"><div class="card-body">
+          <div class="ic">◆</div>
+          <h3><span lang="en">Protect Petros</span><span lang="ru">Защищайте Петроса</span></h3>
+          <p lang="en">Your rebel leader. In the test event he had 3 lives and only small-arms and machine-gun bullets could hurt him – no artillery, explosives, rams or tank rounds.</p>
+          <p lang="ru">Ваш лидер повстанцев. На тестовом ивенте у него было 3 жизни, и ранить его могли только пули стрелкового оружия и пулемётов – не артиллерия, взрывчатка, тараны или танковые снаряды.</p>
+        </div></div>
+        <div class="card icon-card reveal d2"><div class="card-body">
+          <div class="ic">◆</div>
+          <h3><span lang="en">Team commanders</span><span lang="ru">Командиры команд</span></h3>
+          <p lang="en">Each faction elects its own commander, only among its own players. The commander places and moves the HQ, calls the spy and manages the faction. In the test event both commanders picked their HQ on the map after the start.</p>
+          <p lang="ru">Каждая фракция выбирает своего командира – только среди своих игроков. Командир ставит и переносит штаб, вызывает шпиона и управляет фракцией. На тестовом ивенте оба командира выбрали место штаба на карте после старта.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GLOBAL EVENTS ============ -->
+  <section class="section" id="global-events">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Global events: the hourly deal</span><span lang="ru">Глобальные события: ежечасная сделка</span></h2>
+        <small><span lang="en">Both teams see the yellow zone. Both teams race for it.</span><span lang="ru">Обе команды видят жёлтую зону. Обе мчатся к ней.</span></small>
+      </div></div>
+      <div class="feature reveal">
+        <div class="feature-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_raid.jpg"><source src="assets/media/clip_raid.mp4" type="video/mp4"></video></div>
+        <div class="feature-body">
+          <span class="badge accent"><span lang="en">Every hour</span><span lang="ru">Каждый час</span></span>
+          <h3 class="mt-1"><span lang="en">Raid the deal</span><span lang="ru">Сорвите сделку</span></h3>
+          <p lang="en">Every hour the Occupants close a deal with smugglers somewhere in the neutral middle band – away from towns, bases and HQs. You get a warning 30 and 10 minutes before (also in chat), then a yellow area appears on the map for both factions.</p>
+          <p lang="ru">Каждый час оккупанты заключают сделку с контрабандистами где-то на нейтральной полосе – вдали от городов, баз и штабов. Предупреждение приходит за 30 и 10 минут (и в чат), затем на карте у обеих фракций появляется жёлтая зона.</p>
+          <ul>
+            <li lang="en">7 variants – arms, fuel, cash, a helicopter handover, a "wrong" deal with wounded, a roadside deal and more.</li>
+            <li lang="ru">7 вариантов – оружие, топливо, наличные, передача вертолёта, «неудачная» сделка с ранеными, сделка у дороги и другие.</li>
+            <li lang="en">Usually inside a fortified Occupant outpost: watchtowers with heavy MGs, guards on patrol.</li>
+            <li lang="ru">Обычно внутри укреплённого аванпоста оккупантов: вышки с крупнокалиберными пулемётами, патрули охраны.</li>
+            <li lang="en">Loot: suitcases with €500–3000 personal cash, weapon crates with attachments, supply crates, parked vehicles (sometimes armed cars, APCs, AA, even tanks) and sometimes helicopters.</li>
+            <li lang="ru">Добыча: чемоданы с €500–3000 личных денег, ящики оружия с обвесами, ящики снабжения, техника на стоянке (иногда вооружённые машины, БТР, ПВО и даже танки), иногда вертолёты.</li>
+            <li lang="en">The real prize: the <b>upgrade module</b> container.</li>
+            <li lang="ru">Главный приз – контейнер с <b>модулем улучшения</b>.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="feature reverse reveal mt-3">
+        <div class="feature-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_chase.jpg"><source src="assets/media/clip_chase.mp4" type="video/mp4"></video></div>
+        <div class="feature-body">
+          <span class="badge red"><span lang="en">The backup is coming</span><span lang="ru">Подкрепление в пути</span></span>
+          <h3 class="mt-1"><span lang="en">Then the smugglers strike back</span><span lang="ru">А потом контрабандисты отвечают</span></h3>
+          <p lang="en">Wipe out the deal and the module gets marked for <b>both</b> factions. Armed smugglers in civilian cars chase the module, then an Occupant patrol arrives. Install the module or beat the backup to win the event.</p>
+          <p lang="ru">Уничтожьте сделку – и модуль отмечается на карте у <b>обеих</b> фракций. Вооружённые контрабандисты на гражданских машинах бросаются за модулем, затем приходит патруль оккупантов. Установите модуль или отбейте подкрепление, чтобы выиграть событие.</p>
+        </div>
+      </div>
+      <div class="gallery mt-3 reveal">
+        <a class="gallery-item" href="assets/media/shot_08.jpg" data-lightbox="deal">
+          <img src="assets/media/thumb_08.jpg" width="480" height="270" loading="lazy" data-i18n alt="Occupant deal camp with tents, trucks and smoke" data-en-alt="Occupant deal camp with tents, trucks and smoke" data-ru-alt="Лагерь сделки оккупантов: палатки, грузовики, дым">
+          <span class="cap"><span lang="en">The deal camp</span><span lang="ru">Лагерь сделки</span></span>
+        </a>
+        <a class="gallery-item" href="assets/media/shot_09.jpg" data-lightbox="deal">
+          <img src="assets/media/thumb_09.jpg" width="480" height="270" loading="lazy" data-i18n alt="Burning occupant outpost after a raid" data-en-alt="Burning occupant outpost after a raid" data-ru-alt="Горящий аванпост оккупантов после налёта">
+          <span class="cap"><span lang="en">Raided</span><span lang="ru">После налёта</span></span>
+        </a>
+        <a class="gallery-item" href="assets/media/shot_10.jpg" data-lightbox="deal">
+          <img src="assets/media/thumb_10.jpg" width="480" height="270" loading="lazy" data-i18n alt="Smuggler pickup on a forest road" data-en-alt="Smuggler pickup on a forest road" data-ru-alt="Пикап контрабандистов на лесной дороге">
+          <span class="cap"><span lang="en">The backup</span><span lang="ru">Подкрепление</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MODULES ============ -->
+  <section class="section" id="modules">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Upgrade modules</span><span lang="ru">Модули улучшения</span></h2>
+        <small><span lang="en">Tow it, sling it, install it – and defend it</span><span lang="ru">Тащите, поднимайте, устанавливайте – и защищайте</span></small>
+      </div></div>
+      <div class="feature reveal">
+        <div class="feature-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_sling.jpg"><source src="assets/media/clip_sling.mp4" type="video/mp4"></video></div>
+        <div class="feature-body">
+          <h3><span lang="en">Bring it home</span><span lang="ru">Доставьте его домой</span></h3>
+          <p lang="en">Modules are containers. Tow one behind a car (Advanced Towing) or sling-load it under a helicopter to a module drop point – a target on the ground plus a purple map marker – at one of your faction's special locations. Then choose "Install module".</p>
+          <p lang="ru">Модули – это контейнеры. Тащите его на буксире за машиной (Advanced Towing) или на подвеске под вертолётом к точке сброса модуля – мишень на земле и фиолетовая метка на карте – на одной из особых точек вашей фракции. Затем выберите «Install module».</p>
+          <ul>
+            <li lang="en">Up to 3 per location.</li>
+            <li lang="ru">До 3 на одну точку.</li>
+            <li lang="en">They stay with the location – whoever captures it gets them.</li>
+            <li lang="ru">Они остаются на точке – их получает тот, кто её захватит.</li>
+            <li lang="en">1–5 per global event (server setting). The test event started with 5 per faction at the HQ.</li>
+            <li lang="ru">1–5 за глобальное событие (настройка сервера). На тестовом ивенте у каждой фракции было 5 модулей в штабе на старте.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split mt-3">
+        <div class="table-wrap reveal">
+          <table class="table">
+            <thead><tr><th><span lang="en">Location</span><span lang="ru">Точка</span></th><th><span lang="en">Bonus per module</span><span lang="ru">Бонус за модуль</span></th></tr></thead>
+            <tbody>
+              <tr><td><span lang="en">Factory · resource · seaport</span><span lang="ru">Завод · ресурс · порт</span></td><td>+15%</td></tr>
+              <tr><td><span lang="en">Radio tower</span><span lang="ru">Радиовышка</span></td><td><span lang="en">+15% income for towns within 3 km, +3 HR</span><span lang="ru">+15% дохода городам в радиусе 3 км, +3 HR</span></td></tr>
+              <tr><td><span lang="en">Airbase</span><span lang="ru">Аэродром</span></td><td><span lang="en">Aircraft 10% cheaper, 4 km radar</span><span lang="ru">Авиация на 10% дешевле, радар 4 км</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="framed reveal d1">
+          <video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_factory.jpg"><source src="assets/media/clip_factory.mp4" type="video/mp4"></video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FLAG CAPTURE ============ -->
+  <section class="section" id="flag-capture">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Rebel vs rebel flag capture</span><span lang="ru">Захват флагов: повстанцы против повстанцев</span></h2>
+        <small><span lang="en">One click starts the clock</span><span lang="ru">Один клик запускает таймер</span></small>
+      </div></div>
+      <div class="feature reveal">
+        <div class="feature-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_rebels.jpg"><source src="assets/media/clip_rebels.mp4" type="video/mp4"></video></div>
+        <div class="feature-body">
+          <span class="badge red">PvP</span>
+          <h3 class="mt-1"><span lang="en">Take their flag</span><span lang="ru">Заберите их флаг</span></h3>
+          <p lang="en">"Take flag" on a flag of the other rebels starts a server timer of a few minutes (the server admin can tune it). You don't have to stay at the flag.</p>
+          <p lang="ru">«Take flag» на флаге других повстанцев запускает серверный таймер на несколько минут (админ сервера может это настроить). Стоять у флага не нужно.</p>
+          <ul>
+            <li lang="en">The owners get a warning and see the place in red on the map: "Being taken!"</li>
+            <li lang="ru">Владельцы получают предупреждение и видят точку красной на карте: «Being taken!»</li>
+            <li lang="en">Any of their players can use "Stop the capture" at the flag (within 8 m) before the timer ends.</li>
+            <li lang="ru">Любой их игрок может нажать «Stop the capture» у флага (в пределах 8 м), пока таймер не истёк.</li>
+            <li lang="en">Killing players of the other faction is not punished. Teamkilling inside your own faction is.</li>
+            <li lang="ru">Убийство игроков другой фракции не наказывается. Тимкилл внутри своей фракции – наказывается.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SPY ============ -->
+  <section class="section" id="spy">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Rebel Intel – the spy</span><span lang="ru">Разведка повстанцев – шпион</span></h2>
+        <small><span lang="en">He rolls up in a Lada. Keep him alive.</span><span lang="ru">Он приезжает на «Ладе». Берегите его.</span></small>
+      </div></div>
+      <div class="panel reveal">
+        <p class="lead" lang="en">The commander calls a spy from Battle Options. He drives up and offers his services, paid from faction money.</p>
+        <p class="lead" lang="ru">Командир вызывает шпиона через Battle Options. Тот приезжает и предлагает услуги, оплата – из денег фракции.</p>
+        <p lang="en">Stronger options need more of your own radio towers – and every radio tower you hold makes the spy cheaper, faster and more likely to succeed. A failed job refunds half. If your spy is killed, your faction can't call a new one for a while (20 minutes by default).</p>
+        <p lang="ru">Сильные опции требуют больше собственных радиовышек – и каждая ваша радиовышка делает шпиона дешевле, быстрее и успешнее. За проваленное задание возвращается половина цены. Если шпиона убьют, фракция какое-то время не сможет вызвать нового (по умолчанию 20 минут).</p>
+      </div>
+      <div class="grid grid-4 mt-2">
+        <div class="card icon-card reveal"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Towns</span><span lang="ru">Города</span></h3>
+          <p lang="en">Reveal the other faction's towns for 20 minutes.</p><p lang="ru">Раскрыть города другой фракции на 20 минут.</p></div></div>
+        <div class="card icon-card reveal d1"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Track &amp; missions</span><span lang="ru">Слежка и задания</span></h3>
+          <p lang="en">Follow an enemy rebel, see their missions – and steal them.</p><p lang="ru">Следить за вражеским повстанцем, видеть их задания – и красть их.</p></div></div>
+        <div class="card icon-card reveal d2"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Vehicle tracker</span><span lang="ru">Трекер техники</span></h3>
+          <p lang="en">Enemy vehicles outside their garage shown on your map for 10 minutes.</p><p lang="ru">Вражеская техника вне гаража видна на вашей карте 10 минут.</p></div></div>
+        <div class="card icon-card reveal d3"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Radio jamming</span><span lang="ru">Глушение связи</span></h3>
+          <p lang="en">10 minutes without fast travel, radio truck or air support for the other faction.</p><p lang="ru">10 минут без быстрого перемещения, радиомашины и авиаподдержки у другой фракции.</p></div></div>
+        <div class="card icon-card reveal"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Car bomb</span><span lang="ru">Заминированная машина</span></h3>
+          <p lang="en">Exactly what it sounds like.</p><p lang="ru">Именно то, что вы подумали.</p></div></div>
+        <div class="card icon-card reveal d1"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Suicide plane</span><span lang="ru">Самолёт-камикадзе</span></h3>
+          <p lang="en">An aircraft sent straight at the enemy.</p><p lang="ru">Самолёт, направленный прямо во врага.</p></div></div>
+        <div class="card icon-card reveal d2"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Counter-intelligence</span><span lang="ru">Контрразведка</span></h3>
+          <p lang="en">30 minutes: any enemy spy is caught and shot – and the enemy is told.</p><p lang="ru">30 минут: любой вражеский шпион пойман и расстрелян – и враг об этом узнаёт.</p></div></div>
+        <div class="card icon-card reveal d3"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Radio towers</span><span lang="ru">Радиовышки</span></h3>
+          <p lang="en">More towers unlock stronger options and better odds.</p><p lang="ru">Больше вышек – сильнее опции и выше шансы.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PING / ALERTS ============ -->
+  <section class="section" id="ping">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Spot alerts &amp; informants</span><span lang="ru">Тревоги и информаторы</span></h2>
+        <small><span lang="en">The ping system – you know they're close, not exactly where</span><span lang="ru">Система «пингов» – вы знаете, что враг рядом, но не где именно</span></small>
+      </div></div>
+      <div class="grid grid-3">
+        <div class="card icon-card reveal"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Spot alert</span><span lang="ru">Тревога при обнаружении</span></h3>
+          <p lang="en">When your men spot enemy rebels near one of your locations or your HQ, your faction is warned at once and gets a rough orange area on the map – the farther away, the bigger the circle. Updated every minute after the first alert. Undercover enemies are only noticed up close.</p>
+          <p lang="ru">Когда ваши бойцы замечают вражеских повстанцев рядом с вашей точкой или штабом, фракция сразу получает предупреждение и примерную оранжевую зону на карте – чем дальше враг, тем больше круг. После первой тревоги обновляется каждую минуту. Врагов под прикрытием замечают только вблизи.</p>
+        </div></div>
+        <div class="card icon-card reveal d1"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">HQ watch</span><span lang="ru">Наблюдение за штабом</span></h3>
+          <p lang="en">Civilian informants report enemy players near your HQ as an orange circle that shrinks the closer they get. The spotted player is not told – so it doesn't give your hidden HQ away.</p>
+          <p lang="ru">Гражданские информаторы сообщают о вражеских игроках рядом со штабом – оранжевый круг сужается по мере их приближения. Замеченному игроку ничего не сообщается – чтобы не выдать спрятанный штаб.</p>
+        </div></div>
+        <div class="card icon-card reveal d2"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Hidden towns</span><span lang="ru">Скрытые города</span></h3>
+          <p lang="en">Towns of the other faction look like government towns on your map. Only the spy's "Towns" option reveals them, and only for a while.</p>
+          <p lang="ru">Города другой фракции на вашей карте выглядят как правительственные. Раскрыть их может только опция шпиона «Towns» – и лишь на время.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSURANCE ============ -->
+  <section class="section" id="insurance">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Vehicle insurance</span><span lang="ru">Страховка техники</span></h2>
+        <small><span lang="en">Lose the tank, not the investment</span><span lang="ru">Потеряйте танк, но не вложения</span></small>
+      </div></div>
+      <div class="feature reveal">
+        <div class="feature-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_insurance.jpg"><source src="assets/media/clip_insurance.mp4" type="video/mp4"></video></div>
+        <div class="feature-body">
+          <h3><span lang="en">Insure it in the garage</span><span lang="ru">Страхуйте в гараже</span></h3>
+          <p lang="en">"Insure vehicle" in the garage, once per vehicle. The price is 40% of the vehicle's value (minimum 50); every resource your faction holds makes it 10% cheaper, up to 60% off.</p>
+          <p lang="ru">«Insure vehicle» в гараже, один раз на машину. Цена – 40% стоимости техники (минимум 50); каждый ресурс вашей фракции даёт скидку 10%, максимум 60%.</p>
+          <ul>
+            <li lang="en">Destroyed insured vehicle → back in your garage after a real-time repair: 4 h if a player drove it, 2 h otherwise. Each factory makes the repair 10% shorter.</li>
+            <li lang="ru">Уничтоженная застрахованная техника → возвращается в гараж после ремонта в реальном времени: 4 ч, если ей управлял игрок, иначе 2 ч. Каждый завод сокращает ремонт на 10%.</li>
+            <li lang="en">"Find vehicle" shows where it was last seen (10 min cooldown).</li>
+            <li lang="ru">«Find vehicle» показывает, где её видели в последний раз (перезарядка 10 мин).</li>
+            <li lang="en">Captured by the other rebels = gone for good.</li>
+            <li lang="ru">Захвачена другими повстанцами = потеряна навсегда.</li>
+            <li lang="en">Not enough money? Your commander gets a Yes/No box and can pay.</li>
+            <li lang="ru">Не хватает денег? Командир получает окно «Да/Нет» и может заплатить.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RADIO TRUCK ============ -->
+  <section class="section" id="radio-truck">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Radio truck</span><span lang="ru">Радиомашина</span></h2>
+        <small><span lang="en">Mobile respawn point – one per faction</span><span lang="ru">Мобильная точка возрождения – одна на фракцию</span></small>
+      </div></div>
+      <div class="feature reverse reveal">
+        <div class="feature-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_radio_truck.jpg"><source src="assets/media/clip_radio_truck.mp4" type="video/mp4"></video></div>
+        <div class="feature-body">
+          <h3>GAZ-66 R-142N</h3>
+          <p lang="en">Bought under trucks for 1500. Park it, choose "Activate respawn point" with no enemies within 150 m, and the satellite dish rises and turns. Your faction sees it on the map and can fast-travel to it on foot.</p>
+          <p lang="ru">Покупается в разделе грузовиков за 1500. Поставьте её, выберите «Activate respawn point» (без врагов в радиусе 150 м) – антенна поднимается и вращается. Фракция видит машину на карте и может быстро переместиться к ней пешком.</p>
+          <ul>
+            <li lang="en">30 trips per truck. Drive off and it packs up.</li>
+            <li lang="ru">30 перемещений на машину. Уехали – она свернулась.</li>
+            <li lang="en">Can't be insured. A new one is available 15 minutes after the old one was destroyed.</li>
+            <li lang="ru">Не страхуется. Новую можно взять через 15 минут после уничтожения старой.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ECONOMY ============ -->
+  <section class="section" id="economy">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Economy &amp; arsenal</span><span lang="ru">Экономика и арсенал</span></h2>
+        <small><span lang="en">Separate wallets, separate arsenals, separate dealers</span><span lang="ru">Раздельные кошельки, арсеналы и торговцы</span></small>
+      </div></div>
+      <div class="grid grid-2">
+        <div class="panel reveal">
+          <h3><span lang="en">Income</span><span lang="ru">Доход</span></h3>
+          <ul class="list">
+            <li lang="en">Zones pay every 10 minutes: your own towns in full, Occupant towns half, towns of the other rebels nothing.</li>
+            <li lang="ru">Зоны платят каждые 10 минут: свои города – полностью, города оккупантов – половину, города других повстанцев – ничего.</li>
+            <li lang="en">Resources, factories and salary are counted per faction.</li>
+            <li lang="ru">Ресурсы, заводы и жалованье считаются для каждой фракции отдельно.</li>
+            <li lang="en">Each faction has its own faction money and HR; players also have personal money.</li>
+            <li lang="ru">У каждой фракции свои деньги и HR; у игроков есть ещё и личные деньги.</li>
+            <li lang="en">Garage capacity 70 – vehicles "in the field" count too.</li>
+            <li lang="ru">Вместимость гаража – 70, техника «в поле» тоже учитывается.</li>
+          </ul>
+        </div>
+        <div class="panel reveal d1">
+          <h3><span lang="en">Arsenal</span><span lang="ru">Арсенал</span></h3>
+          <ul class="list">
+            <li lang="en">Every faction has its own arsenal. Bring in enough of an item and it unlocks (unlimited).</li>
+            <li lang="ru">У каждой фракции свой арсенал. Принесите достаточно предметов – и они открываются (без ограничений).</li>
+            <li lang="en">Optional unlock counter: everything ever brought in counts – but gear taken out never counts twice.</li>
+            <li lang="ru">Опциональный счётчик: учитывается всё, что когда-либо сдано, – но вынутое снаряжение дважды не считается.</li>
+            <li lang="en">Each faction can unlock its own black-market arms dealer through its own quest.</li>
+            <li lang="ru">Каждая фракция может открыть своего торговца чёрного рынка через собственный квест.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATCH-UP ============ -->
+  <section class="section" id="catch-up">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Catch-up: state aid &amp; comeback missions</span><span lang="ru">Догоняющая механика: госпомощь и миссии-камбэки</span></h2>
+        <small><span lang="en">Falling behind is not the end</span><span lang="ru">Отставание – ещё не конец</span></small>
+      </div></div>
+      <div class="split">
+        <div class="panel reveal">
+          <p class="lead" lang="en">Every 2 hours the game compares both factions – money, cash, garage, arsenal, army and HR, using the peak over the last hours, so hiding money doesn't help. A faction 20% or more behind gets help.</p>
+          <p class="lead" lang="ru">Каждые 2 часа игра сравнивает обе фракции – деньги, наличные, гараж, арсенал, армию и HR, по пиковым значениям за последние часы, так что прятать деньги бесполезно. Фракция, отстающая на 20% и больше, получает помощь.</p>
+          <h3><span lang="en">State aid</span><span lang="ru">Госпомощь</span></h3>
+          <p lang="en">Weapons and vehicles straight into the arsenal and garage, marked [STATE AID]. They don't count toward unlocks and can't be insured or sold.</p>
+          <p lang="ru">Оружие и техника сразу в арсенал и гараж с пометкой [STATE AID]. Не идут в зачёт открытий, их нельзя застраховать или продать.</p>
+          <h3><span lang="en">Comeback missions</span><span lang="ru">Миссии-камбэки</span></h3>
+          <p lang="en">Purple "High value mission" tasks from the Occupants: a high value target, take a location, an arms deal (3 trucks), sabotage, bring in an informant, a crash site (race for the flight recorder), a drop zone. The other faction is warned and sees the targets.</p>
+          <p lang="ru">Фиолетовые задания «High value mission» от оккупантов: важная цель, захват точки, сделка с оружием (3 грузовика), диверсия, доставка информатора, место крушения (гонка за бортовым самописцем), зона выброски. Другая фракция получает предупреждение и видит цели.</p>
+        </div>
+        <div class="framed reveal d1">
+          <img src="assets/media/shot_02.jpg" width="1280" height="720" loading="lazy" data-i18n
+               alt="A T-90 tank firing, dust cloud from the muzzle" data-en-alt="A T-90 tank firing, dust cloud from the muzzle" data-ru-alt="Т-90 стреляет, облако пыли у дула">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEST EVENT SETUP ============ -->
+  <section class="section" id="start-pack">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Test event setup</span><span lang="ru">Настройки тестового ивента</span></h2>
+        <small><span lang="en">Start pack, armour pack, limited AA – test build AtiPVPVETEST, 12 Dec 2026</span><span lang="ru">Стартовый набор, бронепак, ограниченная ПВО – тестовая сборка AtiPVPVETEST, 12 декабря 2026</span></small>
+      </div></div>
+      <div class="stats">
+        <div class="stat reveal"><b>50,000</b><span lang="en">Start money per team</span><span lang="ru">Стартовых денег на команду</span></div>
+        <div class="stat reveal d1"><b>200</b><span lang="en">Start HR (was 100)</span><span lang="ru">Стартовых HR (было 100)</span></div>
+        <div class="stat reveal d2"><b>5</b><span lang="en">Upgrade modules at HQ</span><span lang="ru">Модулей улучшения в штабе</span></div>
+        <div class="stat reveal d3"><b>3</b><span lang="en">Lives for each Petros</span><span lang="ru">Жизни у каждого Петроса</span></div>
+      </div>
+      <div class="grid grid-3 mt-3">
+        <div class="card reveal">
+          <div class="card-media"><img src="assets/media/thumb_12.jpg" width="480" height="270" loading="lazy" data-i18n alt="Factory with installed upgrade modules" data-en-alt="Factory with installed upgrade modules" data-ru-alt="Завод с установленными модулями улучшения"></div>
+          <div class="card-body">
+            <span class="kicker"><span lang="en">Start pack</span><span lang="ru">Стартовый набор</span></span>
+            <h3><span lang="en">Your whole half</span><span lang="ru">Вся ваша половина</span></h3>
+            <p lang="en">When your HQ is placed, everything in your own area becomes yours – towns, airfields, bases, outposts, resources, factories, seaports, roadblocks. Both teams get exactly the same number per zone type, plus one extra factory. Only the middle band stays with the Occupants.</p>
+            <p lang="ru">Как только штаб поставлен, всё в вашей зоне становится вашим – города, аэродромы, базы, аванпосты, ресурсы, заводы, порты, блокпосты. Обе команды получают ровно одинаковое число точек каждого типа, плюс один дополнительный завод. Только нейтральная полоса остаётся за оккупантами.</p>
+          </div>
+        </div>
+        <div class="card reveal d1">
+          <div class="card-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/media/clip_heli_startup.jpg"><source src="assets/media/clip_heli_startup.mp4" type="video/mp4"></video></div>
+          <div class="card-body">
+            <span class="kicker"><span lang="en">Start garage &amp; armour pack</span><span lang="ru">Стартовый гараж и бронепак</span></span>
+            <h3><span lang="en">Rolling from minute one</span><span lang="ru">В бой с первой минуты</span></h3>
+            <p lang="en">Vehicles of the captured bases, 5 transport and 3 attack helicopters, 2 civilian planes, fuel/repair/ammo trucks – plus per team 2 light tanks (Sprut-SD), 2 tank destroyers (BRDM-2 ATGM), 2 AA (ZSU-23-4 Shilka) and 2 MBTs (T-72B3 / T-80BV).</p>
+            <p lang="ru">Техника захваченных баз, 5 транспортных и 3 ударных вертолёта, 2 гражданских самолёта, топливозаправщик, ремонтная машина и машина с боеприпасами – плюс на команду 2 лёгких танка (Спрут-СД), 2 истребителя танков (БРДМ-2 ПТУР), 2 ЗСУ-23-4 «Шилка» и 2 ОБТ (Т-72Б3 / Т-80БВ).</p>
+          </div>
+        </div>
+        <div class="card reveal d2">
+          <div class="card-media"><img src="assets/media/thumb_01.jpg" width="480" height="270" loading="lazy" data-i18n alt="Mi-24 attack helicopter on the grass" data-en-alt="Mi-24 attack helicopter on the grass" data-ru-alt="Ми-24 на траве"></div>
+          <div class="card-body">
+            <span class="kicker"><span lang="en">Limited AA</span><span lang="ru">Ограниченная ПВО</span></span>
+            <h3><span lang="en">Make every Igla count</span><span lang="ru">Каждая «Игла» на счету</span></h3>
+            <p lang="en">20 Igla launchers and 40 missiles per team – they never unlock. Unlocked from the start: AKM, RPG-7, M72, PM pistol, 6B23 vest, 6B27M helmet, big backpacks, a TFAR long-range radio (own encryption per side) and 10 of each IED.</p>
+            <p lang="ru">20 пусковых «Игла» и 40 ракет на команду – они никогда не открываются. Открыто со старта: АКМ, РПГ-7, M72, пистолет ПМ, бронежилет 6Б23, шлем 6Б27М, большие рюкзаки, дальняя рация TFAR (своё шифрование у каждой стороны) и по 10 СВУ каждого типа.</p>
+          </div>
+        </div>
+      </div>
+      <div class="callout mt-2">
+        <p lang="en">Test-event values from the AtiPVPVETEST build: rebel AI get an AKM, vest and helmet; stamina is on, but gear counts for a quarter of its weight. A game master ran the event as Zeus and did not play a side. Values can change in later builds.</p>
+        <p lang="ru">Значения тестового ивента из сборки AtiPVPVETEST: бойцы-ИИ повстанцев получают АКМ, бронежилет и шлем; выносливость включена, но снаряжение весит в четыре раза меньше. Гейм-мастер вёл ивент через Zeus и не играл ни за одну сторону. В следующих сборках значения могут измениться.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MORE ============ -->
+  <section class="section" id="more">
+    <div class="wrap">
+      <div class="caption reveal"><div class="bar"></div><div>
+        <h2><span lang="en">Under the hood</span><span lang="ru">Под капотом</span></h2>
+        <small><span lang="en">Guide, settings and fair play</span><span lang="ru">Гайд, настройки и честная игра</span></small>
+      </div></div>
+      <div class="grid grid-4">
+        <div class="card icon-card reveal"><div class="card-body"><div class="ic">?</div>
+          <h3><span lang="en">In-game guide</span><span lang="ru">Гайд в игре</span></h3>
+          <p lang="en">"PvP &amp; PvE Guide" button at the top right of the map: the main features explained with screenshots.</p>
+          <p lang="ru">Кнопка «PvP &amp; PvE Guide» справа вверху на карте: главные механики со скриншотами.</p></div></div>
+        <div class="card icon-card reveal d1"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">100+ settings</span><span lang="ru">100+ настроек</span></h3>
+          <p lang="en">A whole PvP &amp; PvE tab in the setup screen – also changeable in game from the commander menu.</p>
+          <p lang="ru">Целая вкладка PvP &amp; PvE в настройках – менять можно и в игре через меню командира.</p></div></div>
+        <div class="card icon-card reveal d2"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Server-side checks</span><span lang="ru">Проверки на сервере</span></h3>
+          <p lang="en">Money, arsenal, garage, captures and insurance are checked on the server per faction.</p>
+          <p lang="ru">Деньги, арсенал, гараж, захваты и страховка проверяются на сервере для каждой фракции.</p></div></div>
+        <div class="card icon-card reveal d3"><div class="card-body"><div class="ic">◆</div>
+          <h3><span lang="en">Load governor</span><span lang="ru">Контроль нагрузки</span></h3>
+          <p lang="en">Keeps the server smooth – fewer attacks when the server FPS drops.</p>
+          <p lang="ru">Держит сервер плавным – меньше атак, когда падает FPS сервера.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section" id="cta">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <span class="tag"><span lang="en">New rebels welcome</span><span lang="ru">Новым повстанцам рады</span></span>
+        <h2 class="mt-2"><span lang="en">Pick a side. Join the war.</span><span lang="ru">Выберите сторону. Вступайте в войну.</span></h2>
+        <p lang="en">Join the Discord, load the modlist and take a green or red slot. The full step-by-step guide is on the join page.</p>
+        <p lang="ru">Заходите в Discord, загрузите модлист и займите зелёный или красный слот. Пошаговая инструкция – на странице «Как играть».</p>
+        <div class="row">
+          <a class="btn primary" href="join.html"><span lang="en">How to join</span><span lang="ru">Как присоединиться</span> ▸</a>
+          <a class="btn discord" href="https://discord.gg/U7F3rzHfPR">Discord</a>
+          <a class="btn ghost" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181">Steam Workshop</a>
+        </div>
+      </div>
+      <a class="survey-strip reveal" href="https://basdehaas19981010-ops.github.io/antistasi-survey/" data-survey>
+        <span class="ico" aria-hidden="true">?</span>
+        <span class="txt">
+          <b><span lang="en">Played the test event? Tell us what to change</span><span lang="ru">Играли в тестовом ивенте? Расскажите, что изменить</span></b>
+          <span class="sub"><span lang="en">12 December, Rebels 1 vs Rebels 2. Anonymous, English or Russian. Your answers shape these features.</span><span lang="ru">12 декабря, Rebels 1 против Rebels 2. Анонимно, на английском или русском. Ваши ответы влияют на эти механики.</span></span>
+        </span>
+        <span class="btn primary small"><span lang="en">Take the survey</span><span lang="ru">Пройти опрос</span> ▸</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/media/logo.png" alt="" width="48" height="48">
+          <span class="brand"><b>Antistasi Ultimate</b><span>PVP &amp; PVE</span></span>
+        </div>
+        <p lang="en">Two rebel factions. One occupied Chernarus. A fan-made Arma 3 mod by bdhaas.</p>
+        <p lang="ru">Две повстанческие фракции. Одна оккупированная Чернарусь. Фанатский мод для Arma 3 от bdhaas.</p>
+        <div class="footer-icons">
+          <a href="https://discord.gg/U7F3rzHfPR" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 -.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.8-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg></a>
+          <a href="https://www.youtube.com/@Bdhaas" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+          <a href="https://medal.tv/u/bdhaas" aria-label="Medal" title="Medal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9l-6.1 3.5 1.5-6.8L2.2 9l6.9-.7z"/></svg></a>
+          <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181" aria-label="Steam Workshop" title="Steam Workshop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1C6.2 1 1.5 5.4 1 11l5.9 2.4c.5-.4 1.2-.6 1.9-.6h.2l2.6-3.8V9a4.1 4.1 0 1 1 4.1 4.1h-.1l-3.8 2.7v.1a3.1 3.1 0 0 1-6.1.8L1.5 15A11 11 0 1 0 12 1zM7.9 18.7l-1.3-.6a2.3 2.3 0 1 0 1.2-3.2l1.4.6a1.7 1.7 0 1 1-1.3 3.2zM15.8 11.8a2.7 2.7 0 1 0 0-5.5 2.7 2.7 0 0 0 0 5.5zm0-4.6a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8z"/></svg></a>
+          <a href="https://github.com/basdehaas19981010-ops/antistasi-pvpve" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.1 4.6 18 5 18 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4><span lang="en">Site</span><span lang="ru">Сайт</span></h4>
+        <ul>
+          <li><a href="gameplay.html"><span lang="en">Gameplay</span><span lang="ru">Геймплей</span></a></li>
+          <li><a href="join.html"><span lang="en">How to join</span><span lang="ru">Как присоединиться</span></a></li>
+          <li><a href="events.html"><span lang="en">Events</span><span lang="ru">Ивенты</span></a></li>
+          <li><a href="media.html"><span lang="en">Media</span><span lang="ru">Медиа</span></a></li>
+          <li><a href="community.html"><span lang="en">Community</span><span lang="ru">Сообщество</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span lang="en">Play</span><span lang="ru">Играть</span></h4>
+        <ul>
+          <li><a href="https://discord.gg/U7F3rzHfPR"><span lang="en">Discord server</span><span lang="ru">Discord-сервер</span></a></li>
+          <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181"><span lang="en">Steam Workshop</span><span lang="ru">Steam Workshop</span></a></li>
+          <li><a href="https://basdehaas19981010-ops.github.io/antistasi-survey/" data-survey><span lang="en">Test event survey</span><span lang="ru">Опрос после ивента</span></a></li>
+          <li><a href="https://github.com/basdehaas19981010-ops/antistasi-pvpve"><span lang="en">Site source on GitHub</span><span lang="ru">Исходники сайта на GitHub</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p lang="en">Fan-made. Not affiliated with or endorsed by Bohemia Interactive or the Antistasi / Antistasi Ultimate teams. Arma 3 is a trademark of Bohemia Interactive a.s.</p>
+      <p lang="ru">Фанатский проект. Не связан с Bohemia Interactive и командами Antistasi / Antistasi Ultimate и не одобрен ими. Arma 3 — товарный знак Bohemia Interactive a.s.</p>
+      <p lang="en">Based on Antistasi Ultimate by the Antistasi Ultimate Team &amp; the Official Antistasi Community · PvP &amp; PvE by bdhaas · <span data-year>2026</span></p>
+      <p lang="ru">Основано на Antistasi Ultimate от Antistasi Ultimate Team и Official Antistasi Community · PvP &amp; PvE от bdhaas · <span data-year>2026</span></p>
+    </div>
+  </div>
+</footer>
+
+<nav class="socials" aria-label="bdhaas channels">
+  <a class="dc" href="https://discord.gg/U7F3rzHfPR"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 -.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.8-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Discord</a>
+  <a class="yt" href="https://www.youtube.com/@Bdhaas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>YouTube</a>
+  <a class="md" href="https://medal.tv/u/bdhaas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9l-6.1 3.5 1.5-6.8L2.2 9l6.9-.7z"/></svg>Medal</a>
+  <a class="gh" href="https://github.com/basdehaas19981010-ops/antistasi-pvpve"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
+</nav>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
