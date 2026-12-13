@@ -538,3 +538,11 @@ body.lb-lock { overflow: hidden; }
 .socials a.bmc { background: #ffdd00; color: #141414; border-color: #ffdd00; }
 .socials a.bmc svg { fill: #141414; }
 .socials a.bmc:hover, .socials a.bmc:focus-visible { background: #ffe94d; color: #000; border-color: #fff; }
+
+/* smaller socials (v6) */
+.socials { left: 12px; bottom: 12px; gap: 6px; }
+.socials a { height: 34px; padding: 0 10px; gap: 7px; font-size: 12px; letter-spacing: .1em; box-shadow: 0 4px 12px rgba(0,0,0,.35); }
+.socials svg { width: 16px; height: 16px; }
+.socials a.bmc { background: #ff5e5b; border-color: #ff5e5b; color: #fff; } .socials a.bmc svg { fill: #fff; }
+.socials a.bmc:hover, .socials a.bmc:focus-visible { background: #ff7a77; color: #fff; border-color: #fff; }
+@media (max-width: 1800px) { .socials a:not(.bmc) { font-size: 0; gap: 0; padding: 0 9px; } }
