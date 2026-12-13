@@ -1311,13 +1311,9 @@
   "en": "Each faction elects its own commander, only among its own players. The commander places and moves the HQ, calls the spy and manages the faction. In the test event both commanders picked their HQ on the map after the start.",
   "ru": "Каждая фракция выбирает своего командира – только среди своих игроков. Командир ставит и переносит штаб, вызывает шпиона и управляет фракцией. На тестовом ивенте оба командира выбрали место штаба на карте после старта."
  },
- "23d192bab372": {
-  "en": "Fortify your HQ: sandbags, an HMG and a mortar around the flag.",
-  "ru": "Укрепите штаб: мешки с песком, пулемёт и миномёт вокруг флага."
- },
- "4878398a1fc9": {
-  "en": "…and hold it when the attack comes.",
-  "ru": "…и удержите его, когда начнётся атака."
+ "2a57128f04fc": {
+  "en": "Each faction has its own HQ: the flag, Petros, the arsenal and the vehicle box – hide it well and guard it.",
+  "ru": "У каждой фракции свой штаб: флаг, Петрос, арсенал и ящик техники – хорошо спрячьте его и охраняйте."
  },
  "60b82ecfb3e5": {
   "en": "Global events: the hourly deal",
