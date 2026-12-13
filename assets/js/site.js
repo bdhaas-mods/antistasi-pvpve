@@ -13,13 +13,22 @@
   function $all(sel, ctx) { return Array.prototype.slice.call((ctx || d).querySelectorAll(sel)); }
 
   /* ---------------- language ---------------- */
+  var TZ_LANG = { ru: /^(Europe\/(Moscow|Kaliningrad|Samara|Volgograd|Saratov|Ulyanovsk|Astrakhan|Kirov|Minsk)|Asia\/(Yekaterinburg|Omsk|Novosibirsk|Barnaul|Tomsk|Novokuznetsk|Krasnoyarsk|Irkutsk|Chita|Yakutsk|Khandyga|Vladivostok|Ust-Nera|Magadan|Sakhalin|Srednekolymsk|Kamchatka|Anadyr|Almaty|Qostanay|Bishkek))$/,
+    uk: /^Europe\/(Kyiv|Kiev|Uzhgorod|Zaporozhye)$/, pl: /^Europe\/Warsaw$/, de: /^Europe\/(Berlin|Busingen|Vienna|Zurich|Vaduz)$/,
+    nl: /^(Europe\/(Amsterdam|Brussels)|America\/Paramaribo)$/, fr: /^(Europe\/(Paris|Monaco|Luxembourg)|America\/(Montreal|Martinique|Guadeloupe|Cayenne)|Indian\/Reunion|Africa\/(Dakar|Abidjan|Algiers|Tunis|Casablanca))$/,
+    es: /^(Europe\/Madrid|Atlantic\/Canary|America\/(Mexico_City|Monterrey|Merida|Cancun|Tijuana|Chihuahua|Hermosillo|Bogota|Lima|Santiago|Caracas|Montevideo|Asuncion|La_Paz|Guayaquil|Panama|Costa_Rica|Guatemala|El_Salvador|Tegucigalpa|Managua|Havana|Santo_Domingo|Puerto_Rico|Argentina\/.*|Buenos_Aires))$/,
+    zh: /^Asia\/(Shanghai|Chongqing|Chungking|Harbin|Urumqi|Kashgar|Hong_Kong|Macau|Taipei)$/ };
   function pickLang() {
     var q = new URLSearchParams(location.search).get("lang");
     if (LANGS.indexOf(q) > -1) return q;
     var s = load(KEY);
     if (LANGS.indexOf(s) > -1) return s;
-    var nav = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase().slice(0, 2);
-    return LANGS.indexOf(nav) > -1 ? nav : "en";
+    // where you are: the time zone tells the country (no location request, nothing sent anywhere)
+    try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      for (var l in TZ_LANG) if (TZ_LANG[l].test(tz)) return l; } catch (e) {}
+    var list = navigator.languages || [navigator.language || ""];
+    for (var i = 0; i < list.length; i++) { var n = String(list[i]).slice(0, 2).toLowerCase(); if (LANGS.indexOf(n) > -1) return n; }
+    return "en";
   }
 
   function setLang(lang, save) {

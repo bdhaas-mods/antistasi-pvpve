@@ -554,3 +554,9 @@ body.lb-lock { overflow: hidden; }
 .socials a.bmc { background: var(--accent); border-color: var(--accent); color: #141414; } .socials a.bmc svg { fill: #141414; }
 .socials a.bmc:hover, .socials a.bmc:focus-visible { background: var(--accent-2, #f3bb5e); color: #000; border-color: #fff; }
 @media (max-width: 1800px) { .socials a:not(.bmc) { padding: 0 11px; } }
+
+/* socials v10: GitHub removed, bigger buttons */
+.socials { gap: 10px; left: 14px; bottom: 14px; }
+.socials a { height: 50px; padding: 0 16px; gap: 10px; font-size: 16px; }
+.socials svg { width: 24px; height: 24px; }
+@media (max-width: 1800px) { .socials a:not(.bmc) { font-size: 0; gap: 0; padding: 0 13px; } }
