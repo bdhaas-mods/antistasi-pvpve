@@ -457,3 +457,6 @@ body.lb-lock { overflow: hidden; }
   #bg, #shade, #grain, .socials, .site-header, .lightbox { display: none !important; }
   body { color: #000; background: #fff; }
 }
+
+/* roadmap: date badge inside card keeps its own width */
+.card-body > .badge { align-self: flex-start; width: auto; max-width: max-content; margin-bottom: 4px; }
