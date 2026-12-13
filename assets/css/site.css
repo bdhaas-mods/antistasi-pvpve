@@ -534,3 +534,7 @@ body.lb-lock { overflow: hidden; }
   .modsim-how { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 480px) { .modsim-locs { grid-template-columns: repeat(2, 1fr); } .modsim-how { grid-template-columns: 1fr; } }
+
+.socials a.bmc { background: #ffdd00; color: #141414; border-color: #ffdd00; }
+.socials a.bmc svg { fill: #141414; }
+.socials a.bmc:hover, .socials a.bmc:focus-visible { background: #ffe94d; color: #000; border-color: #fff; }
