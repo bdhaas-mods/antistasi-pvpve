@@ -546,3 +546,11 @@ body.lb-lock { overflow: hidden; }
 .socials a.bmc { background: #ff5e5b; border-color: #ff5e5b; color: #fff; } .socials a.bmc svg { fill: #fff; }
 .socials a.bmc:hover, .socials a.bmc:focus-visible { background: #ff7a77; color: #fff; border-color: #fff; }
 @media (max-width: 1800px) { .socials a:not(.bmc) { font-size: 0; gap: 0; padding: 0 9px; } }
+
+/* socials v8: a bit bigger, Antistasi orange support button */
+.socials { gap: 8px; }
+.socials a { height: 42px; padding: 0 13px; gap: 8px; font-size: 14px; }
+.socials svg { width: 19px; height: 19px; }
+.socials a.bmc { background: var(--accent); border-color: var(--accent); color: #141414; } .socials a.bmc svg { fill: #141414; }
+.socials a.bmc:hover, .socials a.bmc:focus-visible { background: var(--accent-2, #f3bb5e); color: #000; border-color: #fff; }
+@media (max-width: 1800px) { .socials a:not(.bmc) { padding: 0 11px; } }
