@@ -1287,33 +1287,189 @@
   "en": "1–5 per global event (server setting). The test event started with 5 per faction at the HQ.",
   "ru": "1–5 за глобальное событие (настройка сервера). На тестовом ивенте у каждой фракции было 5 модулей в штабе на старте."
  },
- "d219c68101f5": {
-  "en": "Location",
-  "ru": "Точка"
+ "064d06d7149f": {
+  "en": "Where do you want to install the module?",
+  "ru": "Где установить модуль?"
  },
- "6a377459bc8c": {
-  "en": "Bonus per module",
-  "ru": "Бонус за модуль"
+ "e47b9b102103": {
+  "en": "Factory",
+  "ru": "Завод"
  },
- "929dfc494d0e": {
-  "en": "Factory · resource · seaport",
-  "ru": "Завод · ресурс · порт"
+ "021493f340d3": {
+  "en": "Resource",
+  "ru": "Ресурс"
+ },
+ "9a48dc7a6d5e": {
+  "en": "Seaport",
+  "ru": "Порт"
  },
  "9a395bf30ec7": {
   "en": "Radio tower",
   "ru": "Радиовышка"
  },
- "aaefc3086269": {
-  "en": "+15% income for towns within 3 km, +3 HR",
-  "ru": "+15% дохода городам в радиусе 3 км, +3 HR"
- },
  "9265561df5bd": {
   "en": "Airbase",
   "ru": "Аэродром"
  },
- "79dfbad116aa": {
-  "en": "Aircraft 10% cheaper, 4 km radar",
-  "ru": "Авиация на 10% дешевле, радар 4 км"
+ "f602b5003cf6": {
+  "en": "How many modules?",
+  "ru": "Сколько модулей?"
+ },
+ "97d66823cb2e": {
+  "en": "max 3 per location",
+  "ru": "макс. 3 на локацию"
+ },
+ "d42e72419cd0": {
+  "en": "Factory – module",
+  "ru": "Завод – модуль"
+ },
+ "b5979c3ffe85": {
+  "en": "Install at a drop point (filmed at the HQ) – works the same at every location",
+  "ru": "Установка на точке (снято у штаба) – так же на любой локации"
+ },
+ "f9660dffba85": {
+  "en": "▶ How it gets there",
+  "ru": "▶ Как его доставить"
+ },
+ "c88d02dee8c1": {
+  "en": "Fits: Cargo container – or the universal module from global events.",
+  "ru": "Подходит: контейнер Cargo – или универсальный модуль из глобальных событий."
+ },
+ "ea5ac7ae93bf": {
+  "en": "All your resource income",
+  "ru": "Весь доход от ваших ресурсов"
+ },
+ "da9001974966": {
+  "en": "per factory (without module: +25%)",
+  "ru": "за каждый завод (без модуля: +25%)"
+ },
+ "bfa5b46a5fa1": {
+  "en": "Insured vehicles repaired faster",
+  "ru": "Застрахованная техника чинится быстрее"
+ },
+ "0c156a20f9c2": {
+  "en": "repair time per factory (without module: −10%, max −60% total)",
+  "ru": "времени ремонта за завод (без модуля: −10%, всего макс. −60%)"
+ },
+ "720dbc727578": {
+  "en": "Visual: a green repair depot appears next to the drop point.",
+  "ru": "Визуально: рядом с точкой появляется зелёное ремонтное депо."
+ },
+ "b42cfeea4e51": {
+  "en": "Fits: Repair container – or the universal module from global events.",
+  "ru": "Подходит: контейнер Repair – или универсальный модуль из глобальных событий."
+ },
+ "78f62ec34385": {
+  "en": "Income of this resource",
+  "ru": "Доход этого ресурса"
+ },
+ "391f11d4644b": {
+  "en": "per 10 min instead of 300 (before the factory bonus)",
+  "ru": "за 10 мин вместо 300 (до бонуса заводов)"
+ },
+ "b73930c4f6be": {
+  "en": "Vehicle insurance cheaper",
+  "ru": "Страховка техники дешевле"
+ },
+ "9798ae7c645c": {
+  "en": "price per resource (without module: −10%, max −60% total)",
+  "ru": "цены за ресурс (без модуля: −10%, всего макс. −60%)"
+ },
+ "4f2452687aa0": {
+  "en": "Visual: the container stays as a building next to the drop point.",
+  "ru": "Визуально: контейнер остаётся рядом с точкой как постройка."
+ },
+ "ae33cb0bf856": {
+  "en": "Fits: Fuel container – or the universal module from global events.",
+  "ru": "Подходит: контейнер Fuel – или универсальный модуль из глобальных событий."
+ },
+ "e34e37ec6bdb": {
+  "en": "This seaport counts as",
+  "ru": "Этот порт считается как"
+ },
+ "a84d4ace442e": {
+  "en": "seaports for the price of ALL vehicles",
+  "ru": "порта для цены ВСЕЙ техники"
+ },
+ "61be06309845": {
+  "en": "Example: only this seaport",
+  "ru": "Пример: только этот порт"
+ },
+ "49ab5fbfdeb9": {
+  "en": "on every vehicle (without module: −9.1%)",
+  "ru": "на любую технику (без модуля: −9,1%)"
+ },
+ "b59e618ecc7b": {
+  "en": "Fits: Medevac container – or the universal module from global events.",
+  "ru": "Подходит: контейнер Medevac – или универсальный модуль из глобальных событий."
+ },
+ "61a139f59b44": {
+  "en": "Town income within 3 km",
+  "ru": "Доход городов в радиусе 3 км"
+ },
+ "fc93a6fd1552": {
+  "en": "the best tower counts – towers don't stack",
+  "ru": "считается лучшая вышка – вышки не суммируются"
+ },
+ "fbd61c2e9216": {
+  "en": "Extra manpower",
+  "ru": "Дополнительные бойцы"
+ },
+ "42b6857bce6b": {
+  "en": "every 10 minutes",
+  "ru": "каждые 10 минут"
+ },
+ "603ddddb85fb": {
+  "en": "Spy missions cheaper",
+  "ru": "Задания шпиона дешевле"
+ },
+ "27f51f5f6f33": {
+  "en": "all radio modules together, max −50%",
+  "ru": "все радиомодули вместе, макс. −50%"
+ },
+ "a80c1f7f01f4": {
+  "en": "Visual: a generator trailer with an antenna appears next to the drop point.",
+  "ru": "Визуально: рядом с точкой появляется прицеп-генератор с антенной."
+ },
+ "a495ca3ddb5b": {
+  "en": "Fits: Ammo container – or the universal module from global events.",
+  "ru": "Подходит: контейнер Ammo – или универсальный модуль из глобальных событий."
+ },
+ "ecd5064b125a": {
+  "en": "Aircraft cheaper",
+  "ru": "Авиация дешевле"
+ },
+ "dae7701eef56": {
+  "en": "stacks over all your airbases",
+  "ru": "складывается по всем вашим аэродромам"
+ },
+ "358d95565917": {
+  "en": "Air radar",
+  "ru": "Воздушный радар"
+ },
+ "8e0cca3cb448": {
+  "en": "enemy rebel aircraft with players show as red map markers for your team, every 30 s (from 1 module)",
+  "ru": "вражеская техника повстанцев с игроками видна вашей команде красными метками на карте, каждые 30 с (с 1 модуля)"
+ },
+ "94285a96a0b7": {
+  "en": "Get a module: global events, comeback missions or your start pack.",
+  "ru": "Добудьте модуль: глобальные события, миссии-реванш или стартовый набор."
+ },
+ "149f2548979c": {
+  "en": "Tow it behind a car or sling it under a helicopter to the purple “module point” on the map.",
+  "ru": "Тащите его за машиной или на подвесе вертолёта к фиолетовой «точке модуля» на карте."
+ },
+ "cd69c6f622e6": {
+  "en": "Stop within 8 m of the drop point and choose “Install module” – anyone in your faction, instant.",
+  "ru": "Остановитесь в 8 м от точки и выберите «Install module» – любой из вашей фракции, мгновенно."
+ },
+ "fdc9e7f09857": {
+  "en": "The bonus is live. The module stays with the location – lose the location and the enemy gets it.",
+  "ru": "Бонус работает. Модуль остаётся на локации – потеряете её, и бонус достанется врагу."
+ },
+ "ea1679b1f378": {
+  "en": "Default server settings: +15% per module, max 3 per location. Income ticks every 10 minutes while players are online.",
+  "ru": "Настройки сервера по умолчанию: +15% за модуль, макс. 3 на локацию. Доход начисляется каждые 10 минут, пока на сервере есть игроки."
  },
  "919a22cca9fe": {
   "en": "Rebel vs rebel flag capture",

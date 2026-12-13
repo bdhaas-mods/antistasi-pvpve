@@ -482,3 +482,55 @@ body.lb-lock { overflow: hidden; }
 
 /* roadmap: date badge inside card keeps its own width */
 .card-body > .badge { align-self: flex-start; width: auto; max-width: max-content; margin-bottom: 4px; }
+
+/* ---------- interactive module simulator (gameplay.html#modules) ---------- */
+.modsim { display: grid; gap: 18px; }
+.modsim-controls { display: grid; gap: 12px; padding: 20px; background: var(--panel); border: 1px solid var(--line); }
+.modsim-step { display: flex; align-items: center; gap: 12px; }
+.modsim-step b { display: grid; place-items: center; width: 30px; height: 30px; background: var(--accent); color: #141414; font: 700 16px var(--head); }
+.modsim-step h4 { margin: 0; font: 600 20px var(--head); letter-spacing: .06em; text-transform: uppercase; }
+.modsim-locs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.modsim-loc, .modsim-n { all: unset; box-sizing: border-box; cursor: pointer; text-align: center; padding: 12px 8px; border: 1px solid var(--line);
+  background: rgba(0,0,0,.3); font: 600 15px/1.2 var(--head); letter-spacing: .08em; text-transform: uppercase; color: #d8d8d2; transition: .15s; }
+.modsim-loc i { display: block; font-style: normal; font-size: 26px; margin-bottom: 6px; }
+.modsim-loc:hover, .modsim-n:hover { border-color: var(--accent); color: #fff; }
+.modsim-loc.on, .modsim-n.on { background: var(--accent); border-color: var(--accent); color: #141414; }
+.modsim-ns { display: flex; align-items: center; gap: 8px; }
+.modsim-n { width: 52px; font-size: 20px; padding: 10px 0; }
+.modsim-ns small { color: var(--muted); margin-left: 8px; }
+.modsim-stage { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; align-items: start; }
+.modsim-video { position: relative; }
+.modsim-video video { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #000; }
+.modsim-tag { position: absolute; left: 12px; top: 12px; padding: 6px 10px; background: rgba(10,10,8,.82); border-left: 3px solid var(--accent);
+  font: 600 13px var(--head); letter-spacing: .08em; text-transform: uppercase; max-width: 80%; }
+.modsim-sling { all: unset; cursor: pointer; position: absolute; right: 12px; bottom: 12px; padding: 8px 12px; background: rgba(10,10,8,.85);
+  border: 1px solid var(--line); font: 600 13px var(--head); letter-spacing: .1em; text-transform: uppercase; }
+.modsim-sling:hover, .modsim-sling.on { border-color: var(--accent); color: var(--accent); }
+.modsim-panel h3 { margin: 0 0 6px; }
+.modsim-count { color: var(--accent); }
+.modsim-container, .modsim-visual { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+.modsim-visual { margin: 12px 0 0; }
+.modsim-fx { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.modsim-fx li { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; padding: 12px 14px; background: rgba(0,0,0,.28); border-left: 3px solid var(--accent); }
+.modsim-fx-name { font-weight: 600; }
+.modsim-fx-val { grid-row: span 2; align-self: center; font: 700 28px var(--head); color: var(--accent); white-space: nowrap; }
+.modsim-fx-note { color: var(--muted); font-size: 14px; }
+.modsim-how { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.modsim-how li { padding: 14px; background: var(--panel); border: 1px solid var(--line); font-size: 15px; }
+.modsim-how li b { display: block; color: var(--accent); font: 700 22px var(--head); margin-bottom: 4px; }
+.modsim-foot { color: var(--muted); font-size: 14px; margin: 0; }
+/* state: show only the chosen location / count */
+.modsim [data-loc-panel], .modsim [data-show-n], .modsim [data-tag] { display: none; }
+.modsim[data-n="1"] [data-show-n="1"], .modsim[data-n="2"] [data-show-n="2"], .modsim[data-n="3"] [data-show-n="3"] { display: inline; }
+.modsim[data-loc="factory"] [data-loc-panel="factory"], .modsim[data-loc="resource"] [data-loc-panel="resource"],
+.modsim[data-loc="seaport"] [data-loc-panel="seaport"], .modsim[data-loc="radio"] [data-loc-panel="radio"],
+.modsim[data-loc="airport"] [data-loc-panel="airport"] { display: block; }
+.modsim[data-loc="factory"] [data-tag="factory"] { display: block; }
+.modsim:not([data-loc="factory"]) [data-tag="other"] { display: block; }
+.modsim.sling [data-tag] { display: none !important; }
+@media (max-width: 900px) {
+  .modsim-stage { grid-template-columns: 1fr; }
+  .modsim-locs { grid-template-columns: repeat(3, 1fr); }
+  .modsim-how { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) { .modsim-locs { grid-template-columns: repeat(2, 1fr); } .modsim-how { grid-template-columns: 1fr; } }

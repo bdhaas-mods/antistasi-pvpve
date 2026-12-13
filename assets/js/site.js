@@ -256,7 +256,40 @@
 
   root.classList.add("js");
   setLang(pickLang(), new URLSearchParams(location.search).has("lang"));
-  function start() { initNav(); setLang(root.getAttribute("data-lang")); initLightbox(); initAccordion(); initReveal(); initVideos(); initMisc(); }
+
+  /* ---------------- module simulator (gameplay.html#modules) ---------------- */
+  function initModuleSim() {
+    var sim = d.getElementById("module-sim"); if (!sim) return;
+    var video = d.getElementById("modsim-video"), base = "assets/media/modules/";
+    function clip() {
+      if (sim.classList.contains("sling")) return "s26_sling";
+      if (sim.getAttribute("data-loc") === "factory") return ["t12_factory_m1", "t13_factory_m2", "t14_factory_m3"][+sim.getAttribute("data-n") - 1];
+      return "s27_install";
+    }
+    function play() {
+      var c = clip(), src = base + c + ".mp4";
+      if (video.getAttribute("data-clip") !== c) {
+        video.setAttribute("data-clip", c); video.poster = base + c + ".jpg";
+        video.src = src; video.load();
+      }
+      var pr = video.play(); if (pr && pr.catch) pr.catch(function () {});
+    }
+    function mark() {
+      $all(".modsim-loc").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-set-loc") === sim.getAttribute("data-loc")); });
+      $all(".modsim-n").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-set-n") === sim.getAttribute("data-n")); });
+      var s = sim.querySelector(".modsim-sling"); if (s) s.classList.toggle("on", sim.classList.contains("sling"));
+    }
+    sim.addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b || !sim.contains(b)) return;
+      if (b.hasAttribute("data-set-loc")) { sim.setAttribute("data-loc", b.getAttribute("data-set-loc")); sim.classList.remove("sling"); }
+      else if (b.hasAttribute("data-set-n")) { sim.setAttribute("data-n", b.getAttribute("data-set-n")); sim.classList.remove("sling"); }
+      else if (b.classList.contains("modsim-sling")) { sim.classList.toggle("sling"); }
+      else return;
+      mark(); play();
+    });
+    mark(); video.setAttribute("data-clip", "t12_factory_m1");
+  }
+  function start() { initNav(); setLang(root.getAttribute("data-lang")); initLightbox(); initAccordion(); initReveal(); initVideos(); initMisc(); initModuleSim(); }
   if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", start); else start();
 
   window.AU = { setLang: setLang, openLightbox: openLb };
