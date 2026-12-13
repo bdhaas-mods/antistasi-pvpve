@@ -22,8 +22,15 @@
 }
 
 /* ---------- bilingual: show only the active language ---------- */
-html[data-lang="en"] [lang="ru"],
-html[data-lang="ru"] [lang="en"] { display: none !important; }
+html:not([data-lang="en"]) [lang="en"],
+html:not([data-lang="ru"]) [lang="ru"],
+html:not([data-lang="uk"]) [lang="uk"],
+html:not([data-lang="pl"]) [lang="pl"],
+html:not([data-lang="de"]) [lang="de"],
+html:not([data-lang="nl"]) [lang="nl"],
+html:not([data-lang="fr"]) [lang="fr"],
+html:not([data-lang="es"]) [lang="es"],
+html:not([data-lang="zh"]) [lang="zh"] { display: none !important; }
 
 /* ---------- base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -102,11 +109,26 @@ em.accent, .accent { color: var(--accent); font-style: normal; }
 .btn-survey:hover { background: var(--accent-2); color: #151510; text-decoration: none; transform: translateY(-1px); }
 .btn-survey .dot { width: 7px; height: 7px; border-radius: 50%; background: #151510; animation: pulse 1.6s ease-in-out infinite; }
 @keyframes pulse { 50% { opacity: .25; } }
-.lang { display: flex; border: 1px solid var(--line); }
-.lang button { all: unset; cursor: pointer; padding: 7px 11px; font: 600 14px/1 var(--head); letter-spacing: .12em; color: var(--muted); transition: .15s; }
-.lang button.on { background: var(--accent); color: #141414; }
-.lang button:not(.on):hover { color: var(--text); background: var(--panel-2); }
+.lang { position: relative; }
+.lang-current { all: unset; cursor: pointer; display: flex; align-items: center; gap: 7px; padding: 7px 11px; border: 1px solid var(--line);
+  font: 600 14px/1 var(--head); letter-spacing: .12em; color: var(--text); transition: .15s; }
+.lang-current svg { width: 16px; height: 16px; fill: var(--accent); }
+.lang-current i { font-style: normal; font-size: 11px; color: var(--muted); transition: transform .2s; }
+.lang.open .lang-current, .lang-current:hover { border-color: var(--accent); background: var(--panel-2); }
+.lang.open .lang-current i { transform: rotate(180deg); }
+.lang-list { position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 190px; max-height: min(60vh, 360px); overflow-y: auto;
+  margin: 0; padding: 6px; list-style: none; background: rgba(14,15,13,.97); border: 1px solid var(--line); border-top: 2px solid var(--accent);
+  box-shadow: 0 18px 40px rgba(0,0,0,.55); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: .18s;
+  scrollbar-width: thin; scrollbar-color: var(--accent) transparent; }
+.lang.open .lang-list { opacity: 1; visibility: visible; transform: none; }
+.lang-list button { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; gap: 12px; width: 100%; padding: 9px 12px;
+  font: 500 16px/1.2 var(--body, sans-serif); color: #d8d8d2; }
+.lang-list button b { font: 600 12px/1 var(--head); letter-spacing: .14em; color: var(--muted); min-width: 22px; }
+.lang-list button:hover, .lang-list button:focus-visible { background: var(--panel-2); color: #fff; }
+.lang-list button.on { background: var(--accent-dim, rgba(232,162,58,.16)); color: #fff; }
+.lang-list button.on b { color: var(--accent); }
 .lang button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+html[data-lang="zh"] body { font-family: "Roboto Condensed", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; }
 .nav-toggle { all: unset; cursor: pointer; display: none; width: 42px; height: 38px; border: 1px solid var(--line-2); position: relative; }
 .nav-toggle span, .nav-toggle::before, .nav-toggle::after { content: ""; position: absolute; left: 10px; right: 10px; height: 2px; background: var(--text); transition: .2s; }
 .nav-toggle::before { top: 11px; } .nav-toggle span { top: 18px; } .nav-toggle::after { top: 25px; }
@@ -440,7 +462,7 @@ body.lb-lock { overflow: hidden; }
   .logo-link img { width: 36px; height: 36px; }
   .brand b { font-size: 15px; letter-spacing: .04em; }
   .brand span { font-size: 11px; letter-spacing: .16em; }
-  .lang button { padding: 6px 8px; font-size: 13px; }
+  .lang-current { padding: 6px 8px; font-size: 13px; }
   .nav-toggle { width: 38px; }
   .header-actions { gap: 6px; }
 }

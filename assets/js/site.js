@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   var d = document, root = d.documentElement;
-  var LANGS = ["en", "ru"], KEY = "au_lang";
+  var LANGS = ["en", "ru", "uk", "pl", "de", "nl", "fr", "es", "zh"], KEY = "au_lang";
   var SURVEY = "https://basdehaas19981010-ops.github.io/antistasi-survey/";
   var reduce = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
 
@@ -18,7 +18,8 @@
     if (LANGS.indexOf(q) > -1) return q;
     var s = load(KEY);
     if (LANGS.indexOf(s) > -1) return s;
-    return (navigator.language || "").toLowerCase().indexOf("ru") === 0 ? "ru" : "en";
+    var nav = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase().slice(0, 2);
+    return LANGS.indexOf(nav) > -1 ? nav : "en";
   }
 
   function setLang(lang, save) {
@@ -29,9 +30,10 @@
     $all(".lang button[data-set-lang]").forEach(function (b) {
       var on = b.getAttribute("data-set-lang") === lang;
       b.classList.toggle("on", on);
-      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.setAttribute("aria-selected", on ? "true" : "false");
     });
     // page title: <html data-title-en=".." data-title-ru="..">
+    $all(".lang-code").forEach(function (c) { c.textContent = lang.toUpperCase(); });
     var t = root.getAttribute("data-title-" + lang);
     if (t) d.title = t;
     // translated attributes: <img data-i18n data-en-alt=".." data-ru-alt="..">
@@ -82,8 +84,19 @@
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
 
+    var menu = d.querySelector("[data-lang-menu]");
+    if (menu) {
+      var cur = menu.querySelector(".lang-current");
+      var close = function () { menu.classList.remove("open"); cur.setAttribute("aria-expanded", "false"); };
+      cur.addEventListener("click", function (e) {
+        e.stopPropagation(); var o = menu.classList.toggle("open"); cur.setAttribute("aria-expanded", o ? "true" : "false");
+        if (o) { var on = menu.querySelector("button.on"); if (on) on.scrollIntoView({ block: "nearest" }); }
+      });
+      d.addEventListener("click", function (e) { if (!menu.contains(e.target)) close(); });
+      d.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+    }
     $all(".lang button[data-set-lang]").forEach(function (b) {
-      b.addEventListener("click", function () { setLang(b.getAttribute("data-set-lang"), true); });
+      b.addEventListener("click", function () { setLang(b.getAttribute("data-set-lang"), true); if (menu) menu.classList.remove("open"); });
     });
   }
 

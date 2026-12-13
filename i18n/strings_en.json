@@ -1,0 +1,2942 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "ru": "К содержанию"
+ },
+ "70f8bb9a8a53": {
+  "en": "Home",
+  "ru": "Главная"
+ },
+ "e04c712a3059": {
+  "en": "Gameplay",
+  "ru": "Геймплей"
+ },
+ "e0d73143de80": {
+  "en": "Join",
+  "ru": "Как играть"
+ },
+ "c5497bca5846": {
+  "en": "Events",
+  "ru": "Ивенты"
+ },
+ "8119e7f319c9": {
+  "en": "Roadmap",
+  "ru": "Roadmap"
+ },
+ "0c77aeece8c2": {
+  "en": "Media",
+  "ru": "Медиа"
+ },
+ "bfd58ee3a270": {
+  "en": "Community",
+  "ru": "Сообщество"
+ },
+ "7bc9ac88bd0c": {
+  "en": "Survey ▸",
+  "ru": "Опрос ▸"
+ },
+ "29c3140d86c5": {
+  "en": "Survey",
+  "ru": "Опрос"
+ },
+ "120193741871": {
+  "en": "Error 404 · Grid reference unknown",
+  "ru": "Ошибка 404 · Квадрат не найден"
+ },
+ "982562c19067": {
+  "en": "Lost in no man's land",
+  "ru": "Потерялись на нейтральной полосе"
+ },
+ "facf0e3fb74a": {
+  "en": "This page doesn't exist – or the other team captured it. Petros says: fall back to HQ.",
+  "ru": "Такой страницы нет – или её захватила другая команда. Петрос говорит: отходим к штабу."
+ },
+ "bd38c032b13d": {
+  "en": "Back to HQ",
+  "ru": "Назад в штаб"
+ },
+ "8925621271cd": {
+  "en": "Ask on Discord",
+  "ru": "Спросить в Discord"
+ },
+ "f77dd7e8dd9e": {
+  "en": "Two rebel factions. One occupied Chernarus. A fan-made Arma 3 mod by bdhaas.",
+  "ru": "Две повстанческие фракции. Одна оккупированная Чернарусь. Фанатский мод для Arma 3 от bdhaas."
+ },
+ "5b6825d3c67a": {
+  "en": "Site",
+  "ru": "Сайт"
+ },
+ "8c41406bad32": {
+  "en": "How to join",
+  "ru": "Как присоединиться"
+ },
+ "5d12bd53552c": {
+  "en": "Play",
+  "ru": "Играть"
+ },
+ "57ebb07cf5e6": {
+  "en": "Discord server",
+  "ru": "Discord-сервер"
+ },
+ "3f97ef6d272f": {
+  "en": "Steam Workshop",
+  "ru": "Steam Workshop"
+ },
+ "39610946dc66": {
+  "en": "Test event survey",
+  "ru": "Опрос после ивента"
+ },
+ "6db681ac636b": {
+  "en": "Site source on GitHub",
+  "ru": "Исходники сайта на GitHub"
+ },
+ "8e01f271f587": {
+  "en": "Fan-made. Not affiliated with or endorsed by Bohemia Interactive or the Antistasi / Antistasi Ultimate teams. Arma 3 is a trademark of Bohemia Interactive a.s.",
+  "ru": "Фанатский проект. Не связан с Bohemia Interactive и командами Antistasi / Antistasi Ultimate и не одобрен ими. Arma 3 — товарный знак Bohemia Interactive a.s."
+ },
+ "2d2d3a213056": {
+  "en": "Based on Antistasi Ultimate by the Antistasi Ultimate Team &amp; the Official Antistasi Community · PvP &amp; PvE by bdhaas · <span data-year>2026</span>",
+  "ru": "Основано на Antistasi Ultimate от Antistasi Ultimate Team и Official Antistasi Community · PvP &amp; PvE от bdhaas · <span data-year>2026</span>"
+ },
+ "004b85352d97": {
+  "en": "404 – Lost in no man's land · Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
+ "4a31bf617f99": {
+  "en": "Kicker",
+  "ru": "Подзаголовок"
+ },
+ "015b7398b08b": {
+  "en": "Page title",
+  "ru": "Заголовок страницы"
+ },
+ "330adf0934ee": {
+  "en": "Intro sentence.",
+  "ru": "Вступление."
+ },
+ "f2c6b564bd81": {
+  "en": "Section",
+  "ru": "Раздел"
+ },
+ "e159d05a124c": {
+  "en": "Subtitle",
+  "ru": "Подзаголовок"
+ },
+ "1d2a39cecdf9": {
+  "en": "Content.",
+  "ru": "Содержание."
+ },
+ "d28ef1733468": {
+  "en": "PAGE TITLE – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
+ "83158a0587c4": {
+  "en": "Join the rebels",
+  "ru": "Вступайте к повстанцам"
+ },
+ "362ae0f5e513": {
+  "en": "Everything happens on the Discord: event sign-ups, the modlist, team channels, bug reports and the next operation. Here is what you will find there, the rules we play by, and the people who made this possible.",
+  "ru": "Всё происходит в Discord: запись на ивенты, модлист, каналы команд, баг-репорты и следующая операция. Здесь – что вас там ждёт, по каким правилам мы играем и кто сделал всё это возможным."
+ },
+ "1aac63691c18": {
+  "en": "The Discord",
+  "ru": "Discord"
+ },
+ "212dd79113f4": {
+  "en": "Antistasi PvPvE – the home base of the community",
+  "ru": "Antistasi PvPvE – главная база сообщества"
+ },
+ "7e2f7718f829": {
+  "en": "Chernarus is burning. Two rebel factions fight the occupiers <b>and each other</b> for villages, factories and airfields – and we are recruiting.",
+  "ru": "Чернарусь в огне. Две повстанческие фракции сражаются с оккупантами <b>и друг с другом</b> за деревни, заводы и аэродромы – и мы набираем бойцов."
+ },
+ "89375a48701f": {
+  "en": "Join the server, read <b>#rules</b> and click <b>✅ Accept</b> to unlock the rest of the channels. New rebels are always welcome.",
+  "ru": "Заходите на сервер, прочитайте <b>#rules</b> и нажмите <b>✅ Accept</b> – откроются остальные каналы. Новым повстанцам всегда рады."
+ },
+ "455bd62c2bd5": {
+  "en": "Event sign-ups – click <b>Interested</b> on the Discord event and you are on the list",
+  "ru": "Запись на ивенты – нажмите <b>Interested</b> в событии Discord, и вы в списке"
+ },
+ "1551bc81c25d": {
+  "en": "The launcher preset in <b>#modlist</b> and the TeamSpeak guide in <b>#teamspeak</b>",
+  "ru": "Пресет лаунчера в <b>#modlist</b> и инструкция по TeamSpeak в <b>#teamspeak</b>"
+ },
+ "43d37810e313": {
+  "en": "Server address and password – only in <b>#join-server</b>, never on this site",
+  "ru": "Адрес и пароль сервера – только в <b>#join-server</b>, никогда на этом сайте"
+ },
+ "80cf92c87dcd": {
+  "en": "Mod updates, announcements, clips and after-action talk",
+  "ru": "Обновления мода, объявления, клипы и разборы после боя"
+ },
+ "155acd7cc42a": {
+  "en": "Join on Discord",
+  "ru": "Вступить в Discord"
+ },
+ "22f06b3ba90f": {
+  "en": "How to join a game",
+  "ru": "Как попасть в игру"
+ },
+ "420731c937be": {
+  "en": "Find your way around",
+  "ru": "Что где находится"
+ },
+ "391850afcaa0": {
+  "en": "Channel categories on the Discord",
+  "ru": "Категории каналов в Discord"
+ },
+ "ca4f9dcf204e": {
+  "en": "Welcome",
+  "ru": "Welcome"
+ },
+ "1e4e0cb8f4f0": {
+  "en": "Start here. Read the rules and click ✅ Accept to unlock the server.",
+  "ru": "Начните отсюда. Прочитайте правила и нажмите ✅ Accept, чтобы открыть сервер."
+ },
+ "0eb5ed506e49": {
+  "en": "Information",
+  "ru": "Information"
+ },
+ "aa492ac219ac": {
+  "en": "News, the modlist, the TeamSpeak guide and the server details (hidden behind spoilers).",
+  "ru": "Новости, модлист, инструкция по TeamSpeak и данные сервера (скрыты под спойлером)."
+ },
+ "ebbe9ea02db7": {
+  "en": "The Camp",
+  "ru": "The Camp"
+ },
+ "48460e0ddf9f": {
+  "en": "Hang out, find a squad and share your clips and screenshots.",
+  "ru": "Общение, поиск отряда, ваши клипы и скриншоты."
+ },
+ "a1fdaa6b2a84": {
+  "en": "Operations",
+  "ru": "Operations"
+ },
+ "4fa0427c49bd": {
+  "en": "Planned operations, stories from the battlefield and the best moments.",
+  "ru": "Запланированные операции, истории с поля боя и лучшие моменты."
+ },
+ "cc9034c6d26e": {
+  "en": "Mod support",
+  "ru": "Поддержка мода"
+ },
+ "0e4c19773fc9": {
+  "en": "Report bugs (what, where, plus a screenshot or RPT log), share ideas, suggest Workshop mods, or get help joining – also in the Support Comms voice channel.",
+  "ru": "Сообщайте о багах (что, где, плюс скриншот или RPT-лог), делитесь идеями, предлагайте моды из Workshop или просите помощи с подключением – также в голосовом канале Support Comms."
+ },
+ "e8f56c3f5d0f": {
+  "en": "Comms &amp; team HQs",
+  "ru": "Голос и штабы команд"
+ },
+ "5eb404657736": {
+  "en": "Open voice channels, plus a private <span class=\"accent\">Rebels 1 HQ</span> and <span class=\"accent\">Rebels 2 HQ</span> with text, Comms and Squad Alpha/Bravo/Charlie – visible only to that team.",
+  "ru": "Открытые голосовые каналы, а также закрытые <span class=\"accent\">Rebels 1 HQ</span> и <span class=\"accent\">Rebels 2 HQ</span> с текстом, Comms и Squad Alpha/Bravo/Charlie – видны только своей команде."
+ },
+ "47dcc27d6e87": {
+  "en": "Roles",
+  "ru": "Роли"
+ },
+ "2323b5be164b": {
+  "en": "Who is who – and the pings you can switch on",
+  "ru": "Кто есть кто – и какие уведомления можно включить"
+ },
+ "654b8934c9b4": {
+  "en": "Server roles",
+  "ru": "Роли сервера"
+ },
+ "abc5cd4d38b9": {
+  "en": "<b>Commander</b> is the server owner, <b>Staff</b> keep order, <b>Zeus</b> is the game master during events.",
+  "ru": "<b>Commander</b> – владелец сервера, <b>Staff</b> следят за порядком, <b>Zeus</b> – гейм-мастер на ивентах."
+ },
+ "e3d84510763c": {
+  "en": "<b>Rebels 1</b> (green) and <b>Rebels 2</b> (red) are your team roles, each with its own commander.",
+  "ru": "<b>Rebels 1</b> (зелёные) и <b>Rebels 2</b> (красные) – роли команд, у каждой свой командир."
+ },
+ "72f43ea4266f": {
+  "en": "Opt-in pings &amp; team roles",
+  "ru": "Уведомления и роли команд"
+ },
+ "969566d9e1f8": {
+  "en": "In <b>#pick-roles</b> you choose which pings you want:",
+  "ru": "В <b>#pick-roles</b> выберите, какие уведомления вам нужны:"
+ },
+ "ce292bc6304b": {
+  "en": "<b>📢 Mod Updates</b> – a new Workshop version is out",
+  "ru": "<b>📢 Mod Updates</b> – вышла новая версия в Workshop"
+ },
+ "a3c9d2507026": {
+  "en": "<b>🎮 Game Night</b> – an operation is planned",
+  "ru": "<b>🎮 Game Night</b> – запланирована операция"
+ },
+ "fadf1f1f5d86": {
+  "en": "Link your Discord to your Arma name in <b>#link-account</b> with <code>!link &lt;in-game name&gt;</code>. When you take a slot in game, the bot <b>Petros | Antistasi HQ</b> gives you your team role, colour and access to your team's secret HQ channel – automatically.",
+  "ru": "Привяжите Discord к имени в Arma в <b>#link-account</b> командой <code>!link &lt;имя в игре&gt;</code>. Когда вы займёте слот в игре, бот <b>Petros | Antistasi HQ</b> автоматически выдаст роль команды, цвет и доступ к секретному каналу штаба вашей команды."
+ },
+ "3c7a392b7620": {
+  "en": "Server rules",
+  "ru": "Правила сервера"
+ },
+ "b164c88712a5": {
+  "en": "Summary of #rules – the full text is on the Discord",
+  "ru": "Кратко из #rules – полный текст в Discord"
+ },
+ "123b432ae2b4": {
+  "en": "Respect",
+  "ru": "Уважение"
+ },
+ "785e4581cae6": {
+  "en": "No racism, discrimination, threats or harassment. Rivalry stays in the game.",
+  "ru": "Никакого расизма, дискриминации, угроз и травли. Соперничество остаётся в игре."
+ },
+ "f983400a01d4": {
+  "en": "No cheats or exploits",
+  "ru": "Без читов и эксплойтов"
+ },
+ "122269cef81a": {
+  "en": "Hacks, scripts and bug abuse are forbidden. Found a bug? Report it in #bug-reports.",
+  "ru": "Читы, скрипты и использование багов запрещены. Нашли баг? Сообщите в #bug-reports."
+ },
+ "656582a1088a": {
+  "en": "No spawn camping",
+  "ru": "Без спаункемпинга"
+ },
+ "29679f6a4ad9": {
+  "en": "Don't attack the other faction's HQ or respawn within 5 minutes after they respawn.",
+  "ru": "Не атакуйте штаб или респаун другой фракции в течение 5 минут после их возрождения."
+ },
+ "d7d17f81f956": {
+  "en": "No ghosting",
+  "ru": "Без гостинга"
+ },
+ "388ca04172bd": {
+  "en": "Don't pass info about the other faction via Discord, streams or any other channel.",
+  "ru": "Не передавайте информацию о другой фракции через Discord, стримы или любые другие каналы."
+ },
+ "1a5c605e58f0": {
+  "en": "No teamkilling or griefing",
+  "ru": "Без тимкилла и гриферства"
+ },
+ "6f437adb2705": {
+  "en": "Shooting your own faction, blowing up vehicles or emptying the arsenal = ban.",
+  "ru": "Стрельба по своей фракции, подрыв техники или опустошение арсенала = бан."
+ },
+ "8e3d21f3555e": {
+  "en": "Your faction is your faction",
+  "ru": "Ваша фракция – ваша фракция"
+ },
+ "0e44e2986800": {
+  "en": "Switch only with staff permission, at most once per campaign.",
+  "ru": "Смена – только с разрешения стаффа и не чаще одного раза за кампанию."
+ },
+ "9eadde168192": {
+  "en": "Comms",
+  "ru": "Связь"
+ },
+ "fd341e87969b": {
+  "en": "Use the right voice channel. No soundboards, shouting or music over the radio.",
+  "ru": "Используйте нужный голосовой канал. Никаких саундбордов, крика и музыки по радио."
+ },
+ "4d87a05843fc": {
+  "en": "No spam, ads or NSFW",
+  "ru": "Без спама, рекламы и NSFW"
+ },
+ "f4f1faec9004": {
+  "en": "Also not in DMs to members.",
+  "ru": "В том числе в личных сообщениях участникам."
+ },
+ "938ff942ee1e": {
+  "en": "Staff and Zeus have the final say",
+  "ru": "Последнее слово за стаффом и Zeus"
+ },
+ "c3711ba0cafe": {
+  "en": "Disagree? Say so calmly in a DM to Staff.",
+  "ru": "Не согласны? Спокойно напишите стаффу в личные сообщения."
+ },
+ "9b44767416c9": {
+  "en": "<b>Penalties:</b> warning → kick → temporary ban → permanent ban.",
+  "ru": "<b>Наказания:</b> предупреждение → кик → временный бан → постоянный бан."
+ },
+ "4284d1d7a592": {
+  "en": "Your feedback",
+  "ru": "Ваш отзыв"
+ },
+ "b764c6dbfd60": {
+  "en": "Help shape the next event and the campaign",
+  "ru": "Помогите сделать следующий ивент и кампанию"
+ },
+ "2a8766dc0988": {
+  "en": "Played the test event? Fill in the survey",
+  "ru": "Играли в тестовом ивенте? Пройдите опрос"
+ },
+ "a5f01ee95dfe": {
+  "en": "12 December, Rebels 1 vs Rebels 2. English or Russian. Tell us what worked, what was fun and what got in the way.",
+  "ru": "12 декабря, Rebels 1 против Rebels 2. На английском или русском. Расскажите, что сработало, что было весело и что мешало."
+ },
+ "4c5210c137ec": {
+  "en": "Take the survey",
+  "ru": "Пройти опрос"
+ },
+ "8b19afd09c92": {
+  "en": "Found a bug?",
+  "ru": "Нашли баг?"
+ },
+ "840fee7923fe": {
+  "en": "Post it in <b>#bug-reports</b>: what happened, where, and a screenshot or your RPT log if you have one. The mod is still in its test stage – every report helps.",
+  "ru": "Пишите в <b>#bug-reports</b>: что случилось, где, и скриншот или RPT-лог, если есть. Мод ещё на стадии тестов – каждый отчёт помогает."
+ },
+ "46dbfcea022e": {
+  "en": "Got an idea or a mod tip?",
+  "ru": "Есть идея или мод на примете?"
+ },
+ "72e2e4059713": {
+  "en": "Share ideas in <b>#ideas</b>. Want a Workshop mod added? Suggest it in <b>#mod-recommendations</b> with the link, why you want it and its size.",
+  "ru": "Делитесь идеями в <b>#ideas</b>. Хотите добавить мод из Workshop? Предложите его в <b>#mod-recommendations</b>: ссылка, зачем он нужен и его размер."
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "ru": "Вопросы и ответы"
+ },
+ "34bb96a401a0": {
+  "en": "The short answers",
+  "ru": "Коротко о главном"
+ },
+ "db223caa1338": {
+  "en": "What is Antistasi Ultimate – PvP &amp; PvE?",
+  "ru": "Что такое Antistasi Ultimate – PvP &amp; PvE?"
+ },
+ "712e8e877876": {
+  "en": "An Arma 3 mod by bdhaas, based on Antistasi Ultimate. It puts a second player rebel faction on the same map: green Rebels 1 and red Rebels 2 each have their own HQ and Petros, money, manpower, arsenal, garage, commander and victory – and both fight the AI Occupants <i>and</i> each other. <a class=\"link-arrow\" href=\"gameplay.html\">How it plays</a>",
+  "ru": "Мод для Arma 3 от bdhaas на основе Antistasi Ultimate. Он добавляет на ту же карту вторую фракцию повстанцев-игроков: у зелёных Rebels 1 и красных Rebels 2 свой штаб и Петрос, деньги, живая сила, арсенал, гараж, командир и своя победа – и обе воюют с ИИ-оккупантами <i>и</i> друг с другом. <a class=\"link-arrow\" href=\"gameplay.html\">Как это играется</a>"
+ },
+ "48d61bdd8b4d": {
+  "en": "Is it free?",
+  "ru": "Это бесплатно?"
+ },
+ "27fd90c8f60a": {
+  "en": "The mod is on the Steam Workshop – subscribing is free. You need your own copy of <b>Arma 3</b> on PC.",
+  "ru": "Мод лежит в Steam Workshop – подписка бесплатная. Нужна своя копия <b>Arma 3</b> на ПК."
+ },
+ "a0a20f4f6edf": {
+  "en": "Do I need DLC?",
+  "ru": "Нужны ли DLC?"
+ },
+ "68eb59b57576": {
+  "en": "No DLC is listed as required. The map is <b>Chernarus 2020</b> from the free CUP Terrains mods. For events you also load the community modlist from <b>#modlist</b> (49 Workshop mods for the 12 December test event).",
+  "ru": "DLC в требованиях не указаны. Карта – <b>Chernarus 2020</b> из бесплатных модов CUP Terrains. Для ивентов вы также загружаете модлист сообщества из <b>#modlist</b> (49 модов из Workshop на тестовом ивенте 12 декабря)."
+ },
+ "b74126ed92b3": {
+  "en": "How big are the teams?",
+  "ru": "Насколько большие команды?"
+ },
+ "fd505cb41b34": {
+  "en": "At the 12 December test event it was <b>max 12 per side</b>, each team with its own commander. Keep it balanced: check the team list before you pick a slot.",
+  "ru": "На тестовом ивенте 12 декабря – <b>максимум 12 на сторону</b>, у каждой команды свой командир. Держите баланс: смотрите список команд, прежде чем занять слот."
+ },
+ "48673bdba126": {
+  "en": "Which side am I – and can I switch?",
+  "ru": "За какую я сторону – и можно ли сменить?"
+ },
+ "d4e90532a998": {
+  "en": "Green (Independent) slot = <b>Rebels 1</b>, red (OPFOR) slot = <b>Rebels 2</b>. Your faction locks the first time you join; switching only with staff permission, at most once per campaign.",
+  "ru": "Зелёный слот (Independent) = <b>Rebels 1</b>, красный слот (OPFOR) = <b>Rebels 2</b>. Фракция закрепляется при первом входе; сменить можно только с разрешения стаффа и не чаще одного раза за кампанию."
+ },
+ "5535897ee661": {
+  "en": "Is a campaign planned?",
+  "ru": "Планируется ли кампания?"
+ },
+ "d37a2ad8cbfb": {
+  "en": "Yes, that's the goal. After the test event the announcement was: \"We'll definitely do another event, and then see if we can turn it into a real campaign!\" The plan: the next event on 16 January 2027 (not confirmed yet), then the full release and the start of the campaign in February 2027. Grab the 🎮 Game Night role in #pick-roles to get pinged. <a class=\"link-arrow\" href=\"roadmap.html\">Roadmap</a>",
+  "ru": "Да, это цель. После тестового ивента объявили: «Мы обязательно проведём ещё один ивент, а потом посмотрим, сможем ли превратить его в настоящую кампанию!» План: следующий ивент 16 января 2027 (ещё не подтверждено), затем полный релиз и старт кампании в феврале 2027. Возьмите роль 🎮 Game Night в #pick-roles, чтобы получить уведомление. <a class=\"link-arrow\" href=\"roadmap.html\">Roadmap</a>"
+ },
+ "6574513bc4bb": {
+  "en": "Are Russian speakers welcome?",
+  "ru": "Рады ли русскоязычным игрокам?"
+ },
+ "9b8ec5b4f27c": {
+  "en": "Absolutely. A large part of the community plays from UTC+3 time zones, which is why the test event ran at 20:00 Moscow time. This site and the feedback survey are fully available in Russian.",
+  "ru": "Конечно! Большая часть сообщества играет из часового пояса UTC+3 – поэтому тестовый ивент начался в 20:00 по Москве. Этот сайт и опрос полностью доступны на русском."
+ },
+ "525b739640f9": {
+  "en": "Is the mod finished?",
+  "ru": "Мод уже готов?"
+ },
+ "f99edf44320b": {
+  "en": "No – it is in the test stage. Bugs are expected; please report them in #bug-reports.",
+  "ru": "Нет – он на стадии тестов. Баги ожидаемы; пожалуйста, сообщайте о них в #bug-reports."
+ },
+ "b879c15d4dd8": {
+  "en": "Can I load it together with normal Antistasi Ultimate?",
+  "ru": "Можно ли запускать вместе с обычным Antistasi Ultimate?"
+ },
+ "ae91de4a3cf9": {
+  "en": "No. Turn the original Antistasi Ultimate mod off – they share the same files and conflict. The mod warns you if both are loaded.",
+  "ru": "Нет. Отключите оригинальный мод Antistasi Ultimate – у них общие файлы, и они конфликтуют. Мод предупредит вас, если загружены оба."
+ },
+ "33b0f463114b": {
+  "en": "Can I record and stream?",
+  "ru": "Можно ли записывать и стримить?"
+ },
+ "e60d7102d790": {
+  "en": "Yes, recording and sharing videos is welcome – post your clips in #screenshots-and-clips. Two things: no ghosting (don't give away the other faction's info, rule 4) and don't re-upload the mod files.",
+  "ru": "Да, запись и публикация видео приветствуются – выкладывайте клипы в #screenshots-and-clips. Два условия: без гостинга (не выдавайте информацию о другой фракции, правило 4) и не перезаливайте файлы мода."
+ },
+ "89043ea0fcaa": {
+  "en": "I can't get in – where do I get help?",
+  "ru": "Не получается зайти – где помогут?"
+ },
+ "a2a99854023a": {
+  "en": "Ask in <b>#help-joining</b> or hop into the <b>Support Comms</b> voice channel on the Discord. The step-by-step guide is on the <a href=\"join.html\">Join</a> page.",
+  "ru": "Спросите в <b>#help-joining</b> или зайдите в голосовой канал <b>Support Comms</b> в Discord. Пошаговая инструкция – на странице <a href=\"join.html\">Как играть</a>."
+ },
+ "6cc3364a242c": {
+  "en": "Open source",
+  "ru": "Открытый код"
+ },
+ "f513155135c5": {
+  "en": "This site lives on GitHub",
+  "ru": "Этот сайт живёт на GitHub"
+ },
+ "f489cb993701": {
+  "en": "The source of this website is public on GitHub – plain HTML, CSS and JavaScript, in English and Russian.",
+  "ru": "Исходный код этого сайта открыт на GitHub – чистые HTML, CSS и JavaScript, на английском и русском."
+ },
+ "f4b46b10802f": {
+  "en": "Spotted a mistake or a clumsy translation? Open an issue or a pull request on GitHub, or tell us on the Discord. Bug reports for the <b>mod itself</b> go to #bug-reports on Discord.",
+  "ru": "Заметили ошибку или неудачный перевод? Создайте issue или pull request на GitHub или напишите нам в Discord. Баги <b>самого мода</b> – в #bug-reports в Discord."
+ },
+ "e9dbf1fa2194": {
+  "en": "Suggest an improvement",
+  "ru": "Предложить улучшение"
+ },
+ "bfac50d6424b": {
+  "en": "Credits",
+  "ru": "Благодарности"
+ },
+ "e76359a8d824": {
+  "en": "Standing on the shoulders of giants",
+  "ru": "Мы стоим на плечах гигантов"
+ },
+ "18821e7f0af5": {
+  "en": "The base mod, by the <b>Antistasi Ultimate Team</b> and the <b>Official Antistasi Community</b>. Without their guerrilla campaign none of this exists.",
+  "ru": "Базовый мод от <b>Antistasi Ultimate Team</b> и <b>Official Antistasi Community</b>. Без их партизанской кампании ничего этого не было бы."
+ },
+ "91e663c5fe1c": {
+  "en": "The PvP &amp; PvE edition – second rebel faction, global events, spy, insurance, radio truck and more – is made by <b>bdhaas</b>.",
+  "ru": "Издание PvP &amp; PvE – вторая фракция повстанцев, глобальные события, шпион, страховка, радиогрузовик и многое другое – создано <b>bdhaas</b>."
+ },
+ "6a98af530211": {
+  "en": "And also",
+  "ru": "А также"
+ },
+ "8dfae7af415f": {
+  "en": "<b>HR Garage</b> by Håkon. And every player who joined the test event, hunted bugs and sent feedback.",
+  "ru": "<b>HR Garage</b> от Håkon. И каждому игроку, кто пришёл на тестовый ивент, искал баги и присылал отзывы."
+ },
+ "11b39e0122b7": {
+  "en": "The event modlist",
+  "ru": "Модлист ивента"
+ },
+ "e376cc3844d5": {
+  "en": "The 12 December test event ran on these community Workshop mods – thanks to all their authors. Plus bdhaas's own BDH Tank Mod and Arma 3 Performance Overhaul. <a class=\"link-arrow\" href=\"join.html#modlist\">Full modlist &amp; setup</a>",
+  "ru": "Тестовый ивент 12 декабря работал на этих модах сообщества из Workshop – спасибо всем их авторам. Плюс собственные моды bdhaas: BDH Tank Mod и Arma 3 Performance Overhaul. <a class=\"link-arrow\" href=\"join.html#modlist\">Полный модлист и установка</a>"
+ },
+ "756c0401cba4": {
+  "en": "<b>Fan-made.</b> Not affiliated with or endorsed by Bohemia Interactive or the Antistasi / Antistasi Ultimate teams. Arma 3 is a trademark of Bohemia Interactive a.s.",
+  "ru": "<b>Фанатский проект.</b> Не связан с Bohemia Interactive и командами Antistasi / Antistasi Ultimate и не одобрен ими. Arma 3 — товарный знак Bohemia Interactive a.s."
+ },
+ "8189e72daf7d": {
+  "en": "Next event: 16 Jan 2027 (not confirmed)",
+  "ru": "Следующий ивент: 16 янв 2027 (не подтверждено)"
+ },
+ "e26cad9ce2bd": {
+  "en": "Pick a side. Join the war.",
+  "ru": "Выберите сторону. Вступайте в войну."
+ },
+ "16ed2cfebf7a": {
+  "en": "Watch #announcements and grab the 🎮 Game Night role – you'll be pinged the moment the next operation is announced.",
+  "ru": "Следите за #announcements и возьмите роль 🎮 Game Night – вы получите уведомление, как только объявят следующую операцию."
+ },
+ "8eaf696dec01": {
+  "en": "Rebel squad gathered at their flagpole HQ",
+  "ru": ""
+ },
+ "03320a8577e4": {
+  "en": "Community – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
+ "1dfff2a71e52": {
+  "en": "Community nights where Rebels 1 and Rebels 2 go to war on Chernarus 2020. Here is how the first one went, how events work and where the project stands.",
+  "ru": "Вечера сообщества, когда Rebels 1 и Rebels 2 воюют на Chernarus 2020. Здесь – как прошёл первый ивент, как устроены ивенты и на каком этапе проект."
+ },
+ "c181857348c9": {
+  "en": "Test event done · 12 Dec 2026",
+  "ru": "Тестовый ивент прошёл · 12 дек 2026"
+ },
+ "f43c9a185302": {
+  "en": "Event recap",
+  "ru": "Итоги ивента"
+ },
+ "8554766348d6": {
+  "en": "Next event",
+  "ru": "Следующий ивент"
+ },
+ "6c564714e328": {
+  "en": "How events work",
+  "ru": "Как устроены ивенты"
+ },
+ "35d019b48da6": {
+  "en": "Test event – Saturday 12 December 2026",
+  "ru": "Тестовый ивент – суббота, 12 декабря 2026"
+ },
+ "a6073885fbf9": {
+  "en": "Rebels 1 vs Rebels 2 · Chernarus 2020 · after-action report",
+  "ru": "Rebels 1 против Rebels 2 · Chernarus 2020 · итоги"
+ },
+ "8f97f2cb6273": {
+  "en": "Session, ~19:00–23:00 CET",
+  "ru": "Сессия, ~19:00–23:00 CET"
+ },
+ "28173b1a3b25": {
+  "en": "Max players per side",
+  "ru": "Максимум игроков на сторону"
+ },
+ "1cf9b42718f2": {
+  "en": "Players on the server at peak",
+  "ru": "Игроков на сервере на пике"
+ },
+ "afced7549ab3": {
+  "en": "Server FPS most of the time",
+  "ru": "FPS сервера большую часть времени"
+ },
+ "ac05511d08eb": {
+  "en": "The first time two community teams fought each other – and the AI Occupants – in a full PvP &amp; PvE session.",
+  "ru": "Впервые две команды сообщества сражались друг с другом – и с ИИ-оккупантами – в полноценной сессии PvP &amp; PvE."
+ },
+ "01fed7224e3c": {
+  "en": "A match against a Dutch group had been planned, but they cancelled the day before (they want a match on a later date, then 12 vs 12). So the community split itself into two teams: green <b>Rebels 1</b> against red <b>Rebels 2</b>. About 24 players were on the team lists, with a maximum of 12 per side.",
+  "ru": "Планировался матч против одной голландской группы, но за день до ивента они отменили участие (хотят сыграть позже, тогда 12 на 12). Поэтому сообщество само разделилось на две команды: зелёные <b>Rebels 1</b> против красных <b>Rebels 2</b>. В списках команд было около 24 игроков, максимум 12 на сторону."
+ },
+ "f612f7bf3d45": {
+  "en": "The server opened at 18:00 CET (17:00 UTC, 20:00 Moscow / Istanbul), the game started around 19:00 CET and the thank-you message went out around 23:00 CET.",
+  "ru": "Сервер открылся в 18:00 CET (17:00 UTC, 20:00 по Москве / Стамбулу), игра началась около 19:00 CET, а благодарственное сообщение вышло около 23:00 CET."
+ },
+ "0c00e9493fe7": {
+  "en": "Occupants · AI",
+  "ru": "Оккупанты · ИИ"
+ },
+ "165e234f49d5": {
+  "en": "The format",
+  "ru": "Формат"
+ },
+ "9ecad1f3aad6": {
+  "en": "Two teams, two commanders",
+  "ru": "Две команды, два командира"
+ },
+ "d0f07e57cb3a": {
+  "en": "Up to 12 players per side, each team with its own commander. After the start each commander picked an HQ location on their own half of the map. Each team had its own private HQ channel on Discord with squad voice channels (Alpha, Bravo, Charlie).",
+  "ru": "До 12 игроков на сторону, у каждой команды свой командир. После старта каждый командир выбрал место для штаба на своей половине карты. У каждой команды был свой закрытый канал штаба в Discord с голосовыми каналами отрядов (Alpha, Bravo, Charlie)."
+ },
+ "244208599ca1": {
+  "en": "A strong start",
+  "ru": "Сильный старт"
+ },
+ "16f5478c22b4": {
+  "en": "Each team started with 50,000 money and owned everything on its half of the map – towns, factories, resources, an airfield and bases – with exactly the same number of each per team. Only the middle band stayed with the Occupants. Start garage with helicopters and an armour pack, 5 upgrade modules at HQ.",
+  "ru": "Каждая команда начинала с 50 000 денег и владела всем на своей половине карты – городами, заводами, ресурсами, аэродромом и базами, причём у обеих команд их было поровну. Только средняя полоса осталась за оккупантами. Стартовый гараж с вертолётами и бронетехникой, 5 модулей улучшения у штаба."
+ },
+ "a1ba6b90369e": {
+  "en": "Protect Petros",
+  "ru": "Защитите Петроса"
+ },
+ "48508086e90d": {
+  "en": "Each Petros had 3 lives – his third death meant game over for that team. Only bullets could hurt him: no rams, rockets, explosives, artillery, fire or falls. Commanders could hide him further away from the flag.",
+  "ru": "У каждого Петроса было 3 жизни – третья смерть означала поражение команды. Ранить его могли только пули: никаких таранов, ракет, взрывчатки, артиллерии, огня или падений. Командиры могли спрятать его подальше от флага."
+ },
+ "c8ad75640480": {
+  "en": "Armour on both sides",
+  "ru": "Броня у обеих сторон"
+ },
+ "554df8454ba1": {
+  "en": "Per team: 2 light tanks (Sprut-SD), 2 tank destroyers (BRDM-2 ATGM), 2 AA vehicles (ZSU-23-4 Shilka) and 2 main battle tanks (T-72B3 / T-80BV). Air defence was limited: 20 Igla launchers and 40 missiles per team that never unlock.",
+  "ru": "На команду: 2 лёгких танка (Спрут-СД), 2 ПТРК (БРДМ-2), 2 ЗСУ-23-4 «Шилка» и 2 основных танка (Т-72Б3 / Т-80БВ). ПВО была ограничена: 20 ПЗРК «Игла» и 40 ракет на команду, которые никогда не открываются полностью."
+ },
+ "74ee3b44277f": {
+  "en": "Global events",
+  "ru": "Глобальные события"
+ },
+ "67495e7a9530": {
+  "en": "Smuggler deals popped up in no man's land during the game. Both teams got a warning before each one – also in chat – and raced for the loot and the upgrade module.",
+  "ru": "Во время игры на нейтральной полосе появлялись сделки контрабандистов. Обе команды получали предупреждение перед каждой – в том числе в чате – и мчались за добычей и модулем улучшения."
+ },
+ "d6817d52a30c": {
+  "en": "How global events work",
+  "ru": "Как работают глобальные события"
+ },
+ "6a37f1e3496c": {
+  "en": "Game master on Zeus",
+  "ru": "Гейм-мастер в Zeus"
+ },
+ "d30ffc024a7c": {
+  "en": "The developer did not play a side. He ran the event as game master (Zeus), helping both teams. Before the event, 5 big bug hunts plus a final one on the test setup found and fixed 34 bugs.",
+  "ru": "Разработчик не играл ни за одну из сторон. Он вёл ивент как гейм-мастер (Zeus) и помогал обеим командам. До ивента 5 больших охот на баги и финальная проверка на тестовой сборке нашли и исправили 34 бага."
+ },
+ "d1143d35eaf6": {
+  "en": "Special test build “AtiPVPVETEST” · mission “Antistasi Ultimate: PVP &amp; PVE TEST EVENT – Chernarus 2020” · factions: FIA-style rebels vs RHS AFRF-style occupiers.",
+  "ru": "Специальная тестовая сборка «AtiPVPVETEST» · миссия «Antistasi Ultimate: PVP &amp; PVE TEST EVENT – Chernarus 2020» · фракции: повстанцы в стиле FIA против оккупантов в стиле RHS AFRF."
+ },
+ "1f9c9c4e9b69": {
+  "en": "Highlights",
+  "ru": "Яркие моменты"
+ },
+ "70bb558acdd8": {
+  "en": "Both sides played a full evening of war.",
+  "ru": "Обе стороны провели целый вечер войны."
+ },
+ "4f70c21a7624": {
+  "en": "First PvP contacts between the two rebel teams.",
+  "ru": "Первые PvP-стычки между двумя командами повстанцев."
+ },
+ "d35cf9a2fc4a": {
+  "en": "One side's base was found by the other – and hit with air strikes.",
+  "ru": "Одна сторона нашла базу другой – и нанесла по ней удары с воздуха."
+ },
+ "500dcef0913a": {
+  "en": "Fights over an airfield, armour and helicopters – including a “Kamov hunt”.",
+  "ru": "Бои за аэродром, бронетехника и вертолёты – включая «охоту на Камов»."
+ },
+ "c9159b69189e": {
+  "en": "Players shared clips and full-length POV recordings in #screenshots-and-clips.",
+  "ru": "Игроки делились клипами и полными записями от первого лица в #screenshots-and-clips."
+ },
+ "87070b2a3628": {
+  "en": "“Surprisingly good, had some decent fun.”",
+  "ru": "«Неожиданно хорошо, было довольно весело.»"
+ },
+ "98a93606a574": {
+  "en": "a player, in public chat",
+  "ru": "игрок, в общем чате"
+ },
+ "376dbe6d1a93": {
+  "en": "Watch “First PvP kill” on Medal",
+  "ru": "Смотреть «First PvP kill» на Medal"
+ },
+ "805742e3a225": {
+  "en": "What we learned",
+  "ru": "Что мы поняли"
+ },
+ "67a158606dc9": {
+  "en": "The two-team format worked: it was chaotic and fun, and players said they had a good time.",
+  "ru": "Формат с двумя командами сработал: было хаотично и весело, игроки остались довольны."
+ },
+ "fd06a82e4786": {
+  "en": "The server held around 90 FPS most of the time with about 19 players at peak.",
+  "ru": "Сервер держал около 90 FPS большую часть времени при ~19 игроках на пике."
+ },
+ "a1f0100309fb": {
+  "en": "There were still quite a few bugs – for example, the other team could see a team's loot box. Fixes are in progress.",
+  "ru": "Багов было ещё немало – например, другая команда видела ящик с добычей чужой команды. Исправления уже идут."
+ },
+ "57a709e000ce": {
+  "en": "The developer now has a clear view of what works, what is fun and what gets in the way – the survey collects the rest.",
+  "ru": "Разработчик теперь ясно видит, что работает, что весело, а что мешает, – остальное соберёт опрос."
+ },
+ "c4900f6342a3": {
+  "en": "“I really got a good view on what works, what is fun and what hinders it. I am already working on all the bugs.”",
+  "ru": "«Я хорошо увидел, что работает, что весело, а что мешает. Я уже работаю над всеми багами.»"
+ },
+ "fe070f0460ae": {
+  "en": "bdhaas, mod author",
+  "ru": "bdhaas, автор мода"
+ },
+ "7a1200b157df": {
+  "en": "The run-up: from poll to battle",
+  "ru": "Подготовка: от опроса до боя"
+ },
+ "ce4d03cb3085": {
+  "en": "15 Nov",
+  "ru": "15 ноя"
+ },
+ "320ca3e6b670": {
+  "en": "Still testing small-scale with friends; groups and YouTubers ask to test the mod.",
+  "ru": "Пока тесты в узком кругу с друзьями; группы и ютуберы просят дать протестировать мод."
+ },
+ "cab1e001b63c": {
+  "en": "18 Nov",
+  "ru": "18 ноя"
+ },
+ "3728516bcb8f": {
+  "en": "Poll “Where do you live?” to pick a time that suits everyone.",
+  "ru": "Опрос «Где вы живёте?», чтобы выбрать удобное для всех время."
+ },
+ "82ae91aa444d": {
+  "en": "21 Nov",
+  "ru": "21 ноя"
+ },
+ "1df28fe916da": {
+  "en": "Poll closed (16 votes, most common answer UTC+3). Date set: Saturday 12 December.",
+  "ru": "Опрос закрыт (16 голосов, чаще всего – UTC+3). Дата назначена: суббота, 12 декабря."
+ },
+ "d25695192dd1": {
+  "en": "1 Dec",
+  "ru": "1 дек"
+ },
+ "70a3ba29f314": {
+  "en": "Test-event format announced; polls for a commander and a small pre-test.",
+  "ru": "Объявлен формат тестового ивента; опросы о командире и небольшом предварительном тесте."
+ },
+ "bd70001076fc": {
+  "en": "9–10 Dec",
+  "ru": "9–10 дек"
+ },
+ "b95ed8d75fe6": {
+  "en": "Server opening moved to 18:00 CET. Sign-up opens via the Discord event; spots raised from 12 to 20.",
+  "ru": "Открытие сервера перенесено на 18:00 CET. Запись через событие в Discord; число мест увеличено с 12 до 20."
+ },
+ "9cc8eeae8719": {
+  "en": "11 Dec",
+  "ru": "11 дек"
+ },
+ "a6c79a546372": {
+  "en": "The planned opponent group cancels – the community splits into Rebels 1 vs Rebels 2. Modlist and TeamSpeak guide posted.",
+  "ru": "Запланированный соперник отменяет участие – сообщество делится на Rebels 1 и Rebels 2. Опубликованы модлист и гайд по TeamSpeak."
+ },
+ "83da96bea8f4": {
+  "en": "12 Dec",
+  "ru": "12 дек"
+ },
+ "f297917e47a6": {
+  "en": "Team lists posted in the morning (max 12 per side, no team switching). War in the evening.",
+  "ru": "Утром опубликованы списки команд (максимум 12 на сторону, без смены команды). Вечером – война."
+ },
+ "de30e07800ca": {
+  "en": "Feedback survey · test event 12 Dec 2026",
+  "ru": "Опрос · тестовый ивент 12 дек 2026"
+ },
+ "9e067395d0dd": {
+  "en": "Played on 12 December? Tell us how it went.",
+  "ru": "Играли 12 декабря? Расскажите, как всё прошло."
+ },
+ "a4ca5140cfe9": {
+  "en": "Five minutes, 100% anonymous, in English or Russian. What was fun, what was broken, what should change – your answers shape the next event and the campaign.",
+  "ru": "Пять минут, 100% анонимно, на английском или русском. Что было весело, что сломалось, что изменить – ваши ответы определят следующий ивент и кампанию."
+ },
+ "9f0033472632": {
+  "en": "Planned: Saturday 16 January 2027 – not confirmed yet",
+  "ru": "Планируется: суббота, 16 января 2027 – ещё не подтверждено"
+ },
+ "f734bbf404ef": {
+  "en": "There will definitely be another event – and the goal is to turn it into a real campaign.",
+  "ru": "Следующий ивент точно будет – а цель в том, чтобы превратить его в настоящую кампанию."
+ },
+ "12244df2af35": {
+  "en": "The next event is planned for <b>Saturday 16 January 2027</b>. This date is <b>not confirmed yet</b> – the final date and sign-up are announced on Discord.",
+  "ru": "Следующий ивент запланирован на <b>субботу, 16 января 2027</b>. Дата <b>ещё не подтверждена</b> – окончательная дата и запись будут объявлены в Discord."
+ },
+ "dc21641886fa": {
+  "en": "Bugs from the test event are being fixed now.",
+  "ru": "Баги с тестового ивента уже исправляются."
+ },
+ "c0585d4a907a": {
+  "en": "The Dutch group still wants to fight the community at a later date – then 12 vs 12.",
+  "ru": "Голландская группа всё ещё хочет сразиться с сообществом позже – тогда 12 на 12."
+ },
+ "c3b2fc2c3dc6": {
+  "en": "Other groups and YouTubers have asked to test the mod with their communities.",
+  "ru": "Другие группы и ютуберы просили дать протестировать мод со своими сообществами."
+ },
+ "3effe8a80317": {
+  "en": "Mod ideas? Suggest Workshop mods in #mod-recommendations (link + why + size).",
+  "ru": "Есть идеи? Предлагайте моды из Workshop в #mod-recommendations (ссылка + зачем + размер)."
+ },
+ "b54755d4181a": {
+  "en": "Get notified",
+  "ru": "Получайте уведомления"
+ },
+ "0013f6e429cf": {
+  "en": "Join the Discord",
+  "ru": "Зайдите в Discord"
+ },
+ "d6fb1c7afeef": {
+  "en": "Read #rules and click ✅ Accept to unlock the server.",
+  "ru": "Прочитайте #rules и нажмите ✅ Accept, чтобы открыть сервер."
+ },
+ "bac71836804f": {
+  "en": "Grab the 🎮 Game Night role",
+  "ru": "Возьмите роль 🎮 Game Night"
+ },
+ "ee2a561f0a9c": {
+  "en": "In #pick-roles – you get pinged when an operation is planned. 📢 Mod Updates pings you for new Workshop versions.",
+  "ru": "В #pick-roles – вас пингуют, когда планируется операция. 📢 Mod Updates – уведомления о новых версиях в Workshop."
+ },
+ "0a8f8806b507": {
+  "en": "Watch #announcements",
+  "ru": "Следите за #announcements"
+ },
+ "ccc9e9221054": {
+  "en": "Dates, sign-ups and team lists are posted there.",
+  "ru": "Там публикуются даты, запись и списки команд."
+ },
+ "f435b36fbb14": {
+  "en": "Sign-up · team balance · locks",
+  "ru": "Запись · баланс команд · блокировки"
+ },
+ "dcb518a5e68b": {
+  "en": "Full join guide",
+  "ru": "Полная инструкция"
+ },
+ "0b81497c8589": {
+  "en": "Sign up",
+  "ru": "Запишитесь"
+ },
+ "8dc0d26f1c9c": {
+  "en": "Click <b>Interested</b> on the Discord scheduled event – your name goes on the sign-up list automatically. At the test event it was first come, first served.",
+  "ru": "Нажмите <b>Interested</b> в запланированном событии Discord – ваше имя автоматически попадёт в список. На тестовом ивенте действовал принцип «кто первый, тот и играет»."
+ },
+ "8316a5131c85": {
+  "en": "Get ready early",
+  "ru": "Подготовьтесь заранее"
+ },
+ "f34282414cb0": {
+  "en": "The modlist is a big download: import the preset from #modlist in advance. Set up TeamSpeak 3 with Task Force Radio – details only in Discord #teamspeak.",
+  "ru": "Модлист – большая загрузка: импортируйте пресет из #modlist заранее. Настройте TeamSpeak 3 с Task Force Radio – данные только в Discord, канал #teamspeak."
+ },
+ "c37aca6845d9": {
+  "en": "Modlist",
+  "ru": "Модлист"
+ },
+ "c9fbed5c7405": {
+  "en": "Pick a side – keep it balanced",
+  "ru": "Выберите сторону – держите баланс"
+ },
+ "3bccf5cccbd9": {
+  "en": "Green slot = Rebels 1, red slot = Rebels 2. Check the team list in #announcements first and join the smaller side. Both teams get exactly the same start.",
+  "ru": "Зелёный слот = Rebels 1, красный = Rebels 2. Сначала проверьте список команд в #announcements и идите в ту, где меньше людей. Обе команды получают одинаковый старт."
+ },
+ "90ef69eac222": {
+  "en": "Your side is locked",
+  "ru": "Сторона закрепляется"
+ },
+ "2591c4223966": {
+  "en": "Your faction locks the first time you join. Taking a slot of the other faction sends you back to the lobby. Switching only with staff permission, at most once per campaign.",
+  "ru": "Фракция закрепляется при первом входе. Если занять слот другой фракции, вас вернёт в лобби. Сменить сторону можно только с разрешения staff и не чаще одного раза за кампанию."
+ },
+ "eb645683248b": {
+  "en": "Team roles &amp; secret HQ",
+  "ru": "Роли команд и секретный штаб"
+ },
+ "6da579ab86be": {
+  "en": "Link your Discord to your Arma name in #link-account with <code>!link &lt;in-game name&gt;</code>. When you take a slot, the bot (Petros) gives you your team role and colour – and access to your team's private HQ channels. At the test event, the green slots were reserved for signed-up players.",
+  "ru": "Свяжите Discord с именем в Arma в канале #link-account командой <code>!link &lt;имя в игре&gt;</code>. Когда вы занимаете слот, бот (Петрос) выдаёт роль и цвет вашей команды – и доступ к закрытым каналам штаба. На тестовом ивенте зелёные слоты были зарезервированы для записавшихся игроков."
+ },
+ "142d55e39eae": {
+  "en": "Fair play",
+  "ru": "Честная игра"
+ },
+ "148d6e6a7a70": {
+  "en": "<b>No ghosting</b> – never pass info about the other team via Discord, streams or anything else.",
+  "ru": "<b>Без гостинга</b> – никакой передачи информации о другой команде через Discord, стримы и т.п."
+ },
+ "fbb4ce3a2845": {
+  "en": "<b>No spawn camping</b> – leave the other HQ/respawn alone for 5 minutes after they respawn.",
+  "ru": "<b>Без спавн-кемпинга</b> – не трогайте чужой штаб/респаун 5 минут после их возрождения."
+ },
+ "5de18c257f16": {
+  "en": "<b>Staff and Zeus have the final say</b> – disagree calmly in a DM.",
+  "ru": "<b>Последнее слово за staff и Zeus</b> – спорьте спокойно, в личных сообщениях."
+ },
+ "6920ab2096d1": {
+  "en": "Problems on event day? #help-joining or the Support Comms voice channel.",
+  "ru": "Проблемы в день ивента? #help-joining или голосовой канал Support Comms."
+ },
+ "f110baca937e": {
+  "en": "<b>Where is the project going?</b> The full timeline, the next event and the release plan are on the <a href=\"roadmap.html\">Roadmap</a> page.",
+  "ru": "<b>Куда движется проект?</b> Вся хронология, следующий ивент и план релиза – на странице <a href=\"roadmap.html\">Roadmap</a>."
+ },
+ "e08542f1c839": {
+  "en": "A rebel squad at their flagpole HQ",
+  "ru": ""
+ },
+ "12a9a0291f7d": {
+  "en": "Events – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
+ "78851832d4b2": {
+  "en": "Gameplay &amp; features",
+  "ru": "Геймплей и возможности"
+ },
+ "7fc7f30ee723": {
+  "en": "How the war plays out",
+  "ru": "Как идёт война"
+ },
+ "a14093912dac": {
+  "en": "Two player rebel factions, one AI occupier army, one map. Here is the whole loop – from hiding your HQ to the hourly smuggler deal – and every system built for rebel-vs-rebel.",
+  "ru": "Две фракции повстанцев-игроков, одна ИИ-армия оккупантов, одна карта. Здесь весь игровой цикл – от укрытия штаба до ежечасной сделки контрабандистов – и все системы, созданные для боёв повстанцев против повстанцев."
+ },
+ "00a3b6e3fce3": {
+  "en": "Three armies, one map",
+  "ru": "Три армии, одна карта"
+ },
+ "a2f341e01bba": {
+  "en": "Two rebel factions played by humans – and the AI hunting both",
+  "ru": "Две фракции повстанцев за игроков – и ИИ, охотящийся на обе"
+ },
+ "670064c18206": {
+  "en": "Independent slots · green · south-west",
+  "ru": "Слоты Independent · зелёные · юго-запад"
+ },
+ "db9220f500ab": {
+  "en": "Player faction with its own HQ and Petros, money, manpower (HR), arsenal, garage, commander, missions – and its own victory or defeat. Home is Area 1, the south-west half of the map.",
+  "ru": "Фракция игроков со своим штабом и Петросом, деньгами, живой силой (HR), арсеналом, гаражом, командиром, заданиями – и своей победой или поражением. Дом – Зона 1, юго-западная половина карты."
+ },
+ "871b873bb83a": {
+  "en": "OPFOR slots · red · north-east",
+  "ru": "Слоты OPFOR · красные · северо-восток"
+ },
+ "9f5b9acb8fbc": {
+  "en": "Exactly the same toolkit as Rebels 1 – separate HQ, Petros, economy, arsenal and commander. Home is Area 2, the north-east half of the map.",
+  "ru": "Точно такой же набор, как у Rebels 1 – отдельный штаб, Петрос, экономика, арсенал и командир. Дом – Зона 2, северо-восточная половина карты."
+ },
+ "db18959ef288": {
+  "en": "Occupants",
+  "ru": "Оккупанты"
+ },
+ "4b4282e44a71": {
+  "en": "AI · blue · hunts both",
+  "ru": "ИИ · синие · охотятся на обе"
+ },
+ "a050fccb7d31": {
+  "en": "The AI army with tanks, gunships and artillery. They attack both rebel factions, counterattack lost zones and send quick reaction forces. In PvP mode there are no Invaders and no Rivals.",
+  "ru": "ИИ-армия с танками, вертолётами и артиллерией. Атакует обе фракции повстанцев, контратакует потерянные зоны и высылает силы быстрого реагирования. В режиме PvP нет Invaders и Rivals."
+ },
+ "8a0970057723": {
+  "en": "Chernarus 2020 is cut along the north-west / south-east diagonal.",
+  "ru": "Chernarus 2020 разделена по диагонали северо-запад / юго-восток."
+ },
+ "332bf2890cfb": {
+  "en": "<b>Area 1 (south-west)</b> – home of Rebels 1. <b>Area 2 (north-east)</b> – home of Rebels 2.",
+  "ru": "<b>Зона 1 (юго-запад)</b> – дом Rebels 1. <b>Зона 2 (северо-восток)</b> – дом Rebels 2."
+ },
+ "3eeb7a0aa14a": {
+  "en": "A <b>neutral middle band</b> in between – where the hourly smuggler deals happen.",
+  "ru": "<b>Нейтральная полоса</b> посередине – там проходят ежечасные сделки контрабандистов."
+ },
+ "3a150c9da789": {
+  "en": "Your HQ must stay in your own area – also when you move it.",
+  "ru": "Ваш штаб должен оставаться в своей зоне – и при переносе тоже."
+ },
+ "a8395563ae0a": {
+  "en": "Each faction only sees its own HQ, money, commander and markers.",
+  "ru": "Каждая фракция видит только свой штаб, деньги, командира и метки."
+ },
+ "a440c8981ad7": {
+  "en": "<b>Your faction is locked.</b> The faction you join first is yours. Taking a slot of the other faction later sends you back to the lobby – only an admin can reset it.",
+  "ru": "<b>Фракция закрепляется.</b> Фракция, за которую вы зашли впервые, остаётся вашей. Если позже занять слот другой фракции, вас вернёт в лобби – сбросить это может только админ."
+ },
+ "ade92f1355d0": {
+  "en": "The gameplay loop",
+  "ru": "Игровой цикл"
+ },
+ "9e16144daa05": {
+  "en": "From a flag and an old man to the last faction standing",
+  "ru": "От флага и старика – до последней выстоявшей фракции"
+ },
+ "6bac23c6dfc3": {
+  "en": "Step 1",
+  "ru": "Шаг 1"
+ },
+ "d1394c3443ca": {
+  "en": "Set up your HQ",
+  "ru": "Разверните штаб"
+ },
+ "cf826ed387a6": {
+  "en": "Petros, the arsenal box, the flag, the map and the vehicle box. Petros may stand away from the flag (up to 150 m; 300 m in the test event), so you can hide him.",
+  "ru": "Петрос, ящик арсенала, флаг, карта и ящик техники. Петрос может стоять в стороне от флага (до 150 м; на тестовом ивенте – 300 м), так что его можно спрятать."
+ },
+ "aefbadf9176e": {
+  "en": "Step 2",
+  "ru": "Шаг 2"
+ },
+ "52f34575d961": {
+  "en": "Capture zones",
+  "ru": "Захватывайте зоны"
+ },
+ "1d983c4f9ee1": {
+  "en": "Towns, outposts, resources, factories, seaports, radio towers and airbases – from the Occupants and from the other rebels.",
+  "ru": "Города, аванпосты, ресурсы, заводы, порты, радиовышки и аэродромы – у оккупантов и у других повстанцев."
+ },
+ "27030a62f7c3": {
+  "en": "Step 3",
+  "ru": "Шаг 3"
+ },
+ "795f4124105a": {
+  "en": "Earn money &amp; HR",
+  "ru": "Зарабатывайте деньги и HR"
+ },
+ "2608f7163844": {
+  "en": "Zones pay out every 10 minutes. Spend it on vehicles, AI recruits, building, the spy and insurance.",
+  "ru": "Зоны приносят доход каждые 10 минут. Тратьте его на технику, бойцов ИИ, строительство, шпиона и страховку."
+ },
+ "94a57066758f": {
+  "en": "Step 4",
+  "ru": "Шаг 4"
+ },
+ "ffde0c07c4f0": {
+  "en": "Gear up",
+  "ru": "Снаряжайтесь"
+ },
+ "8cdcf37a8e3c": {
+  "en": "Loot crates, enemy bodies and global events. Bring in enough of an item and your faction's arsenal unlocks it.",
+  "ru": "Ящики с добычей, тела врагов и глобальные события. Принесите достаточно предметов – и арсенал вашей фракции откроет их."
+ },
+ "e1a831600ea2": {
+  "en": "Step 5",
+  "ru": "Шаг 5"
+ },
+ "0cc142a8820a": {
+  "en": "Fight the AI",
+  "ru": "Воюйте с ИИ"
+ },
+ "53f08171e534": {
+  "en": "The Occupants attack, counterattack and send QRFs. Petros' missions – convoys, rescues and more – reward the faction that took them.",
+  "ru": "Оккупанты атакуют, контратакуют и высылают QRF. Задания Петроса – конвои, спасения и другое – вознаграждают фракцию, которая их взяла."
+ },
+ "065f10aca8c3": {
+  "en": "Step 6",
+  "ru": "Шаг 6"
+ },
+ "8c6a75b856ed": {
+  "en": "Fight the other team",
+  "ru": "Воюйте с другой командой"
+ },
+ "70a8c6cce940": {
+  "en": "Take their flags, ambush their convoys, steal their global-event loot, hunt their HQ.",
+  "ru": "Забирайте их флаги, устраивайте засады на конвои, отбирайте добычу глобальных событий, ищите их штаб."
+ },
+ "ee3f1baa2f8f": {
+  "en": "Step 7",
+  "ru": "Шаг 7"
+ },
+ "c42ec52ac459": {
+  "en": "Win or lose – per faction",
+  "ru": "Победа или поражение – у каждой фракции свои"
+ },
+ "a0598accdd6e": {
+  "en": "When one faction loses, the campaign ends: they get the defeat screen, the other faction gets the win. In the test event Petros had 3 lives – his third death was game over.",
+  "ru": "Когда одна фракция проигрывает, кампания заканчивается: ей – экран поражения, другой – победа. На тестовом ивенте у Петроса было 3 жизни – третья смерть означала конец игры."
+ },
+ "8c15ddc6478e": {
+  "en": "The Occupants",
+  "ru": "Оккупанты"
+ },
+ "4ecde2166bc2": {
+  "en": "PvE never stops – while you fight each other",
+  "ru": "PvE не прекращается – пока вы воюете друг с другом"
+ },
+ "393dced34a83": {
+  "en": "AI army",
+  "ru": "ИИ-армия"
+ },
+ "76273b540994": {
+  "en": "They hunt you both",
+  "ru": "Они охотятся на вас обоих"
+ },
+ "984267a368e7": {
+  "en": "The full Antistasi Ultimate campaign keeps running underneath the rebel war. Every shot you fire at the other team is a shot not fired at the tanks, gunships and artillery coming for you.",
+  "ru": "Под войной повстанцев продолжает идти полная кампания Antistasi Ultimate. Каждый выстрел по другой команде – это выстрел, не сделанный по танкам, вертолётам и артиллерии, которые идут за вами."
+ },
+ "319e3e142529": {
+  "en": "Attacks on both factions, counterattacks on captured zones, quick reaction forces.",
+  "ru": "Атаки на обе фракции, контратаки на захваченные зоны, силы быстрого реагирования."
+ },
+ "36a72ef5ed92": {
+  "en": "In the hourly deal they guard the smugglers from a fortified outpost.",
+  "ru": "В ежечасной сделке они охраняют контрабандистов из укреплённого аванпоста."
+ },
+ "9fcfa767661e": {
+  "en": "Occupant towns still pay you half income once captured; the middle band stays theirs in the test event.",
+  "ru": "Захваченные города оккупантов дают половину дохода; на тестовом ивенте нейтральная полоса остаётся за ними."
+ },
+ "e7349d6d7b84": {
+  "en": "Artillery",
+  "ru": "Артиллерия"
+ },
+ "659f223d94bd": {
+  "en": "Armour in the streets",
+  "ru": "Броня на улицах"
+ },
+ "3d18c459c072": {
+  "en": "Gunships",
+  "ru": "Вертолёты"
+ },
+ "90a4ec9b6932": {
+  "en": "HQ, Petros &amp; commanders",
+  "ru": "Штаб, Петрос и командиры"
+ },
+ "3a9964ae4b5c": {
+  "en": "Find theirs before they find yours",
+  "ru": "Найдите их штаб раньше, чем они найдут ваш"
+ },
+ "ec65d8d4bbae": {
+  "en": "Hide the HQ",
+  "ru": "Спрячьте штаб"
+ },
+ "9027e7019e09": {
+  "en": "Your HQ holds Petros, the arsenal, flag, map and vehicle box. It must stay in your own area, but where exactly is up to you – and the commander can move it.",
+  "ru": "В штабе – Петрос, арсенал, флаг, карта и ящик техники. Он должен оставаться в вашей зоне, но где именно – решаете вы, а командир может его перенести."
+ },
+ "ff6bb951f6c7": {
+  "en": "Your rebel leader. In the test event he had 3 lives and only small-arms and machine-gun bullets could hurt him – no artillery, explosives, rams or tank rounds.",
+  "ru": "Ваш лидер повстанцев. На тестовом ивенте у него было 3 жизни, и ранить его могли только пули стрелкового оружия и пулемётов – не артиллерия, взрывчатка, тараны или танковые снаряды."
+ },
+ "5e111583768e": {
+  "en": "Team commanders",
+  "ru": "Командиры команд"
+ },
+ "24824089a9c1": {
+  "en": "Each faction elects its own commander, only among its own players. The commander places and moves the HQ, calls the spy and manages the faction. In the test event both commanders picked their HQ on the map after the start.",
+  "ru": "Каждая фракция выбирает своего командира – только среди своих игроков. Командир ставит и переносит штаб, вызывает шпиона и управляет фракцией. На тестовом ивенте оба командира выбрали место штаба на карте после старта."
+ },
+ "60b82ecfb3e5": {
+  "en": "Global events: the hourly deal",
+  "ru": "Глобальные события: ежечасная сделка"
+ },
+ "bf1278e2de0a": {
+  "en": "Both teams see the yellow zone. Both teams race for it.",
+  "ru": "Обе команды видят жёлтую зону. Обе мчатся к ней."
+ },
+ "6a76cd5e945e": {
+  "en": "Every hour",
+  "ru": "Каждый час"
+ },
+ "817c668b1643": {
+  "en": "Raid the deal",
+  "ru": "Сорвите сделку"
+ },
+ "a73fe2c86eba": {
+  "en": "Every hour the Occupants close a deal with smugglers somewhere in the neutral middle band – away from towns, bases and HQs. You get a warning 30 and 10 minutes before (also in chat), then a yellow area appears on the map for both factions.",
+  "ru": "Каждый час оккупанты заключают сделку с контрабандистами где-то на нейтральной полосе – вдали от городов, баз и штабов. Предупреждение приходит за 30 и 10 минут (и в чат), затем на карте у обеих фракций появляется жёлтая зона."
+ },
+ "a162f36f73a3": {
+  "en": "7 variants – arms, fuel, cash, a helicopter handover, a \"wrong\" deal with wounded, a roadside deal and more.",
+  "ru": "7 вариантов – оружие, топливо, наличные, передача вертолёта, «неудачная» сделка с ранеными, сделка у дороги и другие."
+ },
+ "386894c58e95": {
+  "en": "Usually inside a fortified Occupant outpost: watchtowers with heavy MGs, guards on patrol.",
+  "ru": "Обычно внутри укреплённого аванпоста оккупантов: вышки с крупнокалиберными пулемётами, патрули охраны."
+ },
+ "513024a4499f": {
+  "en": "Loot: suitcases with €500–3000 personal cash, weapon crates with attachments, supply crates, parked vehicles (sometimes armed cars, APCs, AA, even tanks) and sometimes helicopters.",
+  "ru": "Добыча: чемоданы с €500–3000 личных денег, ящики оружия с обвесами, ящики снабжения, техника на стоянке (иногда вооружённые машины, БТР, ПВО и даже танки), иногда вертолёты."
+ },
+ "a5148e39eb5f": {
+  "en": "The real prize: the <b>upgrade module</b> container.",
+  "ru": "Главный приз – контейнер с <b>модулем улучшения</b>."
+ },
+ "4a1304e6cc4e": {
+  "en": "The backup is coming",
+  "ru": "Подкрепление в пути"
+ },
+ "199b75696ac9": {
+  "en": "Then the smugglers strike back",
+  "ru": "А потом контрабандисты отвечают"
+ },
+ "20b4491ca3ba": {
+  "en": "Wipe out the deal and the module gets marked for <b>both</b> factions. Armed smugglers in civilian cars chase the module, then an Occupant patrol arrives. Install the module or beat the backup to win the event.",
+  "ru": "Уничтожьте сделку – и модуль отмечается на карте у <b>обеих</b> фракций. Вооружённые контрабандисты на гражданских машинах бросаются за модулем, затем приходит патруль оккупантов. Установите модуль или отбейте подкрепление, чтобы выиграть событие."
+ },
+ "5b3870e10c92": {
+  "en": "The deal camp",
+  "ru": "Лагерь сделки"
+ },
+ "b19dec215d82": {
+  "en": "Raided",
+  "ru": "После налёта"
+ },
+ "abfd0ac543b2": {
+  "en": "The backup",
+  "ru": "Подкрепление"
+ },
+ "143900cef4a9": {
+  "en": "Upgrade modules",
+  "ru": "Модули улучшения"
+ },
+ "4a7ef1d925d7": {
+  "en": "Tow it, sling it, install it – and defend it",
+  "ru": "Тащите, поднимайте, устанавливайте – и защищайте"
+ },
+ "6ff36eb45632": {
+  "en": "Bring it home",
+  "ru": "Доставьте его домой"
+ },
+ "d841b9c53895": {
+  "en": "Modules are containers. Tow one behind a car (Advanced Towing) or sling-load it under a helicopter to a module drop point – a target on the ground plus a purple map marker – at one of your faction's special locations. Then choose \"Install module\".",
+  "ru": "Модули – это контейнеры. Тащите его на буксире за машиной (Advanced Towing) или на подвеске под вертолётом к точке сброса модуля – мишень на земле и фиолетовая метка на карте – на одной из особых точек вашей фракции. Затем выберите «Install module»."
+ },
+ "d3c52a376676": {
+  "en": "Up to 3 per location.",
+  "ru": "До 3 на одну точку."
+ },
+ "d111b8669ded": {
+  "en": "They stay with the location – whoever captures it gets them.",
+  "ru": "Они остаются на точке – их получает тот, кто её захватит."
+ },
+ "271378ec246b": {
+  "en": "1–5 per global event (server setting). The test event started with 5 per faction at the HQ.",
+  "ru": "1–5 за глобальное событие (настройка сервера). На тестовом ивенте у каждой фракции было 5 модулей в штабе на старте."
+ },
+ "d219c68101f5": {
+  "en": "Location",
+  "ru": "Точка"
+ },
+ "6a377459bc8c": {
+  "en": "Bonus per module",
+  "ru": "Бонус за модуль"
+ },
+ "929dfc494d0e": {
+  "en": "Factory · resource · seaport",
+  "ru": "Завод · ресурс · порт"
+ },
+ "9a395bf30ec7": {
+  "en": "Radio tower",
+  "ru": "Радиовышка"
+ },
+ "aaefc3086269": {
+  "en": "+15% income for towns within 3 km, +3 HR",
+  "ru": "+15% дохода городам в радиусе 3 км, +3 HR"
+ },
+ "9265561df5bd": {
+  "en": "Airbase",
+  "ru": "Аэродром"
+ },
+ "79dfbad116aa": {
+  "en": "Aircraft 10% cheaper, 4 km radar",
+  "ru": "Авиация на 10% дешевле, радар 4 км"
+ },
+ "919a22cca9fe": {
+  "en": "Rebel vs rebel flag capture",
+  "ru": "Захват флагов: повстанцы против повстанцев"
+ },
+ "6ea1290f0c2c": {
+  "en": "One click starts the clock",
+  "ru": "Один клик запускает таймер"
+ },
+ "76649ebc4f44": {
+  "en": "Take their flag",
+  "ru": "Заберите их флаг"
+ },
+ "7a4fc36646f8": {
+  "en": "\"Take flag\" on a flag of the other rebels starts a server timer of a few minutes (the server admin can tune it). You don't have to stay at the flag.",
+  "ru": "«Take flag» на флаге других повстанцев запускает серверный таймер на несколько минут (админ сервера может это настроить). Стоять у флага не нужно."
+ },
+ "5bdc5a5c8c36": {
+  "en": "The owners get a warning and see the place in red on the map: \"Being taken!\"",
+  "ru": "Владельцы получают предупреждение и видят точку красной на карте: «Being taken!»"
+ },
+ "34378c0da475": {
+  "en": "Any of their players can use \"Stop the capture\" at the flag (within 8 m) before the timer ends.",
+  "ru": "Любой их игрок может нажать «Stop the capture» у флага (в пределах 8 м), пока таймер не истёк."
+ },
+ "3cebd766d9ef": {
+  "en": "Killing players of the other faction is not punished. Teamkilling inside your own faction is.",
+  "ru": "Убийство игроков другой фракции не наказывается. Тимкилл внутри своей фракции – наказывается."
+ },
+ "636067cb6a07": {
+  "en": "Rebel Intel – the spy",
+  "ru": "Разведка повстанцев – шпион"
+ },
+ "7693fe9ea404": {
+  "en": "He rolls up in a Lada. Keep him alive.",
+  "ru": "Он приезжает на «Ладе». Берегите его."
+ },
+ "5ec8ec450018": {
+  "en": "The commander calls a spy from Battle Options. He drives up and offers his services, paid from faction money.",
+  "ru": "Командир вызывает шпиона через Battle Options. Тот приезжает и предлагает услуги, оплата – из денег фракции."
+ },
+ "5f87faac1f33": {
+  "en": "Stronger options need more of your own radio towers – and every radio tower you hold makes the spy cheaper, faster and more likely to succeed. A failed job refunds half. If your spy is killed, your faction can't call a new one for a while (20 minutes by default).",
+  "ru": "Сильные опции требуют больше собственных радиовышек – и каждая ваша радиовышка делает шпиона дешевле, быстрее и успешнее. За проваленное задание возвращается половина цены. Если шпиона убьют, фракция какое-то время не сможет вызвать нового (по умолчанию 20 минут)."
+ },
+ "ec4adf8a85ba": {
+  "en": "Towns",
+  "ru": "Города"
+ },
+ "af6506c81615": {
+  "en": "Reveal the other faction's towns for 20 minutes.",
+  "ru": "Раскрыть города другой фракции на 20 минут."
+ },
+ "f27da20267ec": {
+  "en": "Track &amp; missions",
+  "ru": "Слежка и задания"
+ },
+ "8f5e4ea0c775": {
+  "en": "Follow an enemy rebel, see their missions – and steal them.",
+  "ru": "Следить за вражеским повстанцем, видеть их задания – и красть их."
+ },
+ "e62bb566b161": {
+  "en": "Vehicle tracker",
+  "ru": "Трекер техники"
+ },
+ "a74f89af693f": {
+  "en": "Enemy vehicles outside their garage shown on your map for 10 minutes.",
+  "ru": "Вражеская техника вне гаража видна на вашей карте 10 минут."
+ },
+ "2c2a1fff46fc": {
+  "en": "Radio jamming",
+  "ru": "Глушение связи"
+ },
+ "c4f7224ec445": {
+  "en": "10 minutes without fast travel, radio truck or air support for the other faction.",
+  "ru": "10 минут без быстрого перемещения, радиомашины и авиаподдержки у другой фракции."
+ },
+ "183a4a1808f8": {
+  "en": "Car bomb",
+  "ru": "Заминированная машина"
+ },
+ "5c6406392788": {
+  "en": "Exactly what it sounds like.",
+  "ru": "Именно то, что вы подумали."
+ },
+ "e0cdc418323d": {
+  "en": "Suicide plane",
+  "ru": "Самолёт-камикадзе"
+ },
+ "ec9ce38029aa": {
+  "en": "An aircraft sent straight at the enemy.",
+  "ru": "Самолёт, направленный прямо во врага."
+ },
+ "5146fc6399d6": {
+  "en": "Counter-intelligence",
+  "ru": "Контрразведка"
+ },
+ "853db02e6492": {
+  "en": "30 minutes: any enemy spy is caught and shot – and the enemy is told.",
+  "ru": "30 минут: любой вражеский шпион пойман и расстрелян – и враг об этом узнаёт."
+ },
+ "c3d8b718bc1a": {
+  "en": "Radio towers",
+  "ru": "Радиовышки"
+ },
+ "5462ec0f7cfc": {
+  "en": "More towers unlock stronger options and better odds.",
+  "ru": "Больше вышек – сильнее опции и выше шансы."
+ },
+ "94d6cda8d11b": {
+  "en": "Spot alerts &amp; informants",
+  "ru": "Тревоги и информаторы"
+ },
+ "2d9d9477d97d": {
+  "en": "The ping system – you know they're close, not exactly where",
+  "ru": "Система «пингов» – вы знаете, что враг рядом, но не где именно"
+ },
+ "4e590e407367": {
+  "en": "Spot alert",
+  "ru": "Тревога при обнаружении"
+ },
+ "0baed1a43b62": {
+  "en": "When your men spot enemy rebels near one of your locations or your HQ, your faction is warned at once and gets a rough orange area on the map – the farther away, the bigger the circle. Updated every minute after the first alert. Undercover enemies are only noticed up close.",
+  "ru": "Когда ваши бойцы замечают вражеских повстанцев рядом с вашей точкой или штабом, фракция сразу получает предупреждение и примерную оранжевую зону на карте – чем дальше враг, тем больше круг. После первой тревоги обновляется каждую минуту. Врагов под прикрытием замечают только вблизи."
+ },
+ "62cb78b10a57": {
+  "en": "HQ watch",
+  "ru": "Наблюдение за штабом"
+ },
+ "1a09bc118779": {
+  "en": "Civilian informants report enemy players near your HQ as an orange circle that shrinks the closer they get. The spotted player is not told – so it doesn't give your hidden HQ away.",
+  "ru": "Гражданские информаторы сообщают о вражеских игроках рядом со штабом – оранжевый круг сужается по мере их приближения. Замеченному игроку ничего не сообщается – чтобы не выдать спрятанный штаб."
+ },
+ "8dc5b0ff039e": {
+  "en": "Hidden towns",
+  "ru": "Скрытые города"
+ },
+ "3abe2aa4e1f7": {
+  "en": "Towns of the other faction look like government towns on your map. Only the spy's \"Towns\" option reveals them, and only for a while.",
+  "ru": "Города другой фракции на вашей карте выглядят как правительственные. Раскрыть их может только опция шпиона «Towns» – и лишь на время."
+ },
+ "8c8d4b97f781": {
+  "en": "Vehicle insurance",
+  "ru": "Страховка техники"
+ },
+ "c3185cf297a0": {
+  "en": "Lose the tank, not the investment",
+  "ru": "Потеряйте танк, но не вложения"
+ },
+ "9b622e8ea859": {
+  "en": "Insure it in the garage",
+  "ru": "Страхуйте в гараже"
+ },
+ "51f36d4c1788": {
+  "en": "\"Insure vehicle\" in the garage, once per vehicle. The price is 40% of the vehicle's value (minimum 50); every resource your faction holds makes it 10% cheaper, up to 60% off.",
+  "ru": "«Insure vehicle» в гараже, один раз на машину. Цена – 40% стоимости техники (минимум 50); каждый ресурс вашей фракции даёт скидку 10%, максимум 60%."
+ },
+ "24d1b5946c84": {
+  "en": "Destroyed insured vehicle → back in your garage after a real-time repair: 4 h if a player drove it, 2 h otherwise. Each factory makes the repair 10% shorter.",
+  "ru": "Уничтоженная застрахованная техника → возвращается в гараж после ремонта в реальном времени: 4 ч, если ей управлял игрок, иначе 2 ч. Каждый завод сокращает ремонт на 10%."
+ },
+ "5f92a400d97a": {
+  "en": "\"Find vehicle\" shows where it was last seen (10 min cooldown).",
+  "ru": "«Find vehicle» показывает, где её видели в последний раз (перезарядка 10 мин)."
+ },
+ "1931c0bc5244": {
+  "en": "Captured by the other rebels = gone for good.",
+  "ru": "Захвачена другими повстанцами = потеряна навсегда."
+ },
+ "e897724eea16": {
+  "en": "Not enough money? Your commander gets a Yes/No box and can pay.",
+  "ru": "Не хватает денег? Командир получает окно «Да/Нет» и может заплатить."
+ },
+ "b6999c0694ba": {
+  "en": "Radio truck",
+  "ru": "Радиомашина"
+ },
+ "fd6f683e1326": {
+  "en": "Mobile respawn point – one per faction",
+  "ru": "Мобильная точка возрождения – одна на фракцию"
+ },
+ "ea3b000c4151": {
+  "en": "Bought under trucks for 1500. Park it, choose \"Activate respawn point\" with no enemies within 150 m, and the satellite dish rises and turns. Your faction sees it on the map and can fast-travel to it on foot.",
+  "ru": "Покупается в разделе грузовиков за 1500. Поставьте её, выберите «Activate respawn point» (без врагов в радиусе 150 м) – антенна поднимается и вращается. Фракция видит машину на карте и может быстро переместиться к ней пешком."
+ },
+ "f584cad072c5": {
+  "en": "30 trips per truck. Drive off and it packs up.",
+  "ru": "30 перемещений на машину. Уехали – она свернулась."
+ },
+ "207a682b1876": {
+  "en": "Can't be insured. A new one is available 15 minutes after the old one was destroyed.",
+  "ru": "Не страхуется. Новую можно взять через 15 минут после уничтожения старой."
+ },
+ "37d86b0edb0a": {
+  "en": "Economy &amp; arsenal",
+  "ru": "Экономика и арсенал"
+ },
+ "dc725f9c35c2": {
+  "en": "Separate wallets, separate arsenals, separate dealers",
+  "ru": "Раздельные кошельки, арсеналы и торговцы"
+ },
+ "1c89b1f2aaab": {
+  "en": "Income",
+  "ru": "Доход"
+ },
+ "8b6a09802dcd": {
+  "en": "Zones pay every 10 minutes: your own towns in full, Occupant towns half, towns of the other rebels nothing.",
+  "ru": "Зоны платят каждые 10 минут: свои города – полностью, города оккупантов – половину, города других повстанцев – ничего."
+ },
+ "da04480a6895": {
+  "en": "Resources, factories and salary are counted per faction.",
+  "ru": "Ресурсы, заводы и жалованье считаются для каждой фракции отдельно."
+ },
+ "9cc0928c526c": {
+  "en": "Each faction has its own faction money and HR; players also have personal money.",
+  "ru": "У каждой фракции свои деньги и HR; у игроков есть ещё и личные деньги."
+ },
+ "e41ad1ccacd3": {
+  "en": "Garage capacity 70 – vehicles \"in the field\" count too.",
+  "ru": "Вместимость гаража – 70, техника «в поле» тоже учитывается."
+ },
+ "a5017f4d86b3": {
+  "en": "Arsenal",
+  "ru": "Арсенал"
+ },
+ "38e70d2d5045": {
+  "en": "Every faction has its own arsenal. Bring in enough of an item and it unlocks (unlimited).",
+  "ru": "У каждой фракции свой арсенал. Принесите достаточно предметов – и они открываются (без ограничений)."
+ },
+ "3a5707215297": {
+  "en": "Optional unlock counter: everything ever brought in counts – but gear taken out never counts twice.",
+  "ru": "Опциональный счётчик: учитывается всё, что когда-либо сдано, – но вынутое снаряжение дважды не считается."
+ },
+ "dd2341b6ad89": {
+  "en": "Each faction can unlock its own black-market arms dealer through its own quest.",
+  "ru": "Каждая фракция может открыть своего торговца чёрного рынка через собственный квест."
+ },
+ "59dde055a2f3": {
+  "en": "Catch-up: state aid &amp; comeback missions",
+  "ru": "Догоняющая механика: госпомощь и миссии-камбэки"
+ },
+ "100c2760337b": {
+  "en": "Falling behind is not the end",
+  "ru": "Отставание – ещё не конец"
+ },
+ "1fbd5ab09d35": {
+  "en": "Every 2 hours the game compares both factions – money, cash, garage, arsenal, army and HR, using the peak over the last hours, so hiding money doesn't help. A faction 20% or more behind gets help.",
+  "ru": "Каждые 2 часа игра сравнивает обе фракции – деньги, наличные, гараж, арсенал, армию и HR, по пиковым значениям за последние часы, так что прятать деньги бесполезно. Фракция, отстающая на 20% и больше, получает помощь."
+ },
+ "a6de37b28fb8": {
+  "en": "State aid",
+  "ru": "Госпомощь"
+ },
+ "7db0e9b4eb53": {
+  "en": "Weapons and vehicles straight into the arsenal and garage, marked [STATE AID]. They don't count toward unlocks and can't be insured or sold.",
+  "ru": "Оружие и техника сразу в арсенал и гараж с пометкой [STATE AID]. Не идут в зачёт открытий, их нельзя застраховать или продать."
+ },
+ "671b8f5cbd4c": {
+  "en": "Comeback missions",
+  "ru": "Миссии-камбэки"
+ },
+ "7b907d7413da": {
+  "en": "Purple \"High value mission\" tasks from the Occupants: a high value target, take a location, an arms deal (3 trucks), sabotage, bring in an informant, a crash site (race for the flight recorder), a drop zone. The other faction is warned and sees the targets.",
+  "ru": "Фиолетовые задания «High value mission» от оккупантов: важная цель, захват точки, сделка с оружием (3 грузовика), диверсия, доставка информатора, место крушения (гонка за бортовым самописцем), зона выброски. Другая фракция получает предупреждение и видит цели."
+ },
+ "7f0c45f94437": {
+  "en": "Test event setup",
+  "ru": "Настройки тестового ивента"
+ },
+ "c8c129bffd6f": {
+  "en": "Start pack, armour pack, limited AA – test build AtiPVPVETEST, 12 Dec 2026",
+  "ru": "Стартовый набор, бронепак, ограниченная ПВО – тестовая сборка AtiPVPVETEST, 12 декабря 2026"
+ },
+ "725dce178e8e": {
+  "en": "Start money per team",
+  "ru": "Стартовых денег на команду"
+ },
+ "fc33d0ef54eb": {
+  "en": "Start HR (was 100)",
+  "ru": "Стартовых HR (было 100)"
+ },
+ "2a554df4aef1": {
+  "en": "Upgrade modules at HQ",
+  "ru": "Модулей улучшения в штабе"
+ },
+ "b8712c608387": {
+  "en": "Lives for each Petros",
+  "ru": "Жизни у каждого Петроса"
+ },
+ "ccfe245c8cba": {
+  "en": "Start pack",
+  "ru": "Стартовый набор"
+ },
+ "e1a24d2d08c2": {
+  "en": "Your whole half",
+  "ru": "Вся ваша половина"
+ },
+ "5afcaf360c35": {
+  "en": "When your HQ is placed, everything in your own area becomes yours – towns, airfields, bases, outposts, resources, factories, seaports, roadblocks. Both teams get exactly the same number per zone type, plus one extra factory. Only the middle band stays with the Occupants.",
+  "ru": "Как только штаб поставлен, всё в вашей зоне становится вашим – города, аэродромы, базы, аванпосты, ресурсы, заводы, порты, блокпосты. Обе команды получают ровно одинаковое число точек каждого типа, плюс один дополнительный завод. Только нейтральная полоса остаётся за оккупантами."
+ },
+ "4cc43d3030aa": {
+  "en": "Start garage &amp; armour pack",
+  "ru": "Стартовый гараж и бронепак"
+ },
+ "cb9dbd0a56b0": {
+  "en": "Rolling from minute one",
+  "ru": "В бой с первой минуты"
+ },
+ "2b38569cd1b9": {
+  "en": "Vehicles of the captured bases, 5 transport and 3 attack helicopters, 2 civilian planes, fuel/repair/ammo trucks – plus per team 2 light tanks (Sprut-SD), 2 tank destroyers (BRDM-2 ATGM), 2 AA (ZSU-23-4 Shilka) and 2 MBTs (T-72B3 / T-80BV).",
+  "ru": "Техника захваченных баз, 5 транспортных и 3 ударных вертолёта, 2 гражданских самолёта, топливозаправщик, ремонтная машина и машина с боеприпасами – плюс на команду 2 лёгких танка (Спрут-СД), 2 истребителя танков (БРДМ-2 ПТУР), 2 ЗСУ-23-4 «Шилка» и 2 ОБТ (Т-72Б3 / Т-80БВ)."
+ },
+ "d68d084ad8b3": {
+  "en": "Limited AA",
+  "ru": "Ограниченная ПВО"
+ },
+ "e7e6d94187c8": {
+  "en": "Make every Igla count",
+  "ru": "Каждая «Игла» на счету"
+ },
+ "70a6e2e65626": {
+  "en": "20 Igla launchers and 40 missiles per team – they never unlock. Unlocked from the start: AKM, RPG-7, M72, PM pistol, 6B23 vest, 6B27M helmet, big backpacks, a TFAR long-range radio (own encryption per side) and 10 of each IED.",
+  "ru": "20 пусковых «Игла» и 40 ракет на команду – они никогда не открываются. Открыто со старта: АКМ, РПГ-7, M72, пистолет ПМ, бронежилет 6Б23, шлем 6Б27М, большие рюкзаки, дальняя рация TFAR (своё шифрование у каждой стороны) и по 10 СВУ каждого типа."
+ },
+ "a01b8541a0d5": {
+  "en": "Test-event values from the AtiPVPVETEST build: rebel AI get an AKM, vest and helmet; stamina is on, but gear counts for a quarter of its weight. A game master ran the event as Zeus and did not play a side. Values can change in later builds.",
+  "ru": "Значения тестового ивента из сборки AtiPVPVETEST: бойцы-ИИ повстанцев получают АКМ, бронежилет и шлем; выносливость включена, но снаряжение весит в четыре раза меньше. Гейм-мастер вёл ивент через Zeus и не играл ни за одну сторону. В следующих сборках значения могут измениться."
+ },
+ "218f37ac7c7d": {
+  "en": "Under the hood",
+  "ru": "Под капотом"
+ },
+ "56e6dcdc5107": {
+  "en": "Guide, settings and fair play",
+  "ru": "Гайд, настройки и честная игра"
+ },
+ "6ae1a9b1756f": {
+  "en": "In-game guide",
+  "ru": "Гайд в игре"
+ },
+ "657ecd753e27": {
+  "en": "\"PvP &amp; PvE Guide\" button at the top right of the map: the main features explained with screenshots.",
+  "ru": "Кнопка «PvP &amp; PvE Guide» справа вверху на карте: главные механики со скриншотами."
+ },
+ "d852114b75c9": {
+  "en": "100+ settings",
+  "ru": "100+ настроек"
+ },
+ "33d7d7c36488": {
+  "en": "A whole PvP &amp; PvE tab in the setup screen – also changeable in game from the commander menu.",
+  "ru": "Целая вкладка PvP &amp; PvE в настройках – менять можно и в игре через меню командира."
+ },
+ "e1f43249507d": {
+  "en": "Server-side checks",
+  "ru": "Проверки на сервере"
+ },
+ "91259cbfc010": {
+  "en": "Money, arsenal, garage, captures and insurance are checked on the server per faction.",
+  "ru": "Деньги, арсенал, гараж, захваты и страховка проверяются на сервере для каждой фракции."
+ },
+ "32687b9be961": {
+  "en": "Load governor",
+  "ru": "Контроль нагрузки"
+ },
+ "9c44c0acf891": {
+  "en": "Keeps the server smooth – fewer attacks when the server FPS drops.",
+  "ru": "Держит сервер плавным – меньше атак, когда падает FPS сервера."
+ },
+ "6cfef97c070f": {
+  "en": "New rebels welcome",
+  "ru": "Новым повстанцам рады"
+ },
+ "3649633341dc": {
+  "en": "Join the Discord, load the modlist and take a green or red slot. The full step-by-step guide is on the join page.",
+  "ru": "Заходите в Discord, загрузите модлист и займите зелёный или красный слот. Пошаговая инструкция – на странице «Как играть»."
+ },
+ "ea8e95fa207c": {
+  "en": "Played the test event? Tell us what to change",
+  "ru": "Играли в тестовом ивенте? Расскажите, что изменить"
+ },
+ "0424db7cb15c": {
+  "en": "12 December, Rebels 1 vs Rebels 2. Anonymous, English or Russian. Your answers shape these features.",
+  "ru": "12 декабря, Rebels 1 против Rebels 2. Анонимно, на английском или русском. Ваши ответы влияют на эти механики."
+ },
+ "a4d5934a0dc9": {
+  "en": "Aerial view of a Chernarus coast town and bay",
+  "ru": ""
+ },
+ "3a10a41d6133": {
+  "en": "A T-90 tank driving through an industrial town",
+  "ru": ""
+ },
+ "f7d9e3557cde": {
+  "en": "Grad rocket battery in a field",
+  "ru": ""
+ },
+ "2071abc7c95e": {
+  "en": "T-90 driving through a town",
+  "ru": ""
+ },
+ "71707fa71dc8": {
+  "en": "Mi-24 gunship taking off",
+  "ru": ""
+ },
+ "ea2cd6f848a8": {
+  "en": "Occupant deal camp with tents, trucks and smoke",
+  "ru": ""
+ },
+ "fda33d1b31cc": {
+  "en": "Burning occupant outpost after a raid",
+  "ru": ""
+ },
+ "943a734a7b57": {
+  "en": "Smuggler pickup on a forest road",
+  "ru": ""
+ },
+ "544ca6fd8f87": {
+  "en": "A T-90 tank firing, dust cloud from the muzzle",
+  "ru": ""
+ },
+ "b0dd332f963f": {
+  "en": "Factory with installed upgrade modules",
+  "ru": ""
+ },
+ "ca15e1f1973f": {
+  "en": "Mi-24 attack helicopter on the grass",
+  "ru": ""
+ },
+ "8fab814e5aa7": {
+  "en": "Gameplay &amp; Features – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
+ "d3c1f69a3419": {
+  "en": "Two rebel armies. One occupied country. Only one flag stays up.",
+  "ru": "Две повстанческие армии. Одна оккупированная страна. Устоит только один флаг."
+ },
+ "f675bad1115a": {
+  "en": "The Antistasi guerrilla campaign for Arma 3 – now with a second player faction on the same map. Fight the Occupants. Fight each other.",
+  "ru": "Партизанская кампания Antistasi для Arma 3 – теперь со второй фракцией игроков на той же карте. Сражайтесь с оккупантами. Сражайтесь друг с другом."
+ },
+ "e0179ae68816": {
+  "en": "Arma 3 · Chernarus 2020 · Rebels vs Rebels vs Occupants",
+  "ru": "Arma 3 · Chernarus 2020 · Повстанцы против повстанцев и оккупантов"
+ },
+ "74d6f131d017": {
+  "en": "Played the test event? Fill in the 5-minute survey",
+  "ru": "Играли в тестовом ивенте? Пройдите опрос за 5 минут"
+ },
+ "14168ecbac20": {
+  "en": "12 December, Rebels 1 vs Rebels 2. 100% anonymous, English or Russian. Your answers shape the next event and the campaign.",
+  "ru": "12 декабря, Rebels 1 против Rebels 2. 100% анонимно, на английском или русском. Ваши ответы определят следующий ивент и кампанию."
+ },
+ "68ddbf225309": {
+  "en": "Rebel factions, both played by humans",
+  "ru": "Повстанческие фракции – обе за игроков"
+ },
+ "7c4b86f63ad0": {
+  "en": "AI occupier army hunting both",
+  "ru": "ИИ-армия оккупантов охотится на обе"
+ },
+ "ddab554dc181": {
+  "en": "Kinds of hourly smuggler deal",
+  "ru": "Видов ежечасной сделки контрабандистов"
+ },
+ "1e537f0b0b09": {
+  "en": "PvP &amp; PvE server settings",
+  "ru": "Настроек PvP &amp; PvE для сервера"
+ },
+ "9367a1fb46b9": {
+  "en": "Watch the trailer",
+  "ru": "Смотрите трейлер"
+ },
+ "b912a9a56bf1": {
+  "en": "Two rebel factions – one map – 94 seconds",
+  "ru": "Две фракции повстанцев – одна карта – 94 секунды"
+ },
+ "89511a76c8cb": {
+  "en": "What is it?",
+  "ru": "Что это?"
+ },
+ "832e29428f67": {
+  "en": "Antistasi, but the other rebels are real players",
+  "ru": "Antistasi, но другие повстанцы – живые игроки"
+ },
+ "73e960f93739": {
+  "en": "Classic Antistasi drops you into an occupied country with nothing but a flag and an old man named Petros. PvP &amp; PvE puts a second rebel army on the same map – and they want the same towns you do.",
+  "ru": "Классический Antistasi бросает вас в оккупированную страну, где у вас есть только флаг и старик по имени Петрос. PvP &amp; PvE добавляет на ту же карту вторую армию повстанцев – и ей нужны те же города, что и вам."
+ },
+ "4252070a5bac": {
+  "en": "Green <b>Rebels 1</b> and red <b>Rebels 2</b> each run their own war: their own HQ and Petros, money, manpower, arsenal, garage, commander, missions – and their own victory. Both get hammered by the AI <b>Occupants</b> with tanks, gunships and artillery. Take towns and factories, raid the smuggler deals in no man's land, send a spy into enemy ranks, hide your HQ – and be the last faction standing.",
+  "ru": "Зелёные <b>Rebels 1</b> и красные <b>Rebels 2</b> ведут каждая свою войну: свой штаб и свой Петрос, деньги, живая сила, арсенал, гараж, командир, задания – и своя победа. Обеих давят ИИ-<b>оккупанты</b> танками, вертолётами и артиллерией. Захватывайте города и заводы, грабьте сделки контрабандистов на нейтральной полосе, засылайте шпиона к врагу, прячьте штаб – и останьтесь последней фракцией на карте."
+ },
+ "85261df3de07": {
+  "en": "Rebels 1 · Independent slots",
+  "ru": "Rebels 1 · слоты Independent"
+ },
+ "ed0b7820c983": {
+  "en": "Rebels 2 · OPFOR slots",
+  "ru": "Rebels 2 · слоты OPFOR"
+ },
+ "1538dd1cbfb5": {
+  "en": "How a campaign plays out",
+  "ru": "Как проходит кампания"
+ },
+ "0d117e6842af": {
+  "en": "What makes it different",
+  "ru": "Чем он отличается"
+ },
+ "c80275ceaa98": {
+  "en": "Built for rebel-vs-rebel – on top of the full Antistasi campaign",
+  "ru": "Создан для боёв повстанцев против повстанцев – поверх полной кампании Antistasi"
+ },
+ "f136c558660a": {
+  "en": "All features",
+  "ru": "Все возможности"
+ },
+ "479b35776f23": {
+  "en": "The Occupants close a deal with smugglers in no man's land. Both teams see the yellow zone. Both teams race for it. Cash, weapon crates, vehicles – and the upgrade module.",
+  "ru": "Оккупанты заключают сделку с контрабандистами на нейтральной полосе. Обе команды видят жёлтую зону. Обе мчатся к ней. Деньги, ящики с оружием, техника – и модуль улучшения."
+ },
+ "a074e58120fe": {
+  "en": "Steal the upgrade",
+  "ru": "Утащите модуль"
+ },
+ "a70294bd5322": {
+  "en": "Tow it behind a car or sling it under a helicopter to your factory, seaport, radio tower or airbase. Up to three per location – and whoever captures the place keeps them.",
+  "ru": "Тащите его на буксире за машиной или на подвеске под вертолётом к своему заводу, порту, радиовышке или аэродрому. До трёх на точку – и они достаются тому, кто её захватит."
+ },
+ "37c07b9314dd": {
+  "en": "One click on an enemy rebel flag starts the capture timer. The owners get the alarm and a red spot on the map – they have to reach the flag in time to stop it.",
+  "ru": "Один клик по флагу вражеских повстанцев – и пошёл таймер захвата. Владельцы получают тревогу и красную метку на карте – они должны успеть добежать до флага и остановить захват."
+ },
+ "0302d52a87a8": {
+  "en": "Rebel vs rebel",
+  "ru": "Повстанцы против повстанцев"
+ },
+ "8e526c8a739c": {
+  "en": "Hire a spy",
+  "ru": "Наймите шпиона"
+ },
+ "ca0a3af2c5b8": {
+  "en": "Your commander calls a spy who rolls up in a Lada. Reveal enemy towns, track their vehicles, steal their missions, jam their radio – or send a car bomb. Keep him alive.",
+  "ru": "Командир вызывает шпиона – он приезжает на «Ладе». Раскройте вражеские города, отследите их технику, украдите их задания, заглушите их радио – или отправьте заминированную машину. Берегите его."
+ },
+ "9770d77b4b07": {
+  "en": "Rebel Intel",
+  "ru": "Разведка повстанцев"
+ },
+ "6ed139941d0e": {
+  "en": "Insure your armour",
+  "ru": "Застрахуйте броню"
+ },
+ "9859ca9caf63": {
+  "en": "Lost your tank? If it was insured it rolls back into your garage after a real-time repair. Your factories make the repair faster, your resources make the policy cheaper.",
+  "ru": "Потеряли танк? Если он был застрахован, он вернётся в гараж после ремонта в реальном времени. Заводы ускоряют ремонт, ресурсы удешевляют страховку."
+ },
+ "4e728b2384d2": {
+  "en": "Deploy the radio truck",
+  "ru": "Разверните радиомашину"
+ },
+ "ee4356d37552": {
+  "en": "Park the GAZ-66 near the front, raise the dish and your whole team can fast-travel to it. Drive off and it packs up. Lose it and you wait for the next one.",
+  "ru": "Поставьте ГАЗ-66 у линии фронта, поднимите антенну – и вся команда может быстро переместиться к ней. Уехали – она свернулась. Потеряли – ждите новую."
+ },
+ "e9490012eb5d": {
+  "en": "Mobile respawn",
+  "ru": "Мобильный респаун"
+ },
+ "080001d8d920": {
+  "en": "PvE never stops",
+  "ru": "PvE не прекращается"
+ },
+ "7db7120a0149": {
+  "en": "And the Occupants hunt you both",
+  "ru": "А оккупанты охотятся на вас обоих"
+ },
+ "f3b8a5602c1b": {
+  "en": "Counterattacks, QRFs, armour, gunships and artillery – against both rebel factions.",
+  "ru": "Контратаки, силы быстрого реагирования, танки, вертолёты и артиллерия – против обеих фракций."
+ },
+ "9956517130b1": {
+  "en": "Falling behind? State aid and purple comeback missions keep the fight close.",
+  "ru": "Отстаёте? Госпомощь и фиолетовые миссии-камбэки не дают борьбе стать односторонней."
+ },
+ "d81df106091a": {
+  "en": "Hidden enemy towns, spot alerts near your zones and informants watching your HQ.",
+  "ru": "Скрытые вражеские города, тревога при обнаружении врага у ваших точек и информаторы вокруг штаба."
+ },
+ "780b4e407b50": {
+  "en": "The full gameplay loop",
+  "ru": "Весь игровой цикл"
+ },
+ "b688460fbc15": {
+  "en": "Get in the fight",
+  "ru": "Вступайте в бой"
+ },
+ "693b35292e51": {
+  "en": "Three steps from zero to the lobby",
+  "ru": "Три шага от нуля до лобби"
+ },
+ "54454126ae49": {
+  "en": "Read #rules and hit ✅ Accept. Event sign-ups, server details and the TeamSpeak info all live there – never on this site.",
+  "ru": "Прочитайте #rules и нажмите ✅ Accept. Запись на ивенты, данные сервера и TeamSpeak – только там, не на этом сайте."
+ },
+ "9c659e19225b": {
+  "en": "Load the modlist",
+  "ru": "Загрузите модлист"
+ },
+ "98e61fdf4b91": {
+  "en": "Import the launcher preset from #modlist, hit \"Subscribe to missing mods\" and let it download. Then set up TeamSpeak 3 with the Task Force Radio plugin.",
+  "ru": "Импортируйте пресет лаунчера из #modlist, нажмите «Subscribe to missing mods» и дождитесь загрузки. Затем настройте TeamSpeak 3 с плагином Task Force Radio."
+ },
+ "f47853102f50": {
+  "en": "Pick your side",
+  "ru": "Выберите сторону"
+ },
+ "9fac48ef7015": {
+  "en": "Green slot = Rebels 1, red slot = Rebels 2. Check the team list and keep it balanced – your faction locks the first time you join.",
+  "ru": "Зелёный слот = Rebels 1, красный слот = Rebels 2. Сверьтесь со списком команд и держите баланс – фракция закрепляется за вами при первом входе."
+ },
+ "e4fade410b70": {
+  "en": "Test event: 12 December",
+  "ru": "Тестовый ивент: 12 декабря"
+ },
+ "734db81e1e2d": {
+  "en": "The first real war. Two community teams, two commanders, two hidden HQs – and a game master on Zeus keeping both sides honest.",
+  "ru": "Первая настоящая война. Две команды сообщества, два командира, два спрятанных штаба – и гейм-мастер в Zeus, следящий за честностью обеих сторон."
+ },
+ "c53c7b2abcb5": {
+  "en": "Each team started rich – 50,000 money and its whole half of the map – with an armour pack in the garage. Then it got loud: first PvP contacts, a fight over an airfield, a Kamov hunt, and a discovered base flattened from the air. Petros had three lives. Nobody wanted to be the team that lost him.",
+  "ru": "Каждая команда стартовала богатой – 50 000 денег и вся своя половина карты – с бронетехникой в гараже. А потом стало громко: первые PvP-стычки, бой за аэродром, охота на «Камов» и найденная база, стёртая ударом с воздуха. У Петроса было три жизни. Никто не хотел стать командой, которая его потеряет."
+ },
+ "3e98ea5e96b3": {
+  "en": "Full recap",
+  "ru": "Полный отчёт"
+ },
+ "086158f0dfad": {
+  "en": "Give feedback",
+  "ru": "Оставить отзыв"
+ },
+ "858359df4dcc": {
+  "en": "Of non-stop war",
+  "ru": "Непрерывной войны"
+ },
+ "7e5b86dcc73c": {
+  "en": "Players at peak",
+  "ru": "Игроков на пике"
+ },
+ "4e38ca192055": {
+  "en": "Server FPS most of the night",
+  "ru": "FPS сервера почти весь вечер"
+ },
+ "8d1f7e067a0f": {
+  "en": "From the front",
+  "ru": "С линии фронта"
+ },
+ "ab640a4f04c1": {
+  "en": "Screens from Chernarus 2020 – click to enlarge",
+  "ru": "Кадры из Chernarus 2020 – нажмите, чтобы увеличить"
+ },
+ "b60b05edfabb": {
+  "en": "Gallery &amp; clips",
+  "ru": "Галерея и клипы"
+ },
+ "891fa24b8b06": {
+  "en": "Main battle tank, main gun",
+  "ru": "Основной танк, главный калибр"
+ },
+ "ba6f942b0b23": {
+  "en": "Gunship spinning up",
+  "ru": "Ударный вертолёт запускается"
+ },
+ "c91feef2ccdc": {
+  "en": "The hourly deal",
+  "ru": "Ежечасная сделка"
+ },
+ "30a9909373f4": {
+  "en": "Upgrade module airlift",
+  "ru": "Модуль улучшения по воздуху"
+ },
+ "d01f5eb4e5b5": {
+  "en": "Grad battery",
+  "ru": "Батарея «Град»"
+ },
+ "9f47ed697c78": {
+  "en": "Factory, 3 of 3 modules",
+  "ru": "Завод, 3 из 3 модулей"
+ },
+ "120e7c34c219": {
+  "en": "Clips on Medal",
+  "ru": "Клипы на Medal"
+ },
+ "15f2957b3ad6": {
+  "en": "Another event is coming – and the goal is a real campaign. Join the Discord, grab the 🎮 Game Night role in #pick-roles and you'll get pinged the moment the next operation is announced. New rebels always welcome.",
+  "ru": "Следующий ивент будет – а цель – настоящая кампания. Заходите в Discord, возьмите роль 🎮 Game Night в #pick-roles, и вы получите уведомление, как только объявят следующую операцию. Новым повстанцам всегда рады."
+ },
+ "68c219781e33": {
+  "en": "The community",
+  "ru": "О сообществе"
+ },
+ "bc748cfa22b5": {
+  "en": "A burning occupant outpost after a raid",
+  "ru": ""
+ },
+ "7bd81b75069b": {
+  "en": "Antistasi Ultimate – PvP &amp; PvE · Two rebel factions, one map",
+  "ru": ""
+ },
+ "af2aa6c9a008": {
+  "en": "How to join &amp; play",
+  "ru": "Как присоединиться и играть"
+ },
+ "cba172e49863": {
+  "en": "From zero to the lobby",
+  "ru": "От нуля до лобби"
+ },
+ "d2fb5e688fb9": {
+  "en": "Everything you need to get into a match: what to install, the full event modlist, TeamSpeak with Task Force Radio, and fixes for the usual problems. Server address and passwords are never on this site – they are posted in Discord.",
+  "ru": "Всё, что нужно, чтобы попасть в бой: что установить, полный модлист ивента, TeamSpeak с Task Force Radio и решения типичных проблем. Адреса серверов и пароли на этом сайте не публикуются – они есть в Discord."
+ },
+ "e01364495a8c": {
+  "en": "Step-by-step guide",
+  "ru": "Пошаговая инструкция"
+ },
+ "f92a011fd18f": {
+  "en": "What you need",
+  "ru": "Что понадобится"
+ },
+ "b504edb421bd": {
+  "en": "Check this before event day",
+  "ru": "Проверьте до дня ивента"
+ },
+ "fbccd706380f": {
+  "en": "<b>Arma 3</b> on PC (Steam).",
+  "ru": "<b>Arma 3</b> на ПК (Steam)."
+ },
+ "efbf50ad485d": {
+  "en": "A <b>Discord</b> account – sign-ups, the modlist preset, server details and TeamSpeak info are all there.",
+  "ru": "Аккаунт <b>Discord</b> – запись, пресет модлиста, данные сервера и TeamSpeak находятся там."
+ },
+ "cf9ff91c6dff": {
+  "en": "<b>The event modlist</b> (49 mods, launcher preset \"Antistasi PVPVE TST 26\") – a big download, so get it in advance.",
+  "ru": "<b>Модлист ивента</b> (49 модов, пресет лаунчера «Antistasi PVPVE TST 26») – загрузка большая, скачайте заранее."
+ },
+ "b53edeb88e7d": {
+  "en": "<b>TeamSpeak 3</b> (not TeamSpeak 5) with the <b>Task Force Radio</b> plugin for in-game radio.",
+  "ru": "<b>TeamSpeak 3</b> (не TeamSpeak 5) с плагином <b>Task Force Radio</b> для игровой рации."
+ },
+ "acca3f75953a": {
+  "en": "Map: <b>Chernarus 2020</b> (CUP Terrains – Maps 2.0, part of the modlist).",
+  "ru": "Карта: <b>Chernarus 2020</b> (CUP Terrains – Maps 2.0, входит в модлист)."
+ },
+ "4fb493673105": {
+  "en": "<b>Don't load the normal Antistasi Ultimate mod</b> (or the normal PvP &amp; PvE mod) together with the event build <b>AtiPVPVETEST</b>. Same files, conflicts – the mod warns you if you do. Switch it off in the launcher.",
+  "ru": "<b>Не загружайте обычный мод Antistasi Ultimate</b> (и обычный мод PvP &amp; PvE) вместе с ивентовой сборкой <b>AtiPVPVETEST</b>. Одни и те же файлы, конфликты – мод предупредит вас. Отключите его в лаунчере."
+ },
+ "4c2cd256ff35": {
+  "en": "Occupants (AI)",
+  "ru": "Оккупанты (ИИ)"
+ },
+ "645ed18fc1b1": {
+  "en": "The mod is in alpha / test stage – bugs are expected. Report them on Discord.",
+  "ru": "Мод в стадии альфы / теста – баги ожидаемы. Сообщайте о них в Discord."
+ },
+ "c16dfd1733eb": {
+  "en": "Step by step",
+  "ru": "Шаг за шагом"
+ },
+ "79fce38eaf6e": {
+  "en": "As communicated on Discord, December 2026",
+  "ru": "Как описано в Discord, декабрь 2026"
+ },
+ "1ca0e6463982": {
+  "en": "Join the server, read <b>#rules</b> and click <b>✅ Accept</b> to unlock the rest of the channels. Optional: in <b>#pick-roles</b> turn on the <b>Game Night</b> ping (operation planned) and the <b>Mod Updates</b> ping (new Workshop version).",
+  "ru": "Зайдите на сервер, прочитайте <b>#rules</b> и нажмите <b>✅ Accept</b>, чтобы открыть остальные каналы. По желанию: в <b>#pick-roles</b> включите уведомления <b>Game Night</b> (запланирована операция) и <b>Mod Updates</b> (новая версия в Workshop)."
+ },
+ "177a68efed56": {
+  "en": "Open the Discord invite",
+  "ru": "Открыть приглашение в Discord"
+ },
+ "9a49ad23cf5e": {
+  "en": "Sign up for the event",
+  "ru": "Запишитесь на ивент"
+ },
+ "a1e4f23678fb": {
+  "en": "Click <b>Interested</b> on the Discord scheduled event – your name goes on the sign-up list automatically. For the test event it was first come, first served, max 12 per side.",
+  "ru": "Нажмите <b>Interested</b> в запланированном событии Discord – ваше имя автоматически попадёт в список. На тестовом ивенте действовал принцип «кто первый, тот и в игре», максимум 12 на сторону."
+ },
+ "39bacbe9fc10": {
+  "en": "Events &amp; next dates",
+  "ru": "Ивенты и ближайшие даты"
+ },
+ "8ac6ae3646ad": {
+  "en": "Subscribe to the mods",
+  "ru": "Подпишитесь на моды"
+ },
+ "65ad81cee938": {
+  "en": "Download the launcher preset file from <b>#modlist</b>. In the <b>Arma 3 Launcher → Mods → Preset → Import</b>, pick the file, then click <b>Subscribe to missing mods</b> and let Steam download everything.",
+  "ru": "Скачайте файл пресета лаунчера из <b>#modlist</b>. В <b>Arma 3 Launcher → Mods → Preset → Import</b> выберите файл, затем нажмите <b>Subscribe to missing mods</b> и дождитесь, пока Steam всё скачает."
+ },
+ "71b3f7ee7360": {
+  "en": "See the full modlist below",
+  "ru": "Полный модлист ниже"
+ },
+ "db42398f11e3": {
+  "en": "Load the modset",
+  "ru": "Загрузите набор модов"
+ },
+ "2afe4e27cb44": {
+  "en": "Load the preset <b>\"Antistasi PVPVE TST 26\"</b> in the launcher so exactly those mods are active – and make sure the normal Antistasi Ultimate mod is switched off.",
+  "ru": "Загрузите пресет <b>«Antistasi PVPVE TST 26»</b> в лаунчере, чтобы были включены именно эти моды, – и убедитесь, что обычный мод Antistasi Ultimate отключён."
+ },
+ "605d7c8c10e1": {
+  "en": "Set up TeamSpeak + Task Force Radio",
+  "ru": "Настройте TeamSpeak + Task Force Radio"
+ },
+ "54aa0eb98496": {
+  "en": "Install TeamSpeak 3 and the TFAR plugin, then connect to the TeamSpeak server with the same nickname as in Arma. Details in the section below.",
+  "ru": "Установите TeamSpeak 3 и плагин TFAR, затем подключитесь к серверу TeamSpeak с тем же ником, что и в Arma. Подробности в разделе ниже."
+ },
+ "e9fc295dc525": {
+  "en": "TeamSpeak guide",
+  "ru": "Инструкция по TeamSpeak"
+ },
+ "cd5164c2af80": {
+  "en": "Connect to the server",
+  "ru": "Подключитесь к серверу"
+ },
+ "c051cc5e1da8": {
+  "en": "Arma 3 Launcher → <b>Server Browser</b> → <b>Direct Connect</b>. The connection details (address and password) are posted in Discord <b>#join-server</b> – they are never published on this site.",
+  "ru": "Arma 3 Launcher → <b>Server Browser</b> → <b>Direct Connect</b>. Данные для подключения (адрес и пароль) опубликованы в Discord в канале <b>#join-server</b> – на этом сайте их нет и не будет."
+ },
+ "021508e3ef3b": {
+  "en": "Pick your side in the lobby",
+  "ru": "Выберите сторону в лобби"
+ },
+ "8b329e46bfe6": {
+  "en": "<span class=\"dot-green\"></span> Green slot = <b>Rebels 1</b> (Independent, south-west). <span class=\"dot-red\"></span> Red slot = <b>Rebels 2</b> (OPFOR, north-east). Check the team list first and keep the teams balanced. <b>Once you have picked a team you can not switch</b> – your faction locks the first time you join.",
+  "ru": "<span class=\"dot-green\"></span> Зелёный слот = <b>Rebels 1</b> (Independent, юго-запад). <span class=\"dot-red\"></span> Красный слот = <b>Rebels 2</b> (OPFOR, северо-восток). Сначала посмотрите список команд и держите баланс. <b>Выбрав команду, сменить её уже нельзя</b> – фракция закрепляется за вами при первом входе."
+ },
+ "0b8b84ea0dba": {
+  "en": "Optional: link your account",
+  "ru": "По желанию: привяжите аккаунт"
+ },
+ "561deed1aa2d": {
+  "en": "In <b>#link-account</b> type <code>!link &lt;in-game name&gt;</code>. When you take a slot, the bot gives you your team role and colour and access to your team's secret HQ channel.",
+  "ru": "В канале <b>#link-account</b> напишите <code>!link &lt;игровой ник&gt;</code>. Когда вы займёте слот, бот выдаст вам роль и цвет команды и доступ к секретному каналу штаба вашей команды."
+ },
+ "c4db93c5aee8": {
+  "en": "Problems? Ask in <b>#help-joining</b> or hop into the <b>Support Comms</b> voice channel on Discord.",
+  "ru": "Проблемы? Спросите в <b>#help-joining</b> или зайдите в голосовой канал <b>Support Comms</b> в Discord."
+ },
+ "124dde2b70e2": {
+  "en": "TeamSpeak &amp; Task Force Radio",
+  "ru": "TeamSpeak и Task Force Radio"
+ },
+ "06b77965f83a": {
+  "en": "Radio that works like a real radio",
+  "ru": "Рация, которая работает как настоящая"
+ },
+ "5f296f2b8fda": {
+  "en": "Install TeamSpeak 3",
+  "ru": "Установите TeamSpeak 3"
+ },
+ "306053c5dc1c": {
+  "en": "The TeamSpeak <b>3</b> client – not TeamSpeak 5.",
+  "ru": "Клиент TeamSpeak <b>3</b> – не TeamSpeak 5."
+ },
+ "e59968a21e81": {
+  "en": "TeamSpeak downloads",
+  "ru": "Загрузка TeamSpeak"
+ },
+ "83270a02b016": {
+  "en": "Install the TFAR plugin",
+  "ru": "Установите плагин TFAR"
+ },
+ "0000ae08889a": {
+  "en": "In the Task Force Radio mod folder, double-click <code>teamspeak\\<wbr>task_force_<wbr>radio.ts3_plugin</code> → Install → restart TeamSpeak.",
+  "ru": "В папке мода Task Force Radio дважды щёлкните <code>teamspeak\\<wbr>task_force_<wbr>radio.ts3_plugin</code> → Install → перезапустите TeamSpeak."
+ },
+ "b769fddfc6be": {
+  "en": "Connect to the TeamSpeak server",
+  "ru": "Подключитесь к серверу TeamSpeak"
+ },
+ "98f801c1e65b": {
+  "en": "Address and password are posted in Discord <b>#teamspeak</b>. Use the <b>same nickname as in Arma</b>.",
+  "ru": "Адрес и пароль – в Discord в канале <b>#teamspeak</b>. Используйте <b>тот же ник, что и в Arma</b>."
+ },
+ "6e49fc0aba54": {
+  "en": "Join the game",
+  "ru": "Заходите в игру"
+ },
+ "0287b124696b": {
+  "en": "In game, TFAR moves you to the TaskForceRadio channel automatically.",
+  "ru": "В игре TFAR автоматически переместит вас в канал TaskForceRadio."
+ },
+ "ac36c1ff8287": {
+  "en": "Video guides (posted in #teamspeak)",
+  "ru": "Видеоинструкции (из канала #teamspeak)"
+ },
+ "093ce626b1b6": {
+  "en": "Full TeamSpeak 3 + TFAR beta setup",
+  "ru": "Полная настройка TeamSpeak 3 + TFAR beta"
+ },
+ "3545a9a774cc": {
+  "en": "Quick version (66-second short)",
+  "ru": "Коротко (66 секунд)"
+ },
+ "4c2518cb9d96": {
+  "en": "TFAR for beginners",
+  "ru": "TFAR для начинающих"
+ },
+ "7e7c6f54f773": {
+  "en": "These are third-party YouTube videos (opens YouTube).",
+  "ru": "Это сторонние видео на YouTube (открываются на YouTube)."
+ },
+ "4ec0847093c1": {
+  "en": "In the test event each side got its own long-range radio encryption – the other team can't listen in on your LR channel.",
+  "ru": "На тестовом ивенте у каждой стороны было своё шифрование дальних раций – другая команда не слышит ваш LR-канал."
+ },
+ "2b1c52320a30": {
+  "en": "Rule 7 (Comms): use the right voice channel; no soundboards, shouting or music over the radio.",
+  "ru": "Правило 7 (связь): используйте нужный голосовой канал; никаких саундбордов, криков и музыки в эфире."
+ },
+ "261cfbb7529c": {
+  "en": "Full modlist",
+  "ru": "Полный модлист"
+ },
+ "fce1856017ad": {
+  "en": "49 mods · preset \"Antistasi PVPVE TST 26\" · posted 11 Dec 2026",
+  "ru": "49 модов · пресет «Antistasi PVPVE TST 26» · опубликован 11 дек 2026"
+ },
+ "69bf479f9f13": {
+  "en": "Get the preset in #modlist",
+  "ru": "Пресет в #modlist"
+ },
+ "14b67820e159": {
+  "en": "The server runs the <b>whole preset</b>, so load all 49 mods. The fastest way is the preset file from Discord <b>#modlist</b> (Import → Subscribe to missing mods). <b>Core</b> = mods the event build itself depends on; <b>Event preset</b> = the rest of the server modset. The list can change between events – #modlist always has the current version.",
+  "ru": "На сервере запущен <b>весь пресет</b>, поэтому загружайте все 49 модов. Быстрее всего – файл пресета из Discord <b>#modlist</b> (Import → Subscribe to missing mods). <b>Основа</b> – моды, от которых зависит сама ивентовая сборка; <b>Пресет ивента</b> – остальной набор модов сервера. Список может меняться между ивентами – актуальная версия всегда в #modlist."
+ },
+ "f388dbfb78ec": {
+  "en": "Mod",
+  "ru": "Мод"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "ru": "Статус"
+ },
+ "68836c550ee2": {
+  "en": "Core",
+  "ru": "Основа"
+ },
+ "7aa7b2aaa4cb": {
+  "en": "Event preset",
+  "ru": "Пресет ивента"
+ },
+ "8a7e61f70a08": {
+  "en": "by bdhaas",
+  "ru": "от bdhaas"
+ },
+ "3c5eb4d6ed49": {
+  "en": "the PvP &amp; PvE event build",
+  "ru": "ивентовая сборка PvP &amp; PvE"
+ },
+ "5e4b44da7db2": {
+  "en": "main mod",
+  "ru": "основной мод"
+ },
+ "b858957f321f": {
+  "en": "Troubleshooting &amp; FAQ",
+  "ru": "Проблемы и FAQ"
+ },
+ "455ac12a028d": {
+  "en": "Lines marked \"Tip\" are general Arma 3 advice",
+  "ru": "Пункты с пометкой «Совет» – общие советы по Arma 3"
+ },
+ "8126a44f933b": {
+  "en": "\"Missing mods\" or mod mismatch when joining",
+  "ru": "«Missing mods» или несовпадение модов при входе"
+ },
+ "c7ac97858f6b": {
+  "en": "The server expects exactly the event preset. Import the latest preset from <b>#modlist</b>, click <b>Subscribe to missing mods</b>, wait until Steam has finished downloading, then load the preset again. Make sure the normal Antistasi Ultimate mod and the normal PvP &amp; PvE mod are switched off – only <b>AtiPVPVETEST</b> should be loaded.",
+  "ru": "Сервер ожидает ровно пресет ивента. Импортируйте свежий пресет из <b>#modlist</b>, нажмите <b>Subscribe to missing mods</b>, дождитесь окончания загрузки в Steam и снова загрузите пресет. Убедитесь, что обычный мод Antistasi Ultimate и обычный мод PvP &amp; PvE отключены – загружен должен быть только <b>AtiPVPVETEST</b>."
+ },
+ "15f60a5126b5": {
+  "en": "<b>Tip:</b> if a mod still won't match, let Steam finish all pending Workshop updates and restart the launcher before joining.",
+  "ru": "<b>Совет:</b> если мод всё ещё не совпадает, дождитесь, пока Steam установит все обновления Workshop, и перезапустите лаунчер перед входом."
+ },
+ "f51279b3b6b7": {
+  "en": "Black screen or stuck while loading",
+  "ru": "Чёрный экран или зависание при загрузке"
+ },
+ "4ebfa1494a23": {
+  "en": "<b>Tip:</b> a big modset on a map like Chernarus 2020 can take a while to load – give it time first. If it stays black, check that your mods are up to date with the current preset and that the normal Antistasi Ultimate mod is off, then rejoin.",
+  "ru": "<b>Совет:</b> большой набор модов на карте вроде Chernarus 2020 грузится не сразу – сначала подождите. Если экран остаётся чёрным, проверьте, что моды соответствуют текущему пресету и что обычный мод Antistasi Ultimate отключён, затем перезайдите."
+ },
+ "8121e1d6b5cd": {
+  "en": "Still stuck? Ask in <b>#help-joining</b> and, if you can, attach your RPT log (see \"How do I report a bug?\").",
+  "ru": "Не помогло? Спросите в <b>#help-joining</b> и по возможности приложите RPT-лог (см. «Как сообщить о баге?»)."
+ },
+ "8f5417ae71d6": {
+  "en": "TFAR doesn't move me / no radio",
+  "ru": "TFAR не перемещает меня / рация не работает"
+ },
+ "5c2f4aa671ab": {
+  "en": "Use <b>TeamSpeak 3</b>, not TeamSpeak 5.",
+  "ru": "Используйте <b>TeamSpeak 3</b>, а не TeamSpeak 5."
+ },
+ "fa2417b42aa6": {
+  "en": "Install the plugin from the TFAR mod folder (<code>teamspeak\\<wbr>task_force_<wbr>radio.ts3_plugin</code>) and restart TeamSpeak.",
+  "ru": "Установите плагин из папки мода TFAR (<code>teamspeak\\<wbr>task_force_<wbr>radio.ts3_plugin</code>) и перезапустите TeamSpeak."
+ },
+ "1575b10db04c": {
+  "en": "Be connected to the TeamSpeak server from <b>#teamspeak</b> with the <b>same nickname as in Arma</b>.",
+  "ru": "Будьте подключены к серверу TeamSpeak из <b>#teamspeak</b> с <b>тем же ником, что и в Arma</b>."
+ },
+ "cffb86e27206": {
+  "en": "<b>Tip:</b> check that the Task Force Radio plugin is enabled in TeamSpeak's plugin settings, and that TeamSpeak is running before you join the game.",
+  "ru": "<b>Совет:</b> проверьте, что плагин Task Force Radio включён в настройках плагинов TeamSpeak и что TeamSpeak запущен до входа в игру."
+ },
+ "7eb591f54b8a": {
+  "en": "Low FPS – performance tips",
+  "ru": "Низкий FPS – советы по производительности"
+ },
+ "59de8f098b46": {
+  "en": "The preset already includes <b>Arma 3 Performance Overhaul</b> by bdhaas.",
+  "ru": "В пресет уже входит <b>Arma 3 Performance Overhaul</b> от bdhaas."
+ },
+ "3b0ba2cbbaab": {
+  "en": "<b>Tip:</b> lower the overall and object view distance in the video options – the biggest FPS lever in Arma 3.",
+  "ru": "<b>Совет:</b> уменьшите общую дальность прорисовки и дальность прорисовки объектов в настройках видео – это главный рычаг FPS в Arma 3."
+ },
+ "828d1c6e007d": {
+  "en": "<b>Tip:</b> lower shadows and terrain quality, and close heavy programs running in the background.",
+  "ru": "<b>Совет:</b> снизьте качество теней и ландшафта и закройте тяжёлые фоновые программы."
+ },
+ "cc5d9d3ddce2": {
+  "en": "<b>Tip:</b> towns and big fights are the heaviest places – FPS there is usually lower than in open fields.",
+  "ru": "<b>Совет:</b> города и крупные бои – самые тяжёлые места, FPS там обычно ниже, чем в поле."
+ },
+ "388d7e73f3f6": {
+  "en": "Can I switch teams?",
+  "ru": "Можно ли сменить команду?"
+ },
+ "c8773b9f273c": {
+  "en": "No. Your faction locks the first time you join; taking a slot of the other faction later sends you back to the lobby. Switching is only possible with staff permission, at most once per campaign (rule 6).",
+  "ru": "Нет. Фракция закрепляется при первом входе; если позже занять слот другой фракции, вас вернёт в лобби. Сменить сторону можно только с разрешения staff и не чаще раза за кампанию (правило 6)."
+ },
+ "f91713ee9965": {
+  "en": "Which slot is which side?",
+  "ru": "Какой слот за какую сторону?"
+ },
+ "52dbc2fa7dfb": {
+  "en": "Independent slot = green <b>Rebels 1</b> (south-west). OPFOR slot = red <b>Rebels 2</b> (north-east). The AI <b>Occupants</b> (blue) hunt both.",
+  "ru": "Слот Independent = зелёные <b>Rebels 1</b> (юго-запад). Слот OPFOR = красные <b>Rebels 2</b> (северо-восток). ИИ-<b>оккупанты</b> (синие) охотятся на обе стороны."
+ },
+ "7b56b96d8e7d": {
+  "en": "More about the factions",
+  "ru": "Подробнее о фракциях"
+ },
+ "6a80db8b2a91": {
+  "en": "Which map?",
+  "ru": "Какая карта?"
+ },
+ "3d2e00fc018c": {
+  "en": "Only <b>Chernarus 2020</b> for now (CUP Terrains – Maps 2.0). Other maps don't have a PvP mission yet.",
+  "ru": "Пока только <b>Chernarus 2020</b> (CUP Terrains – Maps 2.0). Для других карт PvP-миссии ещё нет."
+ },
+ "051abad45fbf": {
+  "en": "Where is the help in game?",
+  "ru": "Где помощь в игре?"
+ },
+ "0da61bd876f7": {
+  "en": "Open the map and click the <b>\"PvP &amp; PvE Guide\"</b> button at the top right: topics with screenshots on global events, loot, modules, the spy, insurance, the radio truck, state aid and comeback missions.",
+  "ru": "Откройте карту и нажмите кнопку <b>«PvP &amp; PvE Guide»</b> справа вверху: разделы со скриншотами о глобальных событиях, добыче, модулях, шпионе, страховке, радиогрузовике, госпомощи и миссиях-реваншах."
+ },
+ "3b96bc2cf6db": {
+  "en": "How do I report a bug?",
+  "ru": "Как сообщить о баге?"
+ },
+ "ea45e1dc1e6c": {
+  "en": "Post it in Discord <b>#bug-reports</b>: what happened and where, plus a screenshot or your RPT log if you have one. Abusing bugs is against the rules (rule 2) – report them instead.",
+  "ru": "Напишите в Discord в <b>#bug-reports</b>: что случилось и где, плюс скриншот или RPT-лог, если есть. Использовать баги запрещено (правило 2) – вместо этого сообщайте о них."
+ },
+ "730d5a6b9de6": {
+  "en": "<b>Tip:</b> Arma 3 writes its RPT logs to <code>%LOCALAPPDATA%\\Arma 3</code> on Windows – attach the newest one.",
+  "ru": "<b>Совет:</b> Arma 3 сохраняет RPT-логи в <code>%LOCALAPPDATA%\\Arma 3</code> в Windows – приложите самый свежий."
+ },
+ "09f539658f74": {
+  "en": "Can I record or stream?",
+  "ru": "Можно ли записывать или стримить?"
+ },
+ "6cdd94e5e069": {
+  "en": "Yes – recording and sharing videos is welcome (share them in #screenshots-and-clips). Don't re-upload the mod files, and don't use streams to pass info to the other team (rule 4, no ghosting).",
+  "ru": "Да – запись и публикация видео приветствуются (делитесь в #screenshots-and-clips). Не перезаливайте файлы мода и не используйте стримы, чтобы передавать информацию другой команде (правило 4, без «гостинга»)."
+ },
+ "cf63755410f7": {
+  "en": "Ready, rebel?",
+  "ru": "Готов, повстанец?"
+ },
+ "5ae9046250c8": {
+  "en": "Watch #announcements and turn on the Game Night role so you don't miss the next sign-up. Played the test event? Tell us what worked in the survey.",
+  "ru": "Следите за #announcements и включите роль Game Night, чтобы не пропустить следующую запись. Играли на тестовом ивенте? Расскажите в опросе, что понравилось."
+ },
+ "1f0278193daf": {
+  "en": "How to Join &amp; Play – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
+ "63af960b88db": {
+  "en": "The trailer, screenshots and looping clips from Chernarus 2020 – plus the creator channels, a place to share your own clips and a small press kit.",
+  "ru": "Трейлер, скриншоты и короткие клипы из Chernarus 2020 – а также каналы автора, место, где можно поделиться своими клипами, и небольшой пресс-кит."
+ },
+ "9c30a3485a58": {
+  "en": "Gallery",
+  "ru": "Галерея"
+ },
+ "36b412c03701": {
+  "en": "Clips",
+  "ru": "Клипы"
+ },
+ "18e03e2a37ba": {
+  "en": "Channels",
+  "ru": "Каналы"
+ },
+ "58b74cbd7d05": {
+  "en": "Share yours",
+  "ru": "Поделиться"
+ },
+ "0f443e76af14": {
+  "en": "Press kit",
+  "ru": "Пресс-кит"
+ },
+ "8609b82cb855": {
+  "en": "The trailer",
+  "ru": "Трейлер"
+ },
+ "9e2df0802a98": {
+  "en": "1280×720 · sound on.",
+  "ru": "1280×720 · включите звук."
+ },
+ "597b6356e6ce": {
+  "en": "Screenshots",
+  "ru": "Скриншоты"
+ },
+ "3dfd2ffe0426": {
+  "en": "12 shots from Chernarus 2020 – click to enlarge, swipe or use the arrow keys",
+  "ru": "12 кадров из Chernarus 2020 – нажмите, чтобы увеличить, листайте свайпом или стрелками"
+ },
+ "57eac93677f2": {
+  "en": "T-90, main gun",
+  "ru": "Т-90, главный калибр"
+ },
+ "8ed95a90b207": {
+  "en": "Armour in town",
+  "ru": "Броня в городе"
+ },
+ "b041a41978c9": {
+  "en": "Chernarus 2020 coast",
+  "ru": "Побережье Chernarus 2020"
+ },
+ "6803649cc3b1": {
+  "en": "Rebels at their HQ flag",
+  "ru": "Повстанцы у флага штаба"
+ },
+ "6cede5217b6e": {
+  "en": "Radio truck: mobile respawn",
+  "ru": "Радиомашина: мобильный респаун"
+ },
+ "aabbecb62be5": {
+  "en": "Factory upgraded 3/3",
+  "ru": "Завод улучшен 3/3"
+ },
+ "a0f6d9aa6fea": {
+  "en": "Looping clips",
+  "ru": "Короткие клипы"
+ },
+ "52320e14bb58": {
+  "en": "Short silent loops – click one to watch it big",
+  "ru": "Короткие беззвучные петли – нажмите, чтобы смотреть в большом окне"
+ },
+ "21c59981e799": {
+  "en": "Rebel squad at the HQ flag",
+  "ru": "Отряд повстанцев у флага штаба"
+ },
+ "8f8d0d90afd5": {
+  "en": "Raid the deal: burning outpost",
+  "ru": "Сорванная сделка: горящий аванпост"
+ },
+ "6ccb8eeaea28": {
+  "en": "Smuggler pickup on a dirt road",
+  "ru": "Пикап контрабандистов на грунтовке"
+ },
+ "d476e48e7325": {
+  "en": "Chinook carrying an upgrade module",
+  "ru": "Chinook несёт модуль улучшения"
+ },
+ "bfc5fece3d20": {
+  "en": "Factory with upgrade modules",
+  "ru": "Завод с модулями улучшения"
+ },
+ "2fc5d5243fcf": {
+  "en": "Radio truck parks and deploys",
+  "ru": "Радиомашина паркуется и разворачивается"
+ },
+ "b018b87e2afe": {
+  "en": "Vehicle insurance: armour respawns",
+  "ru": "Страховка техники: броня возвращается"
+ },
+ "3cfe822074b4": {
+  "en": "T-90 firing across a meadow",
+  "ru": "Т-90 стреляет через луг"
+ },
+ "bd2d9b4abcfa": {
+  "en": "T-90 driving through town",
+  "ru": "Т-90 едет через город"
+ },
+ "6b86ca08cd36": {
+  "en": "Mi-24 spinning up",
+  "ru": "Ми-24 запускает двигатели"
+ },
+ "752138bbebff": {
+  "en": "Mi-24 taking off",
+  "ru": "Взлёт Ми-24"
+ },
+ "49baae2b4592": {
+  "en": "Grad rocket battery",
+  "ru": "Батарея «Град»"
+ },
+ "2f0302a5b35a": {
+  "en": "Creator channels",
+  "ru": "Каналы автора"
+ },
+ "9f749f367797": {
+  "en": "Videos and clips by bdhaas, the mod author",
+  "ru": "Видео и клипы от bdhaas, автора мода"
+ },
+ "fc80c201a6c9": {
+  "en": "Videos by the mod author on YouTube.",
+  "ru": "Видео от автора мода на YouTube."
+ },
+ "e3b39f39af33": {
+  "en": "Subscribe to catch new videos of Antistasi Ultimate PvP &amp; PvE.",
+  "ru": "Подпишитесь, чтобы не пропустить новые видео об Antistasi Ultimate PvP &amp; PvE."
+ },
+ "a72a92de287f": {
+  "en": "Watch on YouTube",
+  "ru": "Смотреть на YouTube"
+ },
+ "6287fe16defa": {
+  "en": "In-game clips straight from the battlefield.",
+  "ru": "Игровые клипы прямо с поля боя."
+ },
+ "eb325f647add": {
+  "en": "Public in-game clips by bdhaas – like the very first PvP kill.",
+  "ru": "Открытые игровые клипы от bdhaas – например, самое первое PvP-убийство."
+ },
+ "dd2a503d4187": {
+  "en": "“First PvP kill”",
+  "ru": "«Первое PvP-убийство»"
+ },
+ "33adba6ccd00": {
+  "en": "Share your clips",
+  "ru": "Поделитесь своими клипами"
+ },
+ "924a66f54d73": {
+  "en": "Recording and sharing videos is welcome",
+  "ru": "Записывать и выкладывать видео можно и нужно"
+ },
+ "aaa6dc1bcfee": {
+  "en": "Post them on Discord",
+  "ru": "Выложите в Discord"
+ },
+ "82201a15627d": {
+  "en": "Screenshots, highlights and full-length POV recordings go in <b>#screenshots-and-clips</b> on the Discord server. After the 12 December test event players already shared theirs there – we'd love to see yours.",
+  "ru": "Скриншоты, яркие моменты и полные записи от первого лица – в канал <b>#screenshots-and-clips</b> на Discord-сервере. После тестового ивента 12 декабря игроки уже делились там своими – будем рады увидеть и ваши."
+ },
+ "d65402e8a0f4": {
+  "en": "Open Discord",
+  "ru": "Открыть Discord"
+ },
+ "1c478f4a965c": {
+  "en": "Or upload them in the survey",
+  "ru": "Или загрузите их в опросе"
+ },
+ "20fe883076fc": {
+  "en": "Played the test event? The survey ends with an optional upload box: show us bugs or your best moments.",
+  "ru": "Играли в тестовом ивенте? В конце опроса есть необязательное поле для загрузки: покажите нам баги или лучшие моменты."
+ },
+ "e3d887a9a57b": {
+  "en": "Images and short videos, max 10 MB per file, up to 5 files.",
+  "ru": "Изображения и короткие видео, до 10 МБ на файл, не больше 5 файлов."
+ },
+ "c8bc71db5898": {
+  "en": "Anonymous, and only seen by the mod team.",
+  "ru": "Анонимно, файлы видит только команда мода."
+ },
+ "92b585a899ec": {
+  "en": "Bigger file? Paste a YouTube or Medal link in the text box instead.",
+  "ru": "Файл больше? Вставьте ссылку на YouTube или Medal в текстовое поле."
+ },
+ "74d027e6008b": {
+  "en": "Record and share as much as you like – just don't re-upload the mod files themselves.",
+  "ru": "Записывайте и выкладывайте сколько угодно – только не перезаливайте сами файлы мода."
+ },
+ "ae1299b81090": {
+  "en": "Logo and banners for videos, streams and posts",
+  "ru": "Логотип и баннеры для видео, стримов и постов"
+ },
+ "b901921d2574": {
+  "en": "Mod logo",
+  "ru": "Логотип мода"
+ },
+ "2f12e9401321": {
+  "en": "The round mod logo, as used in the site header and on the survey.",
+  "ru": "Круглый логотип мода – тот же, что в шапке сайта и в опросе."
+ },
+ "a479c9c34e87": {
+  "en": "Download",
+  "ru": "Скачать"
+ },
+ "2015379e8456": {
+  "en": "Wide banner",
+  "ru": "Широкий баннер"
+ },
+ "fba2255aac09": {
+  "en": "Title artwork with a T-72 and a Mi-28 – for headers and channel art.",
+  "ru": "Титульный арт с Т-72 и Ми-28 – для шапок и оформления каналов."
+ },
+ "ba8ee5aea527": {
+  "en": "Social card",
+  "ru": "Карточка для соцсетей"
+ },
+ "61714c59179e": {
+  "en": "The same artwork in link-preview format – for Discord, forums and social posts.",
+  "ru": "Тот же арт в формате превью ссылки – для Discord, форумов и соцсетей."
+ },
+ "f8ac6ce199ce": {
+  "en": "<b>Using these?</b> Please name the mod as <b>Antistasi Ultimate – PvP &amp; PvE</b> by bdhaas and link the <a href=\"https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181\">Steam Workshop page</a> or the <a href=\"https://discord.gg/U7F3rzHfPR\">Discord</a>. It is a fan-made mod based on Antistasi Ultimate by the Antistasi Ultimate Team &amp; the Official Antistasi Community – not affiliated with or endorsed by Bohemia Interactive or the Antistasi / Antistasi Ultimate teams. The banner and social card include the Antistasi Ultimate Community emblem.",
+  "ru": "<b>Используете эти материалы?</b> Пожалуйста, указывайте мод как <b>Antistasi Ultimate – PvP &amp; PvE</b> от bdhaas и давайте ссылку на <a href=\"https://steamcommunity.com/sharedfiles/filedetails/?id=3853487181\">страницу в Steam Workshop</a> или на <a href=\"https://discord.gg/U7F3rzHfPR\">Discord</a>. Это фанатский мод на основе Antistasi Ultimate от Antistasi Ultimate Team и Official Antistasi Community – он не связан с Bohemia Interactive и командами Antistasi / Antistasi Ultimate и не одобрен ими. На баннере и карточке для соцсетей есть эмблема Antistasi Ultimate Community."
+ },
+ "2309c21934b8": {
+  "en": "Need the screenshots in full size? Open any shot in the gallery above – the lightbox shows the 1280×720 original.",
+  "ru": "Нужны скриншоты в полном размере? Откройте любой кадр в галерее выше – в окне просмотра показан оригинал 1280×720."
+ },
+ "8b09b663b7f1": {
+  "en": "Mi-24 gunship on the grass, rotors turning",
+  "ru": ""
+ },
+ "1cdf2cd7e061": {
+  "en": "T-90 tank firing, muzzle dust cloud",
+  "ru": ""
+ },
+ "bf2f64f16735": {
+  "en": "T-90 driving through an industrial town street",
+  "ru": ""
+ },
+ "97cf14b88039": {
+  "en": "Rebel squad at their flagpole HQ",
+  "ru": ""
+ },
+ "00378a201473": {
+  "en": "Grad rocket battery lined up in a field",
+  "ru": ""
+ },
+ "15d58a1a58c3": {
+  "en": "Radio truck with a dish, the mobile respawn point",
+  "ru": ""
+ },
+ "997abce7c66e": {
+  "en": "Occupant deal camp with tents, yellow trucks and smoke",
+  "ru": ""
+ },
+ "99062b2aaf1a": {
+  "en": "Burning occupant outpost with black smoke and a watchtower",
+  "ru": ""
+ },
+ "e8f74a8b9d13": {
+  "en": "Green pickup on a forest road",
+  "ru": ""
+ },
+ "9fa674121211": {
+  "en": "Chinook slinging an upgrade module over the countryside",
+  "ru": ""
+ },
+ "8284312c5faa": {
+  "en": "Factory with three installed upgrade modules, helipad and vehicles",
+  "ru": ""
+ },
+ "866b1fe11333": {
+  "en": "Round Antistasi Ultimate PvP &amp; PvE mod logo",
+  "ru": ""
+ },
+ "763ced0f96bc": {
+  "en": "Banner: Antistasi Ultimate PvP &amp; PvE, a tank and a helicopter, rebels against rebels",
+  "ru": ""
+ },
+ "6f6346150e0f": {
+  "en": "Social card with the Antistasi Ultimate PvP &amp; PvE title artwork",
+  "ru": ""
+ },
+ "8aa09199de58": {
+  "en": "Media – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
+ "7d188e15c922": {
+  "en": "The plan",
+  "ru": "План"
+ },
+ "0542dac667c8": {
+  "en": "Where Antistasi Ultimate – PvP &amp; PvE came from and where it is going: the next event, the full release and the campaign.",
+  "ru": "Откуда пришёл Antistasi Ultimate – PvP &amp; PvE и куда он движется: следующий ивент, полный релиз и кампания."
+ },
+ "1e734a3a7d5b": {
+  "en": "Full release: Feb 2027",
+  "ru": "Полный релиз: фев 2027"
+ },
+ "f582e20e72a9": {
+  "en": "Coming up",
+  "ru": "Что дальше"
+ },
+ "e109a087152b": {
+  "en": "Dates can still change – Discord always has the latest",
+  "ru": "Даты ещё могут измениться – актуальное всегда в Discord"
+ },
+ "751e9487b1e0": {
+  "en": "16 Jan 2027 · not confirmed",
+  "ru": "16 янв 2027 · не подтверждено"
+ },
+ "58ffa79bba32": {
+  "en": "Round two: Rebels 1 vs Rebels 2 with the test-event fixes and your survey feedback. The date is planned but not confirmed yet.",
+  "ru": "Второй раунд: Rebels 1 против Rebels 2 с исправлениями после теста и учётом опроса. Дата запланирована, но ещё не подтверждена."
+ },
+ "bc2a9c778531": {
+  "en": "Event details",
+  "ru": "Подробнее об ивенте"
+ },
+ "05d18170998c": {
+  "en": "February 2027",
+  "ru": "Февраль 2027"
+ },
+ "bdbf83991dbb": {
+  "en": "Full release",
+  "ru": "Полный релиз"
+ },
+ "abf724b42026": {
+  "en": "The full version of Antistasi Ultimate – PvP &amp; PvE on the Steam Workshop.",
+  "ru": "Полная версия Antistasi Ultimate – PvP &amp; PvE в Steam Workshop."
+ },
+ "237c737b43b1": {
+  "en": "From the full release",
+  "ru": "С полного релиза"
+ },
+ "5d95a7a3e2f8": {
+  "en": "The campaign",
+  "ru": "Кампания"
+ },
+ "e260ad888807": {
+  "en": "A real, persistent campaign between the two rebel factions – session after session on the same war.",
+  "ru": "Настоящая постоянная кампания между двумя фракциями повстанцев – сессия за сессией в одной войне."
+ },
+ "0236bc23b2bb": {
+  "en": "Join to take part",
+  "ru": "Вступайте, чтобы участвовать"
+ },
+ "018514a3d58a": {
+  "en": "Timeline",
+  "ru": "Хронология"
+ },
+ "0c0ae2fd5265": {
+  "en": "From the first build to the full release",
+  "ru": "От первой сборки до полного релиза"
+ },
+ "147582fff3d6": {
+  "en": "Oct 2026 · or earlier",
+  "ru": "окт 2026 · или раньше"
+ },
+ "81806c60c33b": {
+  "en": "The project starts",
+  "ru": "Начало проекта"
+ },
+ "a9a7b8337d1e": {
+  "en": "Work on a PvP & PvE version of Antistasi Ultimate begins. By 3 October 2026 the first build with two rebel factions on Chernarus 2020 was already running – the groundwork started even earlier.",
+  "ru": "Начинается работа над PvP & PvE-версией Antistasi Ultimate. К 3 октября 2026 уже работала первая сборка с двумя фракциями повстанцев на Chernarus 2020 – а подготовка началась ещё раньше."
+ },
+ "82d27e2f2ed3": {
+  "en": "8 Nov · V0.07",
+  "ru": "8 ноя · V0.07"
+ },
+ "ec5658037186": {
+  "en": "Two fully separate rebel factions",
+  "ru": "Две полностью раздельные фракции"
+ },
+ "0ed9a5e6bed3": {
+  "en": "Own commander, saves and win/loss per faction; exploit fixes (faction data private, flag race closed, separate unlock balance); two black-market dealers.",
+  "ru": "Свой командир, сохранения и победа/поражение для каждой фракции; исправлены эксплойты (данные фракций скрыты, гонка за флаг закрыта, раздельный баланс разблокировок); два торговца чёрного рынка."
+ },
+ "39926fd9d53f": {
+  "en": "9–11 Nov",
+  "ru": "9–11 ноя"
+ },
+ "05ec5fc245ab": {
+  "en": "Big automated code audits",
+  "ru": "Большие автоматические аудиты кода"
+ },
+ "ec82cb3304d6": {
+  "en": "15 bug rounds – round 1 alone: 81 bugs confirmed, 77 fixed.",
+  "ru": "15 раундов охоты на баги – только в первом: 81 баг подтверждён, 77 исправлено."
+ },
+ "31dcc5c3fb20": {
+  "en": "Nov · V0.08",
+  "ru": "ноя · V0.08"
+ },
+ "3ffa4e3b78e2": {
+  "en": "480+ bugs fixed",
+  "ru": "Исправлено 480+ багов"
+ },
+ "67158eb4a585": {
+  "en": "4 more bug hunts, 122 bugs fixed – 480+ across 15 hunts overall. Every version passes an automatic multiplayer test: dedicated server and headless clients, full game, save/load, captures, win and loss.",
+  "ru": "Ещё 4 охоты на баги, 122 исправления – всего 480+ за 15 охот. Каждая версия проходит автоматический мультиплеерный тест: выделенный сервер и headless-клиенты, полная игра, сохранение/загрузка, захваты, победа и поражение."
+ },
+ "77267bc24d73": {
+  "en": "Fairer PvP",
+  "ru": "Более честный PvP"
+ },
+ "0c7c2ed2fa2f": {
+  "en": "Weekly update: undercover players no longer visible on the map to the other faction; work on server performance under heavy load.",
+  "ru": "Еженедельное обновление: игроки под прикрытием больше не видны на карте другой фракции; работа над производительностью сервера под нагрузкой."
+ },
+ "759b4151fdfe": {
+  "en": "21 Nov · V0.09",
+  "ru": "21 ноя · V0.09"
+ },
+ "11bef7e75934": {
+  "en": "Antistasi Ultimate v12.4.2",
+  "ru": "Antistasi Ultimate v12.4.2"
+ },
+ "c52df2890a7e": {
+  "en": "Merged the newest Antistasi Ultimate and made the new features work with two rebel factions; 45 bugs fixed in two follow-up hunts.",
+  "ru": "Слияние с новейшей версией Antistasi Ultimate, новые функции адаптированы под две фракции повстанцев; 45 багов исправлено в двух следующих охотах."
+ },
+ "b548da145537": {
+  "en": "Dec · V0.48",
+  "ru": "дек · V0.48"
+ },
+ "1f0f19afbbab": {
+  "en": "Test-event build “AtiPVPVETEST”",
+  "ru": "Сборка для ивента «AtiPVPVETEST»"
+ },
+ "77622446eed9": {
+  "en": "First release: equal areas, start garage, unlocked start weapons, limited AA, Petros with 3 lives.",
+  "ru": "Первый выпуск: равные территории, стартовый гараж, открытое стартовое оружие, ограниченная ПВО, Петрос с 3 жизнями."
+ },
+ "ee7db80e0ae9": {
+  "en": "11 Dec · V0.51",
+  "ru": "11 дек · V0.51"
+ },
+ "445b36649856": {
+  "en": "Final bug hunt – 34 bugs fixed",
+  "ru": "Финальная охота – 34 бага исправлено"
+ },
+ "f22e92197f61": {
+  "en": "Game master role as Zeus, stability fixes.",
+  "ru": "Роль гейм-мастера в Zeus, исправления стабильности."
+ },
+ "e4f10bc813d0": {
+  "en": "12 Dec · V0.52+",
+  "ru": "12 дек · V0.52+"
+ },
+ "8ebe1457fb91": {
+  "en": "Event-day updates",
+  "ru": "Обновления в день ивента"
+ },
+ "8159c5d3d84f": {
+  "en": "Armour pack in the start garage, Petros only hurt by bullets, 5 start modules, event warnings in chat, 20 Igla + 40 missiles, green slots reserved for signed-up players; later an extra factory, TFAR long-range radio, 200 HR, support trucks and lighter gear.",
+  "ru": "Бронетехника в стартовом гараже, Петрос уязвим только для пуль, 5 стартовых модулей, предупреждения о событиях в чате, 20 «Игл» + 40 ракет, зелёные слоты для записавшихся; затем дополнительный завод, дальняя рация TFAR, 200 HR, машины обеспечения и облегчённое снаряжение."
+ },
+ "f72870cccc75": {
+  "en": "First test event",
+  "ru": "Первый тестовый ивент"
+ },
+ "edd1f135da2d": {
+  "en": "Rebels 1 vs Rebels 2 on Chernarus 2020 – about four hours of war.",
+  "ru": "Rebels 1 против Rebels 2 на Chernarus 2020 – около четырёх часов войны."
+ },
+ "bc981983e7f5": {
+  "en": "Next",
+  "ru": "Далее"
+ },
+ "527fea717f47": {
+  "en": "Post-event fixes",
+  "ru": "Исправления после ивента"
+ },
+ "cfe71acd2393": {
+  "en": "In the works: bought crates and empty vehicles no longer showing on the enemy's map, Petros staying put during an HQ move, rebel airbases shown in the owner's colour, a radio truck refill fix and more.",
+  "ru": "В работе: купленные ящики и пустая техника больше не видны на карте противника, Петрос не уходит при переносе штаба, аэродромы повстанцев в цвете владельца, исправление пополнения радиомашины и другое."
+ },
+ "971a7558508b": {
+  "en": "Second event",
+  "ru": "Второй ивент"
+ },
+ "d4bc2313d1cd": {
+  "en": "The next community event, with the fixes from the test event and your survey feedback.",
+  "ru": "Следующий ивент сообщества – с исправлениями после тестового ивента и с учётом ваших ответов в опросе."
+ },
+ "a7e503fde8c5": {
+  "en": "Feb 2027",
+  "ru": "фев 2027"
+ },
+ "62649f120bcf": {
+  "en": "Full release + the campaign",
+  "ru": "Полный релиз + кампания"
+ },
+ "d1387e20544a": {
+  "en": "The full release of Antistasi Ultimate – PvP & PvE, and the start of the real campaign between the two rebel factions.",
+  "ru": "Полный релиз Antistasi Ultimate – PvP & PvE и старт настоящей кампании между двумя фракциями повстанцев."
+ },
+ "9ff024a3a79d": {
+  "en": "The mod is in alpha / test stage – bugs are expected. Report them in #bug-reports on Discord (what + where, with a screenshot or RPT log).",
+  "ru": "Мод на стадии альфы / тестирования – баги ожидаемы. Сообщайте о них в #bug-reports в Discord (что + где, со скриншотом или RPT-логом)."
+ },
+ "8569863128d6": {
+  "en": "Roadmap – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ }
+}
