@@ -79,6 +79,10 @@
   "en": "How to join",
   "ru": "Как присоединиться"
  },
+ "e8c12e458318": {
+  "en": "Event feedback",
+  "ru": "Отзывы об ивенте"
+ },
  "5d12bd53552c": {
   "en": "Play",
   "ru": "Играть"
@@ -1079,6 +1083,334 @@
   "en": "FAQ – Antistasi Ultimate PvP &amp; PvE",
   "ru": ""
  },
+ "8ab43f265893": {
+  "en": "Test event #1 · 12 December 2026",
+  "ru": "Тестовый ивент №1 · 12 декабря 2026"
+ },
+ "a72c6ec9733f": {
+  "en": "What you told us",
+  "ru": "Что вы нам сказали"
+ },
+ "9a9bb3955291": {
+  "en": "After the first PvP &amp; PvE test event, the players got a short survey. 8 of them answered – anonymously, in English and Russian. Here is everything we learned, the good and the bad.",
+  "ru": "После первого тестового ивента PvP &amp; PvE игроки получили короткий опрос. Ответили 8 человек – анонимно, на английском и русском. Здесь всё, что мы узнали, хорошее и плохое."
+ },
+ "fca77b7e3a12": {
+  "en": "At a glance",
+  "ru": "Коротко"
+ },
+ "4a1632ddb6f9": {
+  "en": "The numbers that matter most",
+  "ru": "Самые важные цифры"
+ },
+ "b6299d51dd95": {
+  "en": "would recommend it to a friend (0–10)",
+  "ru": "порекомендовали бы другу (0–10)"
+ },
+ "5d925bc3fb88": {
+  "en": "want to join a full campaign",
+  "ru": "хотят участвовать в полной кампании"
+ },
+ "7e45ab3d59d2": {
+  "en": "will join the next event (1 maybe)",
+  "ru": "придут на следующий ивент (1 – возможно)"
+ },
+ "f1afbc3931bf": {
+  "en": "getting ready was easy",
+  "ru": "подготовка была лёгкой"
+ },
+ "f0863bf41281": {
+  "en": "<b>Short version:</b> the rivalry between two player teams is what people liked most – one player called it “exactly what Antistasi needed”. Joining went smoothly and the server held up. The biggest wishes: <b>more fights against the other team</b>, <b>clearer goals</b>, and <b>AI that does not soak up a whole magazine</b>.",
+  "ru": "<b>Коротко:</b> больше всего понравилось противостояние двух команд игроков – один игрок назвал его «тем, что нужно было Antistasi». Подключение прошло гладко, сервер выдержал. Главные пожелания: <b>больше боёв с другой командой</b>, <b>более понятные цели</b> и <b>ИИ, который не выдерживает целый магазин</b>."
+ },
+ "126cb9322689": {
+  "en": "Scores",
+  "ru": "Оценки"
+ },
+ "89a4fb65b3ab": {
+  "en": "Average of 8 answers, 1 = bad, 5 = great",
+  "ru": "Среднее из 8 ответов, 1 – плохо, 5 – отлично"
+ },
+ "c1aa2730e624": {
+  "en": "Getting ready (mods, server, TeamSpeak)",
+  "ru": "Подготовка (моды, сервер, TeamSpeak)"
+ },
+ "cd946e65afb3": {
+  "en": "Server performance",
+  "ru": "Работа сервера"
+ },
+ "96869ebed117": {
+  "en": "Your own FPS",
+  "ru": "Ваш FPS"
+ },
+ "ade92f1355d0": {
+  "en": "The gameplay loop",
+  "ru": "Игровой цикл"
+ },
+ "33fffc98cfa3": {
+  "en": "How fair the teams were",
+  "ru": "Честность команд"
+ },
+ "12d24e1f9f08": {
+  "en": "Knowing what your team should do next",
+  "ru": "Понимание, что делать команде дальше"
+ },
+ "2fd1479c7066": {
+  "en": "The Spy",
+  "ru": "Шпион"
+ },
+ "143900cef4a9": {
+  "en": "Upgrade modules",
+  "ru": "Модули улучшений"
+ },
+ "f8c1bb53b4c6": {
+  "en": "The basics work: joining, performance and the core loop all score 4 or higher. The new systems – the Spy and the upgrade modules – score lowest, mostly because players did not understand what they are for.",
+  "ru": "Основа работает: подключение, производительность и основной цикл получили 4 и выше. Новые системы – шпион и модули улучшений – оценены ниже всего, в основном потому, что игроки не поняли, зачем они нужны."
+ },
+ "90eef613042c": {
+  "en": "Balance",
+  "ru": "Баланс"
+ },
+ "983ddcc5afb6": {
+  "en": "PvP vs PvE, money and the ping system",
+  "ru": "PvP и PvE, деньги и система пингов"
+ },
+ "75e77438785e": {
+  "en": "The PvP / PvE mix was…",
+  "ru": "Баланс PvP / PvE был…"
+ },
+ "f4d80b9d0afd": {
+  "en": "Too much PvE – I wanted more fights with the other team",
+  "ru": "Слишком много PvE – хотелось больше боёв с другой командой"
+ },
+ "6e36cfd81f66": {
+  "en": "Just right",
+  "ru": "В самый раз"
+ },
+ "7ae703226daa": {
+  "en": "Money and resources",
+  "ru": "Деньги и ресурсы"
+ },
+ "4304ce61ef9f": {
+  "en": "About right",
+  "ru": "В самый раз"
+ },
+ "e4e6247c2449": {
+  "en": "Too much – nothing felt valuable",
+  "ru": "Слишком много – ничего не ценилось"
+ },
+ "3bb9b8e85cc1": {
+  "en": "Don't know",
+  "ru": "Не знаю"
+ },
+ "535522b4549d": {
+  "en": "The ping system was…",
+  "ru": "Система пингов была…"
+ },
+ "ff41ef2eff30": {
+  "en": "Too much info – hiding was impossible",
+  "ru": "Слишком много информации – невозможно спрятаться"
+ },
+ "92e5f0505ea3": {
+  "en": "Didn't notice it",
+  "ru": "Не заметил"
+ },
+ "cdc048e634b6": {
+  "en": "What we heard",
+  "ru": "Что мы услышали"
+ },
+ "0d69bf2b1120": {
+  "en": "The themes that came back most",
+  "ru": "Темы, которые повторялись чаще всего"
+ },
+ "c44725648e4e": {
+  "en": "More PvP",
+  "ru": "Больше PvP"
+ },
+ "e4d1703fb8a6": {
+  "en": "5 of 8 wanted more fights against the other rebel team and less time against the AI.",
+  "ru": "5 из 8 хотели больше боёв с другой командой повстанцев и меньше – с ИИ."
+ },
+ "cce82540da2d": {
+  "en": "AI that takes too many hits",
+  "ru": "ИИ выдерживает слишком много"
+ },
+ "de0c50fc9d9f": {
+  "en": "Three players said enemy AI survived far too many hits – up to 20 machine-gun rounds.",
+  "ru": "Трое игроков сказали, что вражеский ИИ выдерживает слишком много попаданий – до 20 пуль из пулемёта."
+ },
+ "9228e275c0d6": {
+  "en": "Clearer goals",
+  "ru": "Более понятные цели"
+ },
+ "774eee2bea9b": {
+  "en": "“Did you know what your team should do next?” scored 3.4. Players asked for clearer tasks, fewer points on the map and better use of the commander.",
+  "ru": "«Понимали ли вы, что делать команде дальше?» – 3.4. Игроки просят более понятные задачи, меньше точек на карте и лучшее использование командира."
+ },
+ "dba8681257a4": {
+  "en": "Explain the new systems",
+  "ru": "Объяснить новые системы"
+ },
+ "ffb8a662ef79": {
+  "en": "The Spy, the modules and vehicle insurance were often unclear – also because the explanation was not in Russian. Two players could not work out what modules are for.",
+  "ru": "Шпион, модули и страховка техники часто были непонятны – в том числе потому, что объяснение не было на русском. Двое игроков не поняли, зачем нужны модули."
+ },
+ "95ed2a35fc31": {
+  "en": "Too much at the start",
+  "ru": "Слишком много на старте"
+ },
+ "7fa4807efccb": {
+  "en": "Some felt the start pack was too generous – especially the vehicles. Three said money was so plentiful that nothing felt valuable.",
+  "ru": "Некоторым стартовый набор показался слишком щедрым – особенно техника. Трое сказали, что денег было так много, что ничего не ценилось."
+ },
+ "95b21053d905": {
+  "en": "What people loved",
+  "ru": "Что понравилось"
+ },
+ "3575efc29fcb": {
+  "en": "The PvP rivalry, the assault on the north-east airfield, the team commander and team chat on Discord got the best marks.",
+  "ru": "Противостояние PvP, штурм северо-восточного аэродрома, командир команды и командный чат в Discord получили лучшие оценки."
+ },
+ "07a8bbfefcd5": {
+  "en": "Bugs you reported",
+  "ru": "Баги, о которых вы сообщили"
+ },
+ "9a9ea810df45": {
+  "en": "And where they stand now",
+  "ru": "И их текущий статус"
+ },
+ "20dad0893c61": {
+  "en": "Fixed – next update",
+  "ru": "Исправлено – в следующем обновлении"
+ },
+ "7d7659d3a28e": {
+  "en": "The other team could see our loot crate on their map.",
+  "ru": "Другая команда видела наш ящик с лутом на своей карте."
+ },
+ "2bbde75467a1": {
+  "en": "A commander could not give teammates the member role for restricted weapons – only an admin could.",
+  "ru": "Командир не мог дать участникам роль member для ограниченного оружия – только админ."
+ },
+ "2e5e4076babc": {
+  "en": "Looking into it",
+  "ru": "Изучаем"
+ },
+ "b59cd4f7a49d": {
+  "en": "Money the commander sends to one player is split over all players – the enemy team included.",
+  "ru": "Деньги, которые командир отправляет одному игроку, делятся между всеми игроками – включая врагов."
+ },
+ "fc7ca16948e0": {
+  "en": "The loot crate would not load into a vehicle, and bodies ended up under the crate instead of in it.",
+  "ru": "Ящик с лутом не грузился в технику, а тела оказывались под ящиком, а не в нём."
+ },
+ "820bc003c99d": {
+  "en": "A loot crate on a helicopter rope hit and brought down the helicopter.",
+  "ru": "Ящик с лутом на тросе вертолёта ударил и сбил вертолёт."
+ },
+ "9860e55aa33f": {
+  "en": "Planning the next sessions",
+  "ru": "Планирование следующих сессий"
+ },
+ "8ed8e9f1f3b8": {
+  "en": "When you can play, how long, and what first",
+  "ru": "Когда вы можете играть, как долго и что в первую очередь"
+ },
+ "da3d7ad56fa6": {
+  "en": "Best days",
+  "ru": "Лучшие дни"
+ },
+ "17063c506b81": {
+  "en": "Saturday",
+  "ru": "Суббота"
+ },
+ "bc5dd045b862": {
+  "en": "Sunday",
+  "ru": "Воскресенье"
+ },
+ "d166e844a3f3": {
+  "en": "Friday",
+  "ru": "Пятница"
+ },
+ "5fa4def9513c": {
+  "en": "Weekday evening",
+  "ru": "Будний вечер"
+ },
+ "580de3ef40cd": {
+  "en": "Session length",
+  "ru": "Длина сессии"
+ },
+ "2046e49e33c0": {
+  "en": "2 hours",
+  "ru": "2 часа"
+ },
+ "63d26e829107": {
+  "en": "3 hours",
+  "ru": "3 часа"
+ },
+ "7b47150d431d": {
+  "en": "4 hours",
+  "ru": "4 часа"
+ },
+ "d096477f3ec2": {
+  "en": "5 hours or more",
+  "ru": "5 часов и больше"
+ },
+ "69a4a2d9661f": {
+  "en": "Improve ONE thing first",
+  "ru": "Улучшить ОДНО в первую очередь"
+ },
+ "8b217e5eb5a6": {
+  "en": "Fix bugs",
+  "ru": "Исправить баги"
+ },
+ "a6baee41f12d": {
+  "en": "Clear objectives &amp; structure",
+  "ru": "Чёткие цели и структура"
+ },
+ "e52ba32602eb": {
+  "en": "More content",
+  "ru": "Больше контента"
+ },
+ "d2239e012c43": {
+  "en": "Economy &amp; vehicles",
+  "ru": "Экономика и техника"
+ },
+ "13bdd9860888": {
+  "en": "What we look at next",
+  "ru": "Что мы рассмотрим дальше"
+ },
+ "79e11a35c7f7": {
+  "en": "Based on your answers",
+  "ru": "На основе ваших ответов"
+ },
+ "ad9cbc91a627": {
+  "en": "<b>Bugs first</b> – the most-picked answer. Two of the reported bugs are already fixed for the next update.",
+  "ru": "<b>Сначала баги</b> – самый частый ответ. Два из найденных багов уже исправлены для следующего обновления."
+ },
+ "0e8a6fa054e9": {
+  "en": "<b>More pressure between the two teams</b>, so PvP happens more often.",
+  "ru": "<b>Больше давления между командами</b>, чтобы PvP случался чаще."
+ },
+ "c89318482835": {
+  "en": "<b>Enemy AI that dies when it is hit properly.</b>",
+  "ru": "<b>Вражеский ИИ, который умирает от нормальных попаданий.</b>"
+ },
+ "3e42edb13593": {
+  "en": "<b>Clearer goals</b> and better in-game explanations of the Spy, modules and insurance – in Russian too.",
+  "ru": "<b>Более понятные цели</b> и лучшие объяснения шпиона, модулей и страховки в игре – в том числе на русском."
+ },
+ "65f3080818b2": {
+  "en": "<b>A weekend slot of about 3–4 hours</b> for the next event.",
+  "ru": "<b>Выходные, примерно 3–4 часа</b> для следующего ивента."
+ },
+ "56355eb936fc": {
+  "en": "Thank you to everyone who played and answered – this is exactly the feedback the mod needs. Missed the survey or have more to say? Tell us on the Discord.",
+  "ru": "Спасибо всем, кто играл и ответил – это именно та обратная связь, которая нужна моду. Пропустили опрос или хотите добавить? Напишите нам в Discord."
+ },
+ "75e3adce1ffe": {
+  "en": "See the roadmap",
+  "ru": "Смотреть дорожную карту"
+ },
  "78851832d4b2": {
   "en": "Gameplay &amp; features",
   "ru": "Геймплей и возможности"
@@ -1150,10 +1482,6 @@
  "a440c8981ad7": {
   "en": "<b>Your faction is locked.</b> The faction you join first is yours. Taking a slot of the other faction later sends you back to the lobby – only an admin can reset it.",
   "ru": "<b>Фракция закрепляется.</b> Фракция, за которую вы зашли впервые, остаётся вашей. Если позже занять слот другой фракции, вас вернёт в лобби – сбросить это может только админ."
- },
- "ade92f1355d0": {
-  "en": "The gameplay loop",
-  "ru": "Игровой цикл"
  },
  "9e16144daa05": {
   "en": "From a flag and an old man to the last faction standing",
@@ -1390,10 +1718,6 @@
  "30d01335c51b": {
   "en": "The backup: wipe out the deal and armed smugglers in civilian cars chase the module.",
   "ru": "Подкрепление: уничтожьте сделку – и вооружённые контрабандисты на гражданских машинах погонятся за модулем."
- },
- "143900cef4a9": {
-  "en": "Upgrade modules",
-  "ru": "Модули улучшения"
  },
  "4a7ef1d925d7": {
   "en": "Tow it, sling it, install it – and defend it",
