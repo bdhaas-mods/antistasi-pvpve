@@ -1347,6 +1347,10 @@
   "en": "Insurance: a double click can no longer approve twice, and old request boxes close.",
   "ru": "Страховка: двойной клик больше не одобряет дважды, старые окна запросов закрываются."
  },
+ "88eadbd0a30d": {
+  "en": "“Share faction money” no longer pays players of the other team – only your own team members get a share.",
+  "ru": "«Поделиться деньгами фракции» больше не платит игрокам другой команды – долю получают только участники своей команды."
+ },
  "0e51013b0873": {
   "en": "Airbases held by a team now show that team's colour and name.",
   "ru": "Аэродромы, которые держит команда, теперь показывают её цвет и название."

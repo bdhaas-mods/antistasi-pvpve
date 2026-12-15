@@ -918,5 +918,6 @@
  "468bc882bee0": "保险申请会发给指挥官和管理员。Shift+Y = 同意并从此自动批准，Shift+N = 关闭自动批准。",
  "823f83e075c8": "新的开局选择：“Event start”（装备和半张地图，与 12 月 12 日相同）或“Fresh start”（正常的 Antistasi 流程）。",
  "4486a38a84b9": "购买无线电卡车或从车库取出时，它的使用次数是满的。",
- "3f5580afeefd": "“Collect loot” 现在也会清空 Performance Overhaul 模组的尸体箱。"
+ "3f5580afeefd": "“Collect loot” 现在也会清空 Performance Overhaul 模组的尸体箱。",
+ "88eadbd0a30d": "“分享阵营资金”不再发给另一支队伍的玩家——只有你自己队伍的成员才能分到。"
 }

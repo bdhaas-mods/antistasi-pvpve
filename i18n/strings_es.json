@@ -918,5 +918,6 @@
  "468bc882bee0": "Las solicitudes de seguro van al comandante y a los admins. Shift+Y = sí y aceptar automáticamente a partir de ahora, Shift+N = aceptación automática desactivada.",
  "823f83e075c8": "Nueva elección de inicio: “Event start” (equipo y medio mapa, como el 12 de diciembre) o “Fresh start” (una partida normal de Antistasi).",
  "4486a38a84b9": "El camión de radio tiene todos sus usos al comprarlo o sacarlo del garaje.",
- "3f5580afeefd": "“Collect loot” también vacía las cajas de cadáveres del mod Performance Overhaul."
+ "3f5580afeefd": "“Collect loot” también vacía las cajas de cadáveres del mod Performance Overhaul.",
+ "88eadbd0a30d": "«Compartir dinero de la facción» ya no paga a jugadores del otro equipo – solo los miembros de tu equipo reciben una parte."
 }
