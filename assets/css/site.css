@@ -609,3 +609,8 @@ a.fig-media:hover img { transform: scale(1.04); }
 @media (prefers-reduced-motion: reduce) { .fb-fill { animation: none; } }
 .fb-row.fb-novals { grid-template-columns: 1fr; grid-template-areas: "label" "track"; }
 .fb-stat b span { display: inline; margin: 0; font: inherit; color: inherit; }
+.fb-status.test { color: #9cc4f0; border-color: rgba(74,143,224,.55); background: var(--blue-dim); }
+.fb-status.test::before { content: "⚙ "; }
+.fb-changes { margin-bottom: 6px; }
+.fb-changes li { color: var(--text-2); margin-bottom: 8px; }
+.fb-changes .fb-status { margin-left: 8px; padding: 2px 8px; font-size: 12px; vertical-align: 1px; }

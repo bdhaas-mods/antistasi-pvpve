@@ -1315,6 +1315,94 @@
   "en": "A loot crate on a helicopter rope hit and brought down the helicopter.",
   "ru": "Ящик с лутом на тросе вертолёта ударил и сбил вертолёт."
  },
+ "57669be39eb5": {
+  "en": "What we changed so far",
+  "ru": "Что мы уже изменили"
+ },
+ "674c5be2cd09": {
+  "en": "Since the 12 December test event – all of it comes in the next update",
+  "ru": "После тестового ивента 12 декабря – всё это войдёт в следующее обновление"
+ },
+ "1de9526f456e": {
+  "en": "Bug fixes",
+  "ru": "Исправления багов"
+ },
+ "de51848a01a6": {
+  "en": "Loot crates you bought no longer show on the other team's map.",
+  "ru": "Купленные ящики с лутом больше не видны на карте другой команды."
+ },
+ "b594524efd25": {
+  "en": "Empty vehicles no longer show on the other team's map – a vehicle only shows for your own team once someone sits in it.",
+  "ru": "Пустая техника больше не видна на карте другой команды – она появляется только для своей команды, когда в неё кто-то сел."
+ },
+ "037fa783c4af": {
+  "en": "Petros can no longer be taken into a squad and dragged across the map – he stays at the HQ.",
+  "ru": "Петроса больше нельзя взять в отряд и таскать по карте – он остаётся в штабе."
+ },
+ "d56b7bff7561": {
+  "en": "Server errors from the event logs fixed, and players who lag while the game saves are still saved.",
+  "ru": "Исправлены ошибки сервера из логов ивента, а игроки с лагами при сохранении теперь тоже сохраняются."
+ },
+ "7fc6afd86b7e": {
+  "en": "Insurance: a double click can no longer approve twice, and old request boxes close.",
+  "ru": "Страховка: двойной клик больше не одобряет дважды, старые окна запросов закрываются."
+ },
+ "0e51013b0873": {
+  "en": "Airbases held by a team now show that team's colour and name.",
+  "ru": "Аэродромы, которые держит команда, теперь показывают её цвет и название."
+ },
+ "1c18893d18a9": {
+  "en": "Capturing a location from the other team takes 180 seconds instead of 90.",
+  "ru": "Захват точки у другой команды занимает 180 секунд вместо 90."
+ },
+ "f15b608e86c5": {
+  "en": "Spot alert: enemy players are seen within 500 m (was 150 m) and the alert comes at once. Undercover enemies are spotted within 50 m.",
+  "ru": "Оповещение: вражеских игроков замечают в радиусе 500 м (было 150 м), и оповещение приходит сразу. Врагов под прикрытием замечают в радиусе 50 м."
+ },
+ "466e15140cd8": {
+  "en": "HQ informants watch 1.5 km around your HQ (was 1 km).",
+  "ru": "Информаторы штаба следят за 1,5 км вокруг штаба (было 1 км)."
+ },
+ "c0f89188e3ed": {
+  "en": "Garrisons spawn like enemy outposts: spread around the zone and inside buildings, instead of walking out of the flag one by one.",
+  "ru": "Гарнизоны появляются как вражеские блокпосты: по всей зоне и в зданиях, а не выходят от флага по одному."
+ },
+ "d8949499e3a3": {
+  "en": "New features",
+  "ru": "Новые функции"
+ },
+ "912c6c212cab": {
+  "en": "<b>Move base:</b> the commander picks a new spot on your own half of the map at Petros and the whole HQ moves. 2-hour cooldown, not while enemies are near.",
+  "ru": "<b>Перенос базы:</b> командир выбирает у Петроса новое место на своей половине карты, и весь штаб переезжает. Перезарядка 2 часа, нельзя, если рядом враги."
+ },
+ "b99ac3320d4c": {
+  "en": "Server admins get the same rights as their team's commander: money, buying, selling, missions and insurance.",
+  "ru": "Админы сервера получают те же права, что и командир своей команды: деньги, покупка, продажа, задания и страховка."
+ },
+ "bc41a2618b5c": {
+  "en": "The commander can add and remove team members.",
+  "ru": "Командир может добавлять и убирать участников команды."
+ },
+ "679462d42020": {
+  "en": "Built – being tested",
+  "ru": "Сделано – проходит проверку"
+ },
+ "468bc882bee0": {
+  "en": "Insurance requests go to the commander and admins. Shift+Y = yes and auto-accept from now on, Shift+N = auto-accept off.",
+  "ru": "Запросы на страховку идут командиру и админам. Shift+Y – да и автоодобрение дальше, Shift+N – автоодобрение выкл."
+ },
+ "823f83e075c8": {
+  "en": "New start choice: “Event start” (gear and half the map, like 12 December) or “Fresh start” (a normal Antistasi playthrough).",
+  "ru": "Новый выбор старта: «Event start» (снаряжение и полкарты, как 12 декабря) или «Fresh start» (обычное прохождение Antistasi)."
+ },
+ "4486a38a84b9": {
+  "en": "The radio truck starts with all its uses when you buy it or take it out of the garage.",
+  "ru": "Радиогрузовик получает все использования, когда его покупают или достают из гаража."
+ },
+ "3f5580afeefd": {
+  "en": "“Collect loot” also empties the corpse crates of the Performance Overhaul mod.",
+  "ru": "«Collect loot» теперь также опустошает ящики с телами из мода Performance Overhaul."
+ },
  "9860e55aa33f": {
   "en": "Planning the next sessions",
   "ru": "Планирование следующих сессий"
