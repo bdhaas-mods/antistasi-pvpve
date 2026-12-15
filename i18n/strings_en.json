@@ -1091,9 +1091,9 @@
   "en": "What you told us",
   "ru": "Что вы нам сказали"
  },
- "9a9bb3955291": {
-  "en": "After the first PvP &amp; PvE test event, the players got a short survey. 8 of them answered – anonymously, in English and Russian. Here is everything we learned, the good and the bad.",
-  "ru": "После первого тестового ивента PvP &amp; PvE игроки получили короткий опрос. Ответили 8 человек – анонимно, на английском и русском. Здесь всё, что мы узнали, хорошее и плохое."
+ "9bf21d120823": {
+  "en": "After the first PvP &amp; PvE test event, the players got a short survey. The answers came in anonymously, in English and Russian. Here is everything we learned, the good and the bad.",
+  "ru": "После первого тестового ивента PvP &amp; PvE игроки получили короткий опрос. Ответы пришли анонимно, на английском и русском. Здесь всё, что мы узнали, хорошее и плохое."
  },
  "fca77b7e3a12": {
   "en": "At a glance",
@@ -1107,13 +1107,21 @@
   "en": "would recommend it to a friend (0–10)",
   "ru": "порекомендовали бы другу (0–10)"
  },
- "5d925bc3fb88": {
-  "en": "want to join a full campaign",
+ "c756f6af1f03": {
+  "en": "Everyone",
+  "ru": "Все"
+ },
+ "e95f2017d8ec": {
+  "en": "wants to join a full campaign",
   "ru": "хотят участвовать в полной кампании"
  },
- "7e45ab3d59d2": {
-  "en": "will join the next event (1 maybe)",
-  "ru": "придут на следующий ивент (1 – возможно)"
+ "48c92d709f20": {
+  "en": "All but one",
+  "ru": "Все, кроме одного"
+ },
+ "7da4a2db6407": {
+  "en": "will join the next event",
+  "ru": "придут на следующий ивент"
  },
  "f1afbc3931bf": {
   "en": "getting ready was easy",
@@ -1127,9 +1135,9 @@
   "en": "Scores",
   "ru": "Оценки"
  },
- "89a4fb65b3ab": {
-  "en": "Average of 8 answers, 1 = bad, 5 = great",
-  "ru": "Среднее из 8 ответов, 1 – плохо, 5 – отлично"
+ "bfeebd4683c4": {
+  "en": "Average of all answers, 1 = bad, 10 = great",
+  "ru": "Среднее по всем ответам, 1 – плохо, 10 – отлично"
  },
  "c1aa2730e624": {
   "en": "Getting ready (mods, server, TeamSpeak)",
@@ -1163,9 +1171,9 @@
   "en": "Upgrade modules",
   "ru": "Модули улучшений"
  },
- "f8c1bb53b4c6": {
-  "en": "The basics work: joining, performance and the core loop all score 4 or higher. The new systems – the Spy and the upgrade modules – score lowest, mostly because players did not understand what they are for.",
-  "ru": "Основа работает: подключение, производительность и основной цикл получили 4 и выше. Новые системы – шпион и модули улучшений – оценены ниже всего, в основном потому, что игроки не поняли, зачем они нужны."
+ "4850c32f61ae": {
+  "en": "The basics work: joining, performance and the core loop all score 8 or higher. The new systems – the Spy and the upgrade modules – score lowest, mostly because players did not understand what they are for.",
+  "ru": "Основа работает: подключение, производительность и основной цикл получили 8 и выше. Новые системы – шпион и модули улучшений – оценены ниже всего, в основном потому, что игроки не поняли, зачем они нужны."
  },
  "90eef613042c": {
   "en": "Balance",
@@ -1227,41 +1235,41 @@
   "en": "More PvP",
   "ru": "Больше PvP"
  },
- "e4d1703fb8a6": {
-  "en": "5 of 8 wanted more fights against the other rebel team and less time against the AI.",
-  "ru": "5 из 8 хотели больше боёв с другой командой повстанцев и меньше – с ИИ."
+ "f83f557d7035": {
+  "en": "Most players wanted more fights against the other rebel team and less time against the AI.",
+  "ru": "Большинство игроков хотели больше боёв с другой командой повстанцев и меньше – с ИИ."
  },
  "cce82540da2d": {
   "en": "AI that takes too many hits",
   "ru": "ИИ выдерживает слишком много"
  },
- "de0c50fc9d9f": {
-  "en": "Three players said enemy AI survived far too many hits – up to 20 machine-gun rounds.",
-  "ru": "Трое игроков сказали, что вражеский ИИ выдерживает слишком много попаданий – до 20 пуль из пулемёта."
+ "99a0ed164785": {
+  "en": "Several players said enemy AI survived far too many hits – up to 20 machine-gun rounds.",
+  "ru": "Несколько игроков сказали, что вражеский ИИ выдерживает слишком много попаданий – до 20 пуль из пулемёта."
  },
  "9228e275c0d6": {
   "en": "Clearer goals",
   "ru": "Более понятные цели"
  },
- "774eee2bea9b": {
-  "en": "“Did you know what your team should do next?” scored 3.4. Players asked for clearer tasks, fewer points on the map and better use of the commander.",
-  "ru": "«Понимали ли вы, что делать команде дальше?» – 3.4. Игроки просят более понятные задачи, меньше точек на карте и лучшее использование командира."
+ "2f035e091620": {
+  "en": "“Did you know what your team should do next?” scored 6.3 out of 10. Players asked for clearer tasks, fewer points on the map and better use of the commander.",
+  "ru": "«Понимали ли вы, что делать команде дальше?» – 6.3 из 10. Игроки просят более понятные задачи, меньше точек на карте и лучшее использование командира."
  },
  "dba8681257a4": {
   "en": "Explain the new systems",
   "ru": "Объяснить новые системы"
  },
- "ffb8a662ef79": {
-  "en": "The Spy, the modules and vehicle insurance were often unclear – also because the explanation was not in Russian. Two players could not work out what modules are for.",
-  "ru": "Шпион, модули и страховка техники часто были непонятны – в том числе потому, что объяснение не было на русском. Двое игроков не поняли, зачем нужны модули."
+ "de0fab298254": {
+  "en": "The Spy, the modules and vehicle insurance were often unclear – also because the explanation was not in Russian. Some players could not work out what modules are for.",
+  "ru": "Шпион, модули и страховка техники часто были непонятны – в том числе потому, что объяснение не было на русском. Некоторые игроки не поняли, зачем нужны модули."
  },
  "95ed2a35fc31": {
   "en": "Too much at the start",
   "ru": "Слишком много на старте"
  },
- "7fa4807efccb": {
-  "en": "Some felt the start pack was too generous – especially the vehicles. Three said money was so plentiful that nothing felt valuable.",
-  "ru": "Некоторым стартовый набор показался слишком щедрым – особенно техника. Трое сказали, что денег было так много, что ничего не ценилось."
+ "e06d1b0d359b": {
+  "en": "Some felt the start pack was too generous – especially the vehicles. Several said money was so plentiful that nothing felt valuable.",
+  "ru": "Некоторым стартовый набор показался слишком щедрым – особенно техника. Несколько игроков сказали, что денег было так много, что ничего не ценилось."
  },
  "95b21053d905": {
   "en": "What people loved",
@@ -1410,6 +1418,10 @@
  "75e3adce1ffe": {
   "en": "See the roadmap",
   "ru": "Смотреть дорожную карту"
+ },
+ "8b698338e8ce": {
+  "en": "Event feedback – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
  },
  "78851832d4b2": {
   "en": "Gameplay &amp; features",

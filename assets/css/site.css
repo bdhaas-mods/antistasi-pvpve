@@ -607,3 +607,5 @@ a.fig-media:hover img { transform: scale(1.04); }
 .fb-status.open::before { content: "… "; }
 @media (max-width: 860px) { .fb-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fb-bug { grid-template-columns: 1fr; gap: 6px; } }
 @media (prefers-reduced-motion: reduce) { .fb-fill { animation: none; } }
+.fb-row.fb-novals { grid-template-columns: 1fr; grid-template-areas: "label" "track"; }
+.fb-stat b span { display: inline; margin: 0; font: inherit; color: inherit; }
