@@ -23,6 +23,10 @@
   "en": "Roadmap",
   "ru": "Roadmap"
  },
+ "6a176af0e354": {
+  "en": "Ideas",
+  "ru": "Идеи"
+ },
  "0c77aeece8c2": {
   "en": "Media",
   "ru": "Медиа"
@@ -82,6 +86,10 @@
  "e8c12e458318": {
   "en": "Event feedback",
   "ru": "Отзывы об ивенте"
+ },
+ "e5f747bba4d4": {
+  "en": "PvP Challenge – our ideas",
+  "ru": "PvP Challenge – наши идеи"
  },
  "5d12bd53552c": {
   "en": "Play",
@@ -2493,6 +2501,166 @@
  },
  "8fab814e5aa7": {
   "en": "Gameplay &amp; Features – Antistasi Ultimate PvP &amp; PvE",
+  "ru": ""
+ },
+ "3c230ca6e750": {
+  "en": "PvP Challenge · Field notes",
+  "ru": "PvP Challenge · Полевые заметки"
+ },
+ "f932b74d9fb9": {
+  "en": "Our ideas",
+  "ru": "Наши идеи"
+ },
+ "7280c26012de": {
+  "en": "The survey was clear: you want more fights between Rebels 1 and Rebels 2. These are the plans from our notebook to make the two teams meet more often. Nothing here is final – tell us what you think on Discord.",
+  "ru": "Опрос показал ясно: вы хотите больше боёв между Rebels 1 и Rebels 2. Вот планы из нашего блокнота, чтобы две команды встречались чаще. Ничего ещё не решено – расскажите нам в Discord, что вы думаете."
+ },
+ "49e43eaaf170": {
+  "en": "The battle plan",
+  "ru": "План боя"
+ },
+ "b47d5b203e49": {
+  "en": "Two rebel fronts, one contested middle",
+  "ru": "Два фронта повстанцев, один спорный центр"
+ },
+ "2402596bcd59": {
+  "en": "Rebels 1 town / outpost",
+  "ru": "Город / блокпост Rebels 1"
+ },
+ "e607febe9312": {
+  "en": "Rebels 2 town / outpost",
+  "ru": "Город / блокпост Rebels 2"
+ },
+ "bb3bc6e85f26": {
+  "en": "Occupant (NPC) town",
+  "ru": "Город оккупантов (NPC)"
+ },
+ "50c9eb9c7a12": {
+  "en": "Circled = held, defended",
+  "ru": "В круге = удерживается, защищается"
+ },
+ "ef15998dde40": {
+  "en": "Contested PvP town",
+  "ru": "Спорный PvP-город"
+ },
+ "ee6968c1dba7": {
+  "en": "Own side, own towns",
+  "ru": "Своя сторона, свои города"
+ },
+ "d1c1f98670bb": {
+  "en": "Rebels 1 start in the west, Rebels 2 in the east with their HQ. Each team builds up its own half: towns and outposts, some held and defended.",
+  "ru": "Rebels 1 начинают на западе, Rebels 2 – на востоке со своим штабом. Каждая команда развивает свою половину: города и блокпосты, часть из них удерживается и защищается."
+ },
+ "c675660602ef": {
+  "en": "Push into the middle",
+  "ru": "Наступление к центру"
+ },
+ "9fa028348c99": {
+  "en": "Between the two fronts lies a band of Occupant (NPC) towns. Both teams fight through the AI to gain ground towards the centre.",
+  "ru": "Между двумя фронтами лежит полоса городов оккупантов (NPC). Обе команды пробиваются через AI, чтобы продвинуться к центру."
+ },
+ "0d5ffff49efe": {
+  "en": "Meet at the PvP town",
+  "ru": "Встреча в PvP-городе"
+ },
+ "31241d8b700e": {
+  "en": "One town in the middle is the contested PvP objective. That is where both teams collide – and where the big fights happen.",
+  "ru": "Один город в центре – спорная PvP-цель. Там сталкиваются обе команды – и там идут большие бои."
+ },
+ "79593a85b0a3": {
+  "en": "Ideas from the notebook",
+  "ru": "Идеи из блокнота"
+ },
+ "1103e1541098": {
+  "en": "New tools and missions",
+  "ru": "Новые средства и задания"
+ },
+ "60261ed2752b": {
+  "en": "Vehicles",
+  "ru": "Техника"
+ },
+ "2dbe3b5275df": {
+  "en": "Civilian radio truck",
+  "ru": "Гражданский радиогрузовик"
+ },
+ "400b9f0e84a6": {
+  "en": "The radio truck looks like a civilian vehicle, so it can drive around without drawing every gun on the map.",
+  "ru": "Радиогрузовик выглядит как гражданская машина, поэтому может ездить, не притягивая к себе все стволы на карте."
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "ru": "Поддержка"
+ },
+ "971d921f2ae4": {
+  "en": "Smoke for pick-up",
+  "ru": "Дым для эвакуации"
+ },
+ "fba90bae0878": {
+  "en": "Need a ride out? Throw a smoke grenade and a pick-up helicopter comes in to collect your squad.",
+  "ru": "Нужно выбраться? Бросьте дымовую гранату, и вертолёт прилетит забрать ваш отряд."
+ },
+ "323ea30c1dcc": {
+  "en": "Missions",
+  "ru": "Задания"
+ },
+ "1a35ace2f0b0": {
+  "en": "From alert to briefing",
+  "ru": "От оповещения к брифингу"
+ },
+ "4746c0855f30": {
+  "en": "In discussion: missions that are more than a line in the corner of the screen – a proper briefing with what, where and why it is worth it.",
+  "ru": "Обсуждается: задания, которые больше, чем строка в углу экрана, – настоящий брифинг: что, где и почему это того стоит."
+ },
+ "12748281e0f0": {
+  "en": "Units",
+  "ru": "Подразделения"
+ },
+ "88888080acc9": {
+  "en": "Rangers",
+  "ru": "Рейнджеры"
+ },
+ "7d30351bd9dc": {
+  "en": "In discussion: Ranger units as a new force on the map.",
+  "ru": "Обсуждается: отряды рейнджеров как новая сила на карте."
+ },
+ "4a38685eb9fb": {
+  "en": "Towns and global events",
+  "ru": "Города и глобальные события"
+ },
+ "b3d09872e563": {
+  "en": "Less spread out, more worth fighting for",
+  "ru": "Меньше разброса, больше смысла сражаться"
+ },
+ "b4db3b133a78": {
+  "en": "Fewer towns",
+  "ru": "Меньше городов"
+ },
+ "4f897e7539f2": {
+  "en": "Fewer towns on the map, so the fighting comes together instead of spreading thin.",
+  "ru": "Меньше городов на карте, чтобы бои сходились вместе, а не размазывались."
+ },
+ "6459d4c85243": {
+  "en": "More global events",
+  "ru": "Больше глобальных событий"
+ },
+ "bd7e00c278cb": {
+  "en": "More kinds of global events that pull both teams to the same place.",
+  "ru": "Больше видов глобальных событий, которые стягивают обе команды в одно место."
+ },
+ "40aebd777913": {
+  "en": "Rarer, but more loot",
+  "ru": "Реже, но больше лута"
+ },
+ "b10d602eac1c": {
+  "en": "Global events happen less often, but each one carries more loot – worth the risk of meeting the other team.",
+  "ru": "Глобальные события происходят реже, но каждое приносит больше лута – это стоит риска встретить другую команду."
+ },
+ "fda3d12608dd": {
+  "en": "Tell us on Discord",
+  "ru": "Расскажите нам в Discord"
+ },
+ "278aaf3ac623": {
+  "en": "PvP Challenge – our ideas – Antistasi Ultimate PvP &amp; PvE",
   "ru": ""
  },
  "d3c1f69a3419": {

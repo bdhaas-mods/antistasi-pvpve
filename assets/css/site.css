@@ -614,3 +614,44 @@ a.fig-media:hover img { transform: scale(1.04); }
 .fb-changes { margin-bottom: 6px; }
 .fb-changes li { color: var(--text-2); margin-bottom: 8px; }
 .fb-changes .fb-status { margin-left: 8px; padding: 2px 8px; font-size: 12px; vertical-align: 1px; }
+
+/* ---------- ideas page (PvP challenge) ---------- */
+.id-mapwrap { padding: clamp(10px, 2vw, 18px); }
+.id-map { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+.id-map .m-zone.r1 { fill: rgba(76,175,80,.07); } .id-map .m-zone.r2 { fill: rgba(229,83,61,.07); }
+.id-map .m-front { fill: none; stroke-width: 2.5; stroke-dasharray: 10 7; }
+.id-map .m-front.r1 { stroke: var(--green); } .id-map .m-front.r2 { stroke: var(--red); }
+.id-map .m-r1 { fill: var(--green); stroke: #0d100c; stroke-width: 2; }
+.id-map .m-r2 { fill: var(--red); stroke: #0d100c; stroke-width: 2; }
+.id-map .m-hq { fill: none; stroke: var(--red); stroke-width: 3; }
+.id-map .m-occ { fill: var(--blue); stroke: #0d100c; stroke-width: 2; } .id-map .m-occ-in { fill: none; stroke: rgba(255,255,255,.55); stroke-width: 1.5; }
+.id-map .m-ring { fill: none; stroke-width: 1.5; stroke-dasharray: 3 4; } .id-map .m-ring.r1 { stroke: var(--green); } .id-map .m-ring.r2 { stroke: var(--red); }
+.id-map .m-arrow { stroke-width: 3; } .id-map .m-arrow.r1 { stroke: var(--green); } .id-map .m-arrow.r2 { stroke: var(--red); }
+.id-map .m-ah.r1 { fill: var(--green); } .id-map .m-ah.r2 { fill: var(--red); }
+.id-map .m-pvp { fill: rgba(232,162,58,.18); stroke: var(--accent); stroke-width: 3; }
+.id-map .m-pvp-pulse { fill: none; stroke: var(--accent); stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: idpulse 2.4s ease-out infinite; }
+.id-map .m-pvp-t { fill: var(--accent); font: 700 22px var(--head); letter-spacing: .08em; }
+.id-map .m-lab { font: 600 20px var(--head); letter-spacing: .14em; } .id-map .m-lab.small { font-size: 14px; }
+.id-map .m-lab.r1 { fill: var(--green); } .id-map .m-lab.r2 { fill: var(--red); } .id-map .m-lab.occ { fill: #9cc4f0; }
+.id-map .m-sub { fill: var(--muted); font: 400 13px var(--body); letter-spacing: .06em; }
+@keyframes idpulse { from { transform: scale(1); opacity: .9; } to { transform: scale(1.9); opacity: 0; } }
+.id-legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 12px; color: var(--text-2); font-size: 14px; }
+.id-legend span { display: inline-flex; align-items: center; gap: 8px; }
+.id-legend .lg { display: inline-block; width: 14px; height: 14px; }
+.id-legend .lg.r1 { background: var(--green); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.id-legend .lg.r2 { background: var(--red); }
+.id-legend .lg.occ { background: var(--blue); border-radius: 50%; }
+.id-legend .lg.ring { border: 1.5px dashed var(--text-2); border-radius: 50%; }
+.id-legend .lg.pvp { background: rgba(232,162,58,.25); border: 2px solid var(--accent); border-radius: 50%; }
+.id-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 22px); margin-top: clamp(16px, 2.5vw, 26px); }
+.id-step { position: relative; padding: 18px 20px 16px 64px; background: var(--panel); border: 1px solid var(--line); border-top: 2px solid var(--accent); }
+.id-step > b { position: absolute; left: 18px; top: 16px; color: var(--accent); font: 700 32px/1 var(--head); }
+.id-step h3 { margin: 0 0 6px; } .id-step p { margin: 0; color: var(--text-2); }
+.id-card .id-ic { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 12px; border: 1px solid rgba(232,162,58,.5); background: var(--accent-dim); color: var(--accent); }
+.id-card .id-ic svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+.id-card .id-ic svg .smoke { fill: rgba(232,162,58,.25); }
+.id-tag { display: inline-block; margin-bottom: 6px; color: var(--muted); font: 600 12px var(--head); letter-spacing: .2em; text-transform: uppercase; }
+.id-confirm { display: inline-block; margin-left: 8px; padding: 1px 8px; vertical-align: 3px; border: 1px dashed var(--accent); color: var(--accent); font: 600 11px var(--body); letter-spacing: .1em; text-transform: uppercase; }
+.id-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: clamp(20px, 3vw, 32px); }
+@media (max-width: 860px) { .id-steps { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .id-map .m-pvp-pulse { animation: none; } }
