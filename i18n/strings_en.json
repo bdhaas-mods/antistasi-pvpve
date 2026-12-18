@@ -2503,77 +2503,21 @@
   "en": "Gameplay &amp; Features – Antistasi Ultimate PvP &amp; PvE",
   "ru": ""
  },
- "3c230ca6e750": {
-  "en": "PvP Challenge · Field notes",
-  "ru": "PvP Challenge · Полевые заметки"
+ "cbe486a1987f": {
+  "en": "PvP Challenge · Three suggestions",
+  "ru": "PvP Challenge · Три предложения"
  },
  "f932b74d9fb9": {
   "en": "Our ideas",
   "ru": "Наши идеи"
  },
- "7280c26012de": {
-  "en": "The survey was clear: you want more fights between Rebels 1 and Rebels 2. These are the plans from our notebook to make the two teams meet more often. Nothing here is final – tell us what you think on Discord.",
-  "ru": "Опрос показал ясно: вы хотите больше боёв между Rebels 1 и Rebels 2. Вот планы из нашего блокнота, чтобы две команды встречались чаще. Ничего ещё не решено – расскажите нам в Discord, что вы думаете."
+ "7421f1fba8ca": {
+  "en": "The survey was clear: you want more fights between Rebels 1 and Rebels 2. Here are three suggestions to make the two teams meet. Press play on each one to see how it would work.",
+  "ru": "Опрос показал ясно: вы хотите больше боёв между Rebels 1 и Rebels 2. Вот три предложения, чтобы две команды встречались. Нажмите play на каждом, чтобы увидеть, как это работало бы."
  },
  "2d81e4367089": {
   "en": "Ideas only – none of this works in the game yet. These are plans we want to talk about with you.",
   "ru": "Только идеи – в игре ничего из этого пока не работает. Это планы, которые мы хотим обсудить с вами."
- },
- "9fb584889841": {
-  "en": "How a match could go",
-  "ru": "Как может пройти матч"
- },
- "cd97e428369f": {
-  "en": "Press play, or pick a phase",
-  "ru": "Нажмите play или выберите фазу"
- },
- "952f375412e8": {
-  "en": "Start",
-  "ru": "Старт"
- },
- "347111e26f8e": {
-  "en": "Both teams start in their own half of the map and build up.",
-  "ru": "Обе команды начинают на своей половине карты и развиваются."
- },
- "113a98229f89": {
-  "en": "Global event",
-  "ru": "Глобальное событие"
- },
- "d32e029fa91b": {
-  "en": "Every 3 hours a global event with lots of loot pulls both teams to the same place.",
-  "ru": "Каждые 3 часа глобальное событие с кучей лута стягивает обе команды в одно место."
- },
- "8fb9e7f38e08": {
-  "en": "Jackpot town",
-  "ru": "Город-джекпот"
- },
- "c96abfcbc220": {
-  "en": "The jackpot town is full of vehicles, gear and crates – both teams race for it.",
-  "ru": "Город-джекпот полон техники, снаряжения и ящиков – обе команды мчатся к нему."
- },
- "9a9b234638cc": {
-  "en": "Funnel opens",
-  "ru": "Воронка открывается"
- },
- "0ff75c955a8b": {
-  "en": "Drones close most of the middle. The teams move along the open chain of towns and collide.",
-  "ru": "Дроны закрывают большую часть центра. Команды идут по открытой цепочке городов и сталкиваются."
- },
- "1523c8acdb2e": {
-  "en": "New path",
-  "ru": "Новый путь"
- },
- "ea75da64551d": {
-  "en": "Every 4 hours the open path re-rolls. The front moves and the teams meet somewhere new.",
-  "ru": "Каждые 4 часа открытый путь меняется. Фронт сдвигается, и команды встречаются в новом месте."
- },
- "b6107e434ad0": {
-  "en": "Three suggestions for more PvP",
-  "ru": "Три предложения для большего PvP"
- },
- "a467a4bac63b": {
-  "en": "Concrete plans to bring Rebels 1 and Rebels 2 together",
-  "ru": "Конкретные планы, чтобы свести Rebels 1 и Rebels 2"
  },
  "f22ef7b0d718": {
   "en": "Suggestion 1",
@@ -2587,29 +2531,129 @@
   "en": "A fixed rhythm: every 3 hours a global event starts, with far more loot than now. Both teams know when it comes – and both want it.",
   "ru": "Чёткий ритм: каждые 3 часа начинается глобальное событие, с гораздо большим лутом, чем сейчас. Обе команды знают, когда оно будет, – и обе хотят его."
  },
- "a821b0215c30": {
-  "en": "Every 3 h",
-  "ru": "Каждые 3 ч"
+ "14d90c955802": {
+  "en": "Possible loot",
+  "ru": "Возможный лут"
  },
- "40a455632028": {
-  "en": "More loot",
-  "ru": "Больше лута"
+ "68cc964080e5": {
+  "en": "Weapon crates",
+  "ru": "Ящики с оружием"
+ },
+ "37927bfeea08": {
+  "en": "Armed vehicles",
+  "ru": "Вооружённая техника"
+ },
+ "11b1e05ecca0": {
+  "en": "Ammo &amp; explosives",
+  "ru": "Боеприпасы и взрывчатка"
+ },
+ "b2b0857abefb": {
+  "en": "Faction money",
+  "ru": "Деньги фракции"
+ },
+ "1305b59c9f50": {
+  "en": "The clock runs",
+  "ru": "Часы идут"
+ },
+ "d0a9b9f1f1fb": {
+  "en": "Every 3 hours a new global event starts. Both teams know when it is coming.",
+  "ru": "Каждые 3 часа начинается новое глобальное событие. Обе команды знают, когда оно будет."
+ },
+ "e967a25bbc3c": {
+  "en": "The event appears",
+  "ru": "Событие появляется"
+ },
+ "b7078bf767c7": {
+  "en": "A marker appears on the map and both teams get the alert at the same moment.",
+  "ru": "На карте появляется метка, и обе команды получают оповещение в один и тот же момент."
+ },
+ "eac83dc024d3": {
+  "en": "What's inside",
+  "ru": "Что внутри"
+ },
+ "cc147be7b137": {
+  "en": "Zoom in: weapon crates, armed vehicles, ammo and explosives, and money for your faction.",
+  "ru": "Крупным планом: ящики с оружием, вооружённая техника, боеприпасы и взрывчатка, а также деньги для вашей фракции."
+ },
+ "6f5e31c5faec": {
+  "en": "The race",
+  "ru": "Гонка"
+ },
+ "63431536cbc7": {
+  "en": "Both teams set off. Whoever gets there first has to hold it.",
+  "ru": "Обе команды выдвигаются. Кто доберётся первым, должен удержать точку."
+ },
+ "3bd789d2c714": {
+  "en": "The clash",
+  "ru": "Столкновение"
+ },
+ "2c0a48dbda77": {
+  "en": "Rebels 1 and Rebels 2 meet at the event. The winner takes the loot.",
+  "ru": "Rebels 1 и Rebels 2 встречаются на событии. Победитель забирает лут."
  },
  "abce0258f1e1": {
   "en": "Suggestion 2",
   "ru": "Предложение 2"
  },
- "8778d343c208": {
-  "en": "One random town is marked as the jackpot. It holds far more vehicles, gear and loot crates than any other place – a prize worth fighting the other team for.",
-  "ru": "Один случайный город отмечается как джекпот. В нём гораздо больше техники, снаряжения и ящиков с лутом, чем где-либо ещё, – приз, за который стоит драться с другой командой."
+ "e0b44c2f8313": {
+  "en": "Occupant mobilisation point",
+  "ru": "Пункт мобилизации оккупантов"
  },
- "fc7f21a9b272": {
-  "en": "Random town",
-  "ru": "Случайный город"
+ "f57acbb7025c": {
+  "en": "The Occupants pick one town as a mobilisation point. Troops, vehicles and supplies pour in there – which is exactly why it is full of loot. A staging area both rebel teams want to hit.",
+  "ru": "Оккупанты выбирают один город пунктом мобилизации. Туда стекаются войска, техника и припасы – именно поэтому там полно лута. Плацдарм, по которому хотят ударить обе команды повстанцев."
  },
- "7a02e9f141ad": {
-  "en": "Vehicles, gear, crates",
-  "ru": "Техника, снаряжение, ящики"
+ "b2a22c078c42": {
+  "en": "Occupant convoy",
+  "ru": "Колонна оккупантов"
+ },
+ "903967344a59": {
+  "en": "Vehicles, tents, crates",
+  "ru": "Техника, палатки, ящики"
+ },
+ "d68f962c45fa": {
+  "en": "Intel to both teams",
+  "ru": "Разведданные обеим командам"
+ },
+ "cc7c3c33dd55": {
+  "en": "Convoys roll in",
+  "ru": "Прибывают колонны"
+ },
+ "a8e0bf147a21": {
+  "en": "Occupant convoys drive to one town from all sides.",
+  "ru": "Колонны оккупантов едут к одному городу со всех сторон."
+ },
+ "e4f4c921c411": {
+  "en": "The staging area fills",
+  "ru": "Плацдарм заполняется"
+ },
+ "b81b2156b0bb": {
+  "en": "Vehicles, tents and supply crates pile up. The point gets stronger the longer you wait.",
+  "ru": "Техника, палатки и ящики с припасами копятся. Чем дольше вы ждёте, тем сильнее точка."
+ },
+ "5da513758ab6": {
+  "en": "Both teams find out",
+  "ru": "Обе команды узнают"
+ },
+ "e815a44c9a21": {
+  "en": "Intel reaches Rebels 1 and Rebels 2 at the same time.",
+  "ru": "Разведданные приходят к Rebels 1 и Rebels 2 одновременно."
+ },
+ "f9ae58aa354c": {
+  "en": "Strike",
+  "ru": "Удар"
+ },
+ "54936e270d14": {
+  "en": "Both teams attack the Occupant defenders from different sides.",
+  "ru": "Обе команды атакуют защитников-оккупантов с разных сторон."
+ },
+ "bb9289c64795": {
+  "en": "Fight for the spoils",
+  "ru": "Бой за трофеи"
+ },
+ "bc71e2d98deb": {
+  "en": "Once the Occupants break, the two rebel teams fight over the vehicles and crates.",
+  "ru": "Когда оккупанты сломлены, две команды повстанцев дерутся за технику и ящики."
  },
  "7b6e7b392f85": {
   "en": "Suggestion 3",
@@ -2627,25 +2671,13 @@
   "en": "Drone zone – no-go",
   "ru": "Зона дронов – проход закрыт"
  },
- "b7ebf6cccbba": {
-  "en": "Open path of towns",
-  "ru": "Открытый путь из городов"
- },
- "e509735e84d3": {
-  "en": "Path changes every 4 h",
-  "ru": "Путь меняется каждые 4 ч"
- },
- "7684aeac1411": {
-  "en": "Aircraft are not affected by drone zones",
-  "ru": "Авиация не зависит от зон дронов"
- },
  "29500d4607bc": {
   "en": "Open path about 1.5 km wide",
   "ru": "Открытый путь шириной около 1,5 км"
  },
- "17188ac362fe": {
-  "en": "Drones in a no-go zone",
-  "ru": "Дроны в запретной зоне"
+ "7684aeac1411": {
+  "en": "Aircraft are not affected by drone zones",
+  "ru": "Авиация не зависит от зон дронов"
  },
  "3b092017bf59": {
   "en": "1st drone",
@@ -2671,165 +2703,53 @@
   "en": "Lethal",
   "ru": "Смертельно"
  },
- "c1f2576b56cf": {
-  "en": "Later in the game",
-  "ru": "Позже в игре"
+ "7fc83183c88c": {
+  "en": "Drones close the middle",
+  "ru": "Дроны закрывают центр"
  },
- "28a4eea560d9": {
-  "en": "A limit on attacks at the front",
-  "ru": "Лимит атак на фронте"
+ "3a5622b1bb96": {
+  "en": "Most of the middle becomes a no-go zone patrolled by drones.",
+  "ru": "Большая часть центра становится запретной зоной, которую патрулируют дроны."
  },
- "2c653e23b25b": {
-  "en": "You can attack at most a set number of towns on the front line at the same time.",
-  "ru": "Одновременно можно атаковать не больше заданного числа городов на линии фронта."
+ "61e3ad0d166e": {
+  "en": "One path stays open",
+  "ru": "Один путь остаётся открытым"
  },
- "3f672d142e40": {
-  "en": "The bigger your rebel team, the more of your places the other team is allowed to attack.",
-  "ru": "Чем больше ваша команда повстанцев, тем больше ваших точек может атаковать другая команда."
+ "821aa83a4129": {
+  "en": "A chain of linked towns, about 1.5 km wide, stays open between the two teams.",
+  "ru": "Цепочка связанных городов шириной около 1,5 км остаётся открытой между двумя командами."
  },
- "40274d3366da": {
-  "en": "Neither team knows which of its own places are the targets – you have to scout and guess.",
-  "ru": "Ни одна команда не знает, какие из её точек – цели: придётся разведывать и угадывать."
+ "14cc62f69302": {
+  "en": "Advance and collide",
+  "ru": "Наступление и столкновение"
  },
- "49e43eaaf170": {
-  "en": "The battle plan",
-  "ru": "План боя"
+ "f47ed015d69e": {
+  "en": "Both teams move along the path and meet in the middle.",
+  "ru": "Обе команды движутся по пути и встречаются в центре."
  },
- "b47d5b203e49": {
-  "en": "Two rebel fronts, one contested middle",
-  "ru": "Два фронта повстанцев, один спорный центр"
+ "5841a36946fa": {
+  "en": "Leave the path…",
+  "ru": "Сойти с пути…"
  },
- "2402596bcd59": {
-  "en": "Rebels 1 town / outpost",
-  "ru": "Город / блокпост Rebels 1"
+ "01c30d6c7dc2": {
+  "en": "Stray into the zone: the 1st drone warns you, the 2nd does damage, the 3rd is lethal.",
+  "ru": "Зашли в зону: 1-й дрон предупреждает, 2-й наносит урон, 3-й убивает."
  },
- "e607febe9312": {
-  "en": "Rebels 2 town / outpost",
-  "ru": "Город / блокпост Rebels 2"
+ "f3605e890ec7": {
+  "en": "Aircraft fly over",
+  "ru": "Авиация летит поверх"
  },
- "bb3bc6e85f26": {
-  "en": "Occupant (NPC) town",
-  "ru": "Город оккупантов (NPC)"
+ "9e5754f862fa": {
+  "en": "Helicopters and planes are not affected by the drone zones.",
+  "ru": "Вертолёты и самолёты не зависят от зон дронов."
  },
- "50c9eb9c7a12": {
-  "en": "Circled = held, defended",
-  "ru": "В круге = удерживается, защищается"
+ "e7620b71d190": {
+  "en": "A new path",
+  "ru": "Новый путь"
  },
- "ef15998dde40": {
-  "en": "Contested PvP town",
-  "ru": "Спорный PvP-город"
- },
- "ee6968c1dba7": {
-  "en": "Own side, own towns",
-  "ru": "Своя сторона, свои города"
- },
- "d1c1f98670bb": {
-  "en": "Rebels 1 start in the west, Rebels 2 in the east with their HQ. Each team builds up its own half: towns and outposts, some held and defended.",
-  "ru": "Rebels 1 начинают на западе, Rebels 2 – на востоке со своим штабом. Каждая команда развивает свою половину: города и блокпосты, часть из них удерживается и защищается."
- },
- "c675660602ef": {
-  "en": "Push into the middle",
-  "ru": "Наступление к центру"
- },
- "9fa028348c99": {
-  "en": "Between the two fronts lies a band of Occupant (NPC) towns. Both teams fight through the AI to gain ground towards the centre.",
-  "ru": "Между двумя фронтами лежит полоса городов оккупантов (NPC). Обе команды пробиваются через AI, чтобы продвинуться к центру."
- },
- "0d5ffff49efe": {
-  "en": "Meet at the PvP town",
-  "ru": "Встреча в PvP-городе"
- },
- "31241d8b700e": {
-  "en": "One town in the middle is the contested PvP objective. That is where both teams collide – and where the big fights happen.",
-  "ru": "Один город в центре – спорная PvP-цель. Там сталкиваются обе команды – и там идут большие бои."
- },
- "79593a85b0a3": {
-  "en": "Ideas from the notebook",
-  "ru": "Идеи из блокнота"
- },
- "1103e1541098": {
-  "en": "New tools and missions",
-  "ru": "Новые средства и задания"
- },
- "60261ed2752b": {
-  "en": "Vehicles",
-  "ru": "Техника"
- },
- "2dbe3b5275df": {
-  "en": "Civilian radio truck",
-  "ru": "Гражданский радиогрузовик"
- },
- "400b9f0e84a6": {
-  "en": "The radio truck looks like a civilian vehicle, so it can drive around without drawing every gun on the map.",
-  "ru": "Радиогрузовик выглядит как гражданская машина, поэтому может ездить, не притягивая к себе все стволы на карте."
- },
- "f32d5a3b17e6": {
-  "en": "Support",
-  "ru": "Поддержка"
- },
- "971d921f2ae4": {
-  "en": "Smoke for pick-up",
-  "ru": "Дым для эвакуации"
- },
- "fba90bae0878": {
-  "en": "Need a ride out? Throw a smoke grenade and a pick-up helicopter comes in to collect your squad.",
-  "ru": "Нужно выбраться? Бросьте дымовую гранату, и вертолёт прилетит забрать ваш отряд."
- },
- "323ea30c1dcc": {
-  "en": "Missions",
-  "ru": "Задания"
- },
- "1a35ace2f0b0": {
-  "en": "From alert to briefing",
-  "ru": "От оповещения к брифингу"
- },
- "4746c0855f30": {
-  "en": "In discussion: missions that are more than a line in the corner of the screen – a proper briefing with what, where and why it is worth it.",
-  "ru": "Обсуждается: задания, которые больше, чем строка в углу экрана, – настоящий брифинг: что, где и почему это того стоит."
- },
- "12748281e0f0": {
-  "en": "Units",
-  "ru": "Подразделения"
- },
- "88888080acc9": {
-  "en": "Rangers",
-  "ru": "Рейнджеры"
- },
- "7d30351bd9dc": {
-  "en": "In discussion: Ranger units as a new force on the map.",
-  "ru": "Обсуждается: отряды рейнджеров как новая сила на карте."
- },
- "4a38685eb9fb": {
-  "en": "Towns and global events",
-  "ru": "Города и глобальные события"
- },
- "b3d09872e563": {
-  "en": "Less spread out, more worth fighting for",
-  "ru": "Меньше разброса, больше смысла сражаться"
- },
- "b4db3b133a78": {
-  "en": "Fewer towns",
-  "ru": "Меньше городов"
- },
- "4f897e7539f2": {
-  "en": "Fewer towns on the map, so the fighting comes together instead of spreading thin.",
-  "ru": "Меньше городов на карте, чтобы бои сходились вместе, а не размазывались."
- },
- "6459d4c85243": {
-  "en": "More global events",
-  "ru": "Больше глобальных событий"
- },
- "bd7e00c278cb": {
-  "en": "More kinds of global events that pull both teams to the same place.",
-  "ru": "Больше видов глобальных событий, которые стягивают обе команды в одно место."
- },
- "40aebd777913": {
-  "en": "Rarer, but more loot",
-  "ru": "Реже, но больше лута"
- },
- "b10d602eac1c": {
-  "en": "Global events happen less often, but each one carries more loot – worth the risk of meeting the other team.",
-  "ru": "Глобальные события происходят реже, но каждое приносит больше лута – это стоит риска встретить другую команду."
+ "15f03fcffaed": {
+  "en": "Every 4 hours the path re-rolls and the front moves.",
+  "ru": "Каждые 4 часа путь меняется, и фронт сдвигается."
  },
  "fda3d12608dd": {
   "en": "Tell us on Discord",

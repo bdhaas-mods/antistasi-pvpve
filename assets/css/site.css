@@ -715,3 +715,48 @@ a.fig-media:hover img { transform: scale(1.04); }
 .flow-steps li.on { border-color: rgba(232,162,58,.5); border-top-color: var(--accent); background: var(--accent-dim); }
 .flow-steps li.on b { color: var(--accent); } .flow-steps li.on span { color: var(--text-2); }
 @media (max-width: 980px) { .flow-steps { grid-template-columns: 1fr; } .id-esc { grid-template-columns: 1fr; } }
+
+/* ---------- ideas v2: per-suggestion flows ---------- */
+.id-anim [data-ph] { opacity: 0; transition: opacity .7s ease; }
+.id-anim[data-phase="1"] [data-ph~="1"], .id-anim[data-phase="2"] [data-ph~="2"], .id-anim[data-phase="3"] [data-ph~="3"],
+.id-anim[data-phase="4"] [data-ph~="4"], .id-anim[data-phase="5"] [data-ph~="5"], .id-anim[data-phase="6"] [data-ph~="6"] { opacity: 1; }
+.page-hero .id-note { margin: 22px 0 0; max-width: 760px; }
+.id-sughead { max-width: 860px; margin-bottom: clamp(14px, 2vw, 20px); }
+.id-sughead h2 { margin: 6px 0 8px; font-size: clamp(26px, 3.4vw, 40px); }
+.id-sughead p { margin: 0; color: var(--text-2); }
+.id-map .m-alert { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 6 8; animation: idflow 1s linear infinite; }
+.id-map .m-bang { fill: var(--accent); font: 700 34px var(--head); }
+.id-map .m-big { fill: var(--accent); font: 700 40px var(--head); letter-spacing: .06em; }
+.id-map .m-clock.big circle { fill: #151913; stroke: var(--accent); stroke-width: 3; }
+.id-map .m-clock.big path { fill: none; stroke: var(--accent); stroke-width: 4; stroke-linecap: round; }
+.id-map .m-clock .spin { transform-origin: 0 0; animation: idspin 3s linear infinite; }
+@keyframes idspin { to { transform: rotate(360deg); } }
+.id-map .m-zoombox { fill: rgba(16,19,15,.94); stroke: var(--accent); stroke-width: 2; }
+.id-map .m-zoomline { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 5; }
+.id-map .m-loot rect, .id-map .m-loot circle, .id-map .m-loot path { fill: none; stroke: var(--accent); stroke-width: 1.4; }
+.id-anim[data-phase="3"] .m-loot { animation: idpop .5s both; }
+.id-anim[data-phase="3"] .m-loot.l2 { animation-delay: .35s; } .id-anim[data-phase="3"] .m-loot.l3 { animation-delay: .7s; } .id-anim[data-phase="3"] .m-loot.l4 { animation-delay: 1.05s; }
+@keyframes idpop { from { opacity: 0; } to { opacity: 1; } }
+.id-map .m-ring.occ { stroke: var(--blue); }
+.id-map .m-st rect, .id-map .m-st path, .id-map .m-st circle { fill: none; stroke: #9cc4f0; stroke-width: 2; }
+.id-map .m-st.c rect, .id-map .m-st.c path { stroke: var(--accent); }
+.id-anim[data-phase="2"] .m-st { animation: idpop .45s both; }
+.id-anim[data-phase="2"] .m-st.s1 { animation-delay: .25s; } .id-anim[data-phase="2"] .m-st.s2 { animation-delay: .5s; } .id-anim[data-phase="2"] .m-st.s3 { animation-delay: .75s; }
+.id-anim[data-phase="2"] .m-st.s4 { animation-delay: 1s; } .id-anim[data-phase="2"] .m-st.s5 { animation-delay: 1.25s; } .id-anim[data-phase="2"] .m-st.s6 { animation-delay: 1.5s; } .id-anim[data-phase="2"] .m-st.s7 { animation-delay: 1.75s; }
+.id-anim[data-phase="5"] .m-stage { opacity: 1; }
+.id-map .m-convoy rect, .id-map .m-convoy path { fill: var(--blue); stroke: #0d100c; stroke-width: 1.5; } .id-map .m-convoy circle { fill: #0d100c; stroke: var(--blue); stroke-width: 1.5; }
+.id-map .m-fire circle { fill: #ffd34d; animation: idblink .35s steps(2) infinite; }
+.id-map .m-fire circle:nth-child(2) { animation-delay: .15s; } .id-map .m-fire circle:nth-child(3) { animation-delay: .25s; }
+@keyframes idblink { 50% { opacity: 0; } }
+.id-map .esc-d { opacity: 0; }
+.id-map .esc-ring { fill: none; stroke-width: 3; }
+.id-map .esc-d1 .esc-ring { stroke: #e8d23a; } .id-map .esc-d2 .esc-ring { stroke: #f08a3a; } .id-map .esc-d3 .esc-ring { stroke: var(--red); }
+.id-anim[data-phase="4"] .esc-d1 { animation: idpop .4s 1.2s both; } .id-anim[data-phase="4"] .esc-d2 { animation: idpop .4s 2.2s both; } .id-anim[data-phase="4"] .esc-d3 { animation: idpop .4s 3.2s both; }
+.id-map .esc-x { opacity: 0; } .id-map .esc-x circle { fill: rgba(229,83,61,.25); stroke: var(--red); stroke-width: 2; } .id-map .esc-x path { stroke: var(--red); stroke-width: 5; stroke-linecap: round; }
+.id-anim[data-phase="4"] .esc-x { animation: idpop .3s 3.7s both; }
+.id-legend.loot strong { margin-right: 6px; color: var(--accent); font: 600 13px var(--head); letter-spacing: .14em; text-transform: uppercase; }
+.id-legend .lg-ic { width: 26px; height: 20px; fill: none; stroke: var(--accent); stroke-width: 2; }
+.id-legend .lg-ic.occ { stroke: #9cc4f0; }
+.id-legend .lg.alert { height: 0; width: 22px; border-top: 2px dashed var(--accent); }
+.flow .id-esc { margin-top: 12px; }
+@media (prefers-reduced-motion: reduce) { .id-anim[data-phase="4"] .esc-d, .id-anim[data-phase="4"] .esc-x { opacity: 1; animation: none; } .id-anim .m-loot, .id-anim .m-st { animation: none !important; } }
